@@ -40,6 +40,33 @@
     .subnav-shadow{ box-shadow: 0 2px 8px rgba(0,0,0,.06); }
     .muted{color: var(--bs-secondary-color, #6c757d);}
     
+    /* 一時告知：現行3REX-40の販売価格見直し */
+    .uf-price-notice {
+      border: 1px solid #d5c6aa;
+      border-radius: 3px;
+      background: #faf7f0;
+      color: #333;
+      overflow: hidden;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .uf-price-notice__title {
+      margin: 0;
+      padding: 3px 10px;
+      background: #eae3d4;
+      color: #59462c;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .uf-price-notice__body { padding: 8px 10px; }
+    .uf-price-notice__body p { margin: 0; }
+    .uf-price-notice__body p + p { margin-top: 3px; }
+    @media (max-width: 575.98px) {
+      .uf-price-notice, .uf-price-notice__title { font-size: 13px; }
+    }
+
     /* スマホ用固定フッターのスタイル */
     .sticky-cta {
       position: fixed;
@@ -193,6 +220,17 @@
       alt="丈夫さと飽きのこないデザインで選ばれる Beatas BSC-20 ソフトキャリーケース"
       class="img-fluid w-100">
   </a>
+</div>
+
+<!-- 販売価格見直しのお知らせ（現行モデル完売時に削除） -->
+<div class="container container-narrow pb-2 pb-md-3">
+  <aside id="price-review-notice" class="uf-price-notice" aria-labelledby="price-review-title">
+    <h2 id="price-review-title" class="uf-price-notice__title">販売価格見直しのお知らせ</h2>
+    <div class="uf-price-notice__body">
+      <p>UrbanFlex 3REX-40は、次回入荷分からの販売価格の引き上げを検討しております。</p>
+      <p>現行モデルは12月中に完売する見込みです。ご検討中の方は、お早めのご購入をお願いいたします。</p>
+    </div>
+  </aside>
 </div>
 
    <!-- Top HERO（クリア表示に最適化） -->
