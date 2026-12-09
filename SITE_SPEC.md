@@ -108,9 +108,20 @@
 - FastAPI
 - PostgreSQL
 
+## TRACE（独自アクセス解析）
+- 2026-12-09導入。Python/FastAPI・SQLiteの独立サービス。既存業務API・PostgreSQLとは分離し、PHPは使用しない。
+- 開発者モード：本番ホストの `/trace-mode/`。本番・Dev・解析画面へのリンクを設置。ON/OFFはブラウザ単位で新規セッションに適用する。
+- 解析画面：開発ホストの `/trace/`。TRACE専用Basic認証（最低8文字）。開発者アクセスは通常集計・CSVから除外し、画面で一時表示・個別セッションの登録解除が可能。
+- 本番ホストの `/trace-collect/` で収集し、`/includes/head-common.html` から `/trace-collect/tracking.js` を本番だけで読み込む。Devのアクセスは収集しない。GA4・Meta Pixelは併用。
+- PV・UU、流入元、訪問回数、ページ表示時間、行動履歴、商品閲覧、Amazonへの遷移クリックを記録。問い合わせ送信成功のイベントはサイト側に組み込まない。完了ページは通常のページ閲覧として扱う。
+- 日本語・ベトナム語の解析画面、ページ名マスター、期間指定CSV。集計・保存期間は今日を含む30日（UTC+7）、CSVは最大7日間。クエリ文字列やフォーム内容は記録しない。認証・管理ページ等は計測対象外。商品ガイド等の未対応公開ページを追加する場合は計測対象パスを確認する。
+- VPS実装：`/opt/addeva-trace/`、DB：`/var/lib/addeva-trace/trace.sqlite`、設定：同ディレクトリの `config.json`（認証情報は公開・共有しない）。`enabled` で収集ON/OFF、設定変更後はサービス再起動。
+- systemd：`addeva-trace.service`（自動起動）、待受 `127.0.0.1:8766`。Nginx設定：`/etc/nginx/sites-available/addeva-ops-api.conf`。TRACEのサーバー側コードはGitHub管理外。旧PHP移植案の `trace-v1` ブランチは未使用。
+- 改修時はWinSCPで稼働中の必要ファイルを取得し、PuTTYで構文・サービス・認証・計測を確認する。ZIP等の一時導入ファイルは完了後に削除する。
+
 ## 主な共通ファイル
 - `/assets/css/main.css`
-- `/includes/head-common.html`：共通ヘッダーのページラベル表示と固定ヘッダー高さの同期も管理する。
+- `/includes/head-common.html`：共通ヘッダーのページラベル表示・固定ヘッダー高さの同期・TRACE計測タグも管理する。
 - `/includes/header.html`：TOPはH1、その他ページはページラベルを共通のタイトル帯へ表示する。
 - `/includes/footer.html`
 
