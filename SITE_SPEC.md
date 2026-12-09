@@ -2,8 +2,10 @@
 
 ## 基本
 - GitHub: `Nori-365/addeva.jp`
-- Branch: `main`
+- 正本・本番ブランチ: `main`
 - 本番Web配置先: `/var/www/addeva/site/`
+- 開発ブランチ: `dev`
+- 開発Web配置先: `/var/www/addeva/site-dev/`
 
 ## メンテナンス用URL
 - DNS・ドメイン管理（Value Domain One）：https://one.value-domain.com/login
@@ -14,13 +16,18 @@
 - Google Analytics：https://analytics.google.com/
 - Google Search Console：https://search.google.com/search-console/
 - 本番サイト：https://addeva.jp/
+- 開発サイト：https://dev.addeva.jp/（Basic認証）
 - 管理用URLは必要に応じて更新し、ユーザーへの提示時は通常のリンク形式またはURL文字列とする。Google系サービスはaddeva.jp用アカウントで利用する。
-- 公開リポジトリには認証情報、非公開管理画面のURL、アカウント固有の情報を記載しない。開発環境URLは構築・確認後に管理する。
+- 公開リポジトリには認証情報、非公開管理画面のURL、アカウント固有の情報を記載しない。
 
 ## 更新方法
 - HTML / CSS / JS：GitHub経由
-- HTML / CSS / JSの更新は対象ファイルを直接`main`へCommitし、一時workflowから`GITHUB_TOKEN`で別Commitさせる方式は使用しない。
-- `GITHUB_TOKEN`によるpushでは`push`トリガーの`Deploy to Sakura VPS`が起動しないため、通常更新では必ず直接Commitする。
+- HTML / CSS / JSの開発は原則として`dev`へ直接Commitし、開発サイトで確認後、ユーザーの承認を得て`main`へ反映する。
+- 本番のみの緊急修正を行った場合は`dev`にも同期し、両ブランチの差分を確認する。
+- `.github/workflows/deploy_vps.yml` は`main`へのpushで本番へ、`dev`へのpushで開発へrsync配備する。開発先は固定パス `/var/www/addeva/site-dev/` とし、本番用VPS_PATHを使用しない。
+- `GITHUB_TOKEN`によるpushではpushトリガーが起動しないため、一時workflowから別Commitさせる方式は使用しない。
+- 開発サイトはNginxのBasic認証で保護し、認証ファイルは `/etc/nginx/.htpasswd-addeva-dev` に置く。認証情報はGitHubに記載しない。開発デプロイ前にHTTPSでHTTP 401が返ることを確認する。
+- 開発サイトのAPI・認証・データ更新機能は本番から分離されていないため、実データを書き込む試験は行わない。proc-scheduleの開発環境は別管理とする。
 - API・サーバー設定：GitHub管理外。必要時にユーザーからファイルを受け取る
 - API・設定ファイルのアップロード：WinSCP
 - SSH操作：PuTTY
