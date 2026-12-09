@@ -5,6 +5,18 @@
 - Branch: `main`
 - 本番Web配置先: `/var/www/addeva/site/`
 
+## メンテナンス用URL
+- DNS・ドメイン管理（Value Domain One）：https://one.value-domain.com/login
+- VPS管理（さくらのVPS）：https://secure.sakura.ad.jp/vps/
+- GitHub：https://github.com/Nori-365/addeva.jp
+- デプロイ確認：https://github.com/Nori-365/addeva.jp/actions
+- サイト仕様書：https://github.com/Nori-365/addeva.jp/blob/main/SITE_SPEC.md
+- Google Analytics：https://analytics.google.com/
+- Google Search Console：https://search.google.com/search-console/
+- 本番サイト：https://addeva.jp/
+- 管理用URLは必要に応じて更新し、ユーザーへの提示時は通常のリンク形式またはURL文字列とする。Google系サービスはaddeva.jp用アカウントで利用する。
+- 公開リポジトリには認証情報、非公開管理画面のURL、アカウント固有の情報を記載しない。開発環境URLは構築・確認後に管理する。
+
 ## 更新方法
 - HTML / CSS / JS：GitHub経由
 - HTML / CSS / JSの更新は対象ファイルを直接`main`へCommitし、一時workflowから`GITHUB_TOKEN`で別Commitさせる方式は使用しない。
