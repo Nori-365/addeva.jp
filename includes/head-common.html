@@ -13,6 +13,16 @@
   gtag('config', 'G-NB1CETQNJY');
 </script>
 
+<!-- ADDEVA TRACE: production only -->
+<script>
+  if (location.origin === 'https://addeva.jp') {
+    const tracker = document.createElement('script');
+    tracker.src = '/trace-collect/tracking.js?v=1';
+    tracker.async = true;
+    document.head.appendChild(tracker);
+  }
+</script>
+
 <!-- Meta Pixel Code: GA4送信との競合切り分けのため、window.load後2秒で起動 -->
 <script>
   (() => {
