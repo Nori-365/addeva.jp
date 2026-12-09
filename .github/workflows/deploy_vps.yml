@@ -2,11 +2,12 @@ name: Deploy to Sakura VPS (rsync over SSH)
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "dev"]
   workflow_dispatch:
 
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/dev'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -24,8 +25,27 @@ jobs:
 
       # rsync で配備（不要物は除外 / サーバ側の余計なファイルは --delete で除去）
       - name: Deploy via rsync
+        if: github.ref == 'refs/heads/main'
         run: |
           rsync -avzr --delete \
             --exclude='.git*' --exclude='.github/' --exclude='README*' --exclude='LICENSE*' \
             -e "ssh -i ~/.ssh/id_ed25519" \
             ./ ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}:${{ secrets.VPS_PATH }}
+
+      # 開発環境は認証によるアクセス制限を確認してから配備
+      - name: Check development access protection
+        if: github.ref == 'refs/heads/dev'
+        run: |
+          status=$(curl -sS --max-time 30 -o /dev/null -w '%{http_code}' https://dev.addeva.jp/)
+          if [ "$status" != "401" ]; then
+            echo "Development site must require authentication (HTTP 401) before deployment."
+            exit 1
+          fi
+
+      - name: Deploy dev via rsync
+        if: github.ref == 'refs/heads/dev'
+        run: |
+          rsync -avzr --delete \
+            --exclude='.git*' --exclude='.github/' --exclude='README*' --exclude='LICENSE*' \
+            -e "ssh -i ~/.ssh/id_ed25519" \
+            ./ ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}:/var/www/addeva/site-dev/
