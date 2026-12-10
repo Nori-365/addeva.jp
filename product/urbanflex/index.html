@@ -274,7 +274,21 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-catalog #faq .accordion{--bs-accordion-active-bg:#f1f1f1;--bs-accordion-active-color:#242424;--bs-accordion-btn-focus-box-shadow:0 0 0 2px #bbb}
 .uf-catalog #faq .accordion-button{font-size:.94rem;line-height:1.6}
 .uf-catalog [id]{scroll-margin-top:calc(var(--header-desktop,64px) + 12px)}
-@media(min-width:768px){.uf-catalog #common .feature.uf-reverse>div:first-child{order:2}}
+/* Features: paired desktop cards; mobile retains the original single-column flow. */
+.uf-catalog #common .uf-feature-pair{display:contents}
+.uf-catalog #common .uf-feature-pair>.feature:last-child{border-bottom:1px solid #e4e4e4;padding-bottom:25px}
+@media(min-width:768px){
+.uf-catalog #common .uf-feature-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px);align-items:stretch;padding:25px 0;border-bottom:1px solid #e4e4e4}
+.uf-catalog #common .uf-feature-pair>.feature{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch!important;gap:14px;margin:0!important;padding:0;border:0;min-width:0}
+.uf-catalog #common .uf-feature-pair>.feature:last-child{padding:0;border:0}
+.uf-catalog #common .uf-feature-pair>.feature>div{width:100%;max-width:none;min-width:0;margin:0;padding:0;order:0}
+.uf-catalog #common .uf-feature-pair>.feature>div:first-child{flex:0 0 auto}
+.uf-catalog #common .uf-feature-pair>.feature>div:last-child{flex:1 1 auto}
+.uf-catalog #common .uf-feature-pair>.feature img{aspect-ratio:4/3;object-fit:contain;object-position:center}
+}
+@media(max-width:767.98px){
+.uf-catalog #common .uf-feature-pair>.feature:last-child{padding-bottom:18px}
+}
 @media(max-width:991.98px){
 .uf-catalog [id]{scroll-margin-top:calc(var(--header-mobile,64px) + 12px)}
 }
@@ -448,6 +462,7 @@ body.uf-renewal{background:#fff}
         <h2>3WAYビジネスリュック「UrbanFlex」の共通特徴（2R-18 / 3REX-40）</h2>
 
         <!-- X) Ultra Light Design -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature" id="ultra-light">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/uf02.jpg" alt="“ultra light design” 超軽量ビジネスリュック">
@@ -471,8 +486,10 @@ body.uf-renewal{background:#fff}
             <p class="small text-body-secondary mb-0">※浸水・長時間の降雨には対応していません。リュック使用時のみ想定。</p>
           </div>
         </div>
+        </div>
 
         <!-- 2) Flexible room -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/9_4.jpg" alt="“Flexible room” 自在な収納空間を備えたビジネスバッグ">
@@ -498,8 +515,10 @@ body.uf-renewal{background:#fff}
             <p class="small text-danger mb-0">※3REX-40のみ搭載。</p>
           </div>
         </div>
+        </div>
 
         <!-- X) Quick Fix Strap -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature" id="quick-fix-strap">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/uf06.jpg" alt="“Quick Fix Strap” ショルダーストラップを簡単に固定できるビジネスリュック">
@@ -523,8 +542,10 @@ body.uf-renewal{background:#fff}
             <p class="mb-0">さらに、ポケットを取り外せばサコッシュに。出張先や旅行先で、リュックを置いて身軽に出かけたいときにも便利です。</p>
           </div>
         </div>
+        </div>
         
         <!-- 5) 3D Ergo Back Panel -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/15.jpg" alt="“3D Ergo Back Panel” 疲れを軽減させる背面設計のビジネスリュック">
@@ -546,8 +567,10 @@ body.uf-renewal{background:#fff}
             <p class="mb-0">底部に水分を逃がすメッシュ素材を採用。ペットボトルはもちろん、濡れた折りたたみ傘の収納にも便利です。</p>
           </div>
         </div>
+        </div>
 
         <!-- 7) Smart Access Strap -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature" id="smart-access-strap">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/17.jpg" alt="“Smart Access Strap” ショルダーストラップポケット付きビジネスリュック">
@@ -573,8 +596,10 @@ body.uf-renewal{background:#fff}
             <p class="mb-0">保安検査や搭乗手続きの列でも、パスポートケースを手に持ち続ける必要がなく、手ぶらで並べます。リュックを前に抱えたときにもアクセスしやすい設計です。</p>
           </div>
         </div>
+        </div>
 
         <!-- 9) Rain Lock cable hole -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/19.jpg" alt="“Rain Lock cable hole” 防水ケーブルホール付きビジネスリュック">
@@ -596,6 +621,7 @@ body.uf-renewal{background:#fff}
             <p class="mb-1"><strong>ジャケットも美しく収納。</strong></p>
             <p class="mb-0">書類ポケットを衣類収納としても活用可能。両サイドのジッパーで衣類をホールドし、移動中のシワを抑えます。</p>
           </div>
+        </div>
         </div>
 
                 <!-- X) Smart Pockets -->
