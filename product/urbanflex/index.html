@@ -304,6 +304,15 @@ body.uf-renewal{background:#fff}
 .uf-catalog #common .feature{padding:18px 0;--bs-gutter-y:12px}
 .uf-catalog #common .feature h3{margin-bottom:7px!important}
 .uf-catalog #common .feature p,.uf-catalog #common .feature li{font-size:.9rem;line-height:1.8}
+/* Mobile feature layout trial: equal photo/copy columns, except Smart Pockets. */
+.uf-catalog #common .feature:not(.uf-feature-full){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-inline:0;padding:14px 0}
+.uf-catalog #common .feature:not(.uf-feature-full)>div{width:100%;max-width:none;min-width:0;padding:0;margin:0}
+.uf-catalog #common .feature:not(.uf-feature-full).uf-reverse>div:first-child{order:2}
+.uf-catalog #common .feature:not(.uf-feature-full) h3{font-size:15px;line-height:1.4;overflow-wrap:anywhere;margin-bottom:6px!important}
+.uf-catalog #common .feature:not(.uf-feature-full) p,.uf-catalog #common .feature:not(.uf-feature-full) li{font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.uf-catalog #common .feature:not(.uf-feature-full) p.text-body-secondary{margin-bottom:6px!important}
+.uf-catalog #common .feature:not(.uf-feature-full) p.small{font-size:11px;line-height:1.55}
+
 .uf-catalog #compare .table{font-size:.78rem}
 .uf-catalog #compare .table th,.uf-catalog #compare .table td{padding:.42rem}
 .uf-catalog #compare tbody th{white-space:normal}
@@ -625,7 +634,7 @@ body.uf-renewal{background:#fff}
           }
         </style>
             
-        <div class="row g-4 align-items-start mb-4 feature">
+        <div class="row g-4 align-items-start mb-4 feature uf-feature-full">
           <div class="col-12 col-md-6">
             <img class="img-fluid rounded-3" loading="lazy" decoding="async"
                  src="/assets/img/items/urbanflex/UF_smart_pokets.jpg"
