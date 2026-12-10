@@ -36,8 +36,7 @@
 
   <style>
     /* セクション内アンカーのオフセット（固定ヘッダー分） */
-    section[id]{ scroll-margin-top: calc(var(--header-desktop, 64px) + 56px); }
-    .subnav-shadow{ box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    section[id]{ scroll-margin-top: calc(var(--header-desktop, 64px) + 12px); }
     .muted{color: var(--bs-secondary-color, #6c757d);}
     
     /* スマホ用固定フッターのスタイル */
@@ -132,25 +131,205 @@
     ]
   }
   </script>
+<style id="uf-catalog-preview">
+/* UrbanFlex design trial: 1120px, neutral colors, TYPE A / TYPE B */
+body.uf-renewal{background:#e8e8e8;color:#242424}
+.uf-renewal .uf-catalog{max-width:1120px;width:100%;margin-inline:auto;background:#fff}
+.uf-catalog>.container-narrow{padding-inline:0}
+.uf-catalog>.container-narrow img{display:block}
+/* BSC-20: photo-only banner, responsive HTML copy */
+.uf-bsc-banner-wrap{background:#f3f2f1;padding-bottom:4px}
+.uf-bsc-banner{position:relative;display:block;width:100%;max-width:840px;margin-inline:auto;container-type:inline-size;color:#242424;text-decoration:none}
+.uf-bsc-banner>img{display:block;width:100%;height:auto}
+.uf-bsc-copy{position:absolute;inset:0;line-height:1.2;pointer-events:none}
+.uf-bsc-headline,.uf-bsc-description,.uf-bsc-brand,.uf-bsc-cta{position:absolute;white-space:nowrap}
+.uf-bsc-headline{left:43%;top:11%;font-size:3.3cqw;font-weight:700;letter-spacing:.01em}
+.uf-bsc-headline::after{content:"";display:block;width:17%;height:1px;margin-top:.18em;background:currentColor}
+.uf-bsc-description{left:43.5%;top:44%;font-size:1.72cqw;line-height:1.42;font-weight:500;letter-spacing:.025em}
+.uf-bsc-brand{left:43.5%;bottom:8%;font-size:2.05cqw;font-weight:500;letter-spacing:.06em}
+.uf-bsc-cta{right:4.2%;bottom:8%;display:inline-flex;gap:.65em;align-items:center;justify-content:center;background:#a89477;color:#fff;border-radius:999px;padding:.42em 1.05em;font-size:1.65cqw;line-height:1.1;font-weight:650;letter-spacing:.045em}
+.uf-bsc-banner:hover,.uf-bsc-banner:focus-visible{color:#242424}
+.uf-bsc-banner:hover .uf-bsc-cta,.uf-bsc-banner:focus-visible .uf-bsc-cta{background:#8f7d64}
+.uf-bsc-banner:focus-visible{outline:2px solid #242424;outline-offset:-2px}
+@media(min-width:768px){
+.uf-bsc-banner-wrap{padding-bottom:8px}
+.uf-bsc-banner{max-width:none;aspect-ratio:8/1;overflow:hidden;background:#f3f2f1}
+.uf-bsc-banner>img{width:auto;height:100%;max-width:none;mask-image:linear-gradient(to right,#000 65%,transparent 100%)}
+.uf-bsc-headline{left:34%;top:10%;font-size:2.5cqw}
+.uf-bsc-description{left:34%;top:45%;font-size:1.45cqw;line-height:1.3}
+.uf-bsc-description br{display:none}
+.uf-bsc-brand{left:34%;bottom:8%;font-size:1.7cqw}
+.uf-bsc-cta{right:4%;bottom:8%;font-size:1.4cqw}
+}
+.uf-new-hero{position:relative;isolation:isolate;overflow:hidden;background:#242424;aspect-ratio:16/9;color:#fff}
+.uf-hero-photo{position:absolute;inset:0;z-index:-2}
+.uf-hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 48%}
+/* Desktop hero photo trial: preserve original subject and product pixels. */
+@media(min-width:768px){
+.uf-hero-photo{overflow:hidden}
+.uf-hero-photo img{transform:scale(1.12);transform-origin:90% 0%}
+.uf-hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;-webkit-backdrop-filter:blur(3px) saturate(1.12);backdrop-filter:blur(3px) saturate(1.12);-webkit-mask-image:linear-gradient(to right,#000 0%,#000 48%,transparent 60%);mask-image:linear-gradient(to right,#000 0%,#000 48%,transparent 60%)}
+}
+.uf-new-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.82) 24%,rgba(0,0,0,.72) 39%,rgba(0,0,0,.38) 51%,rgba(0,0,0,0) 65%);pointer-events:none}
+.uf-hero-copy{height:100%;width:63%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(24px,5vw,68px)}
+.uf-brandline{font-size:clamp(19px,2.5vw,28px);font-weight:700;line-height:1.2;margin-bottom:clamp(18px,3.1vw,36px)}
+.uf-brandline sup{font-size:.42em;vertical-align:super;top:0}
+.uf-brandline span{font-weight:400;color:#D3C0A5;border-left:1px solid #ffffffa0;padding-left:.55em;margin-left:.4em}
+.uf-hero-copy .uf-copy-lead{color:#D3C0A5}
+.uf-hero-copy h1{font-size:clamp(26px,4.8vw,50px);font-weight:700;line-height:1.32;letter-spacing:.01em;margin:0 0 18px;color:#fff;text-shadow:0 1px 6px #0005}
+.uf-hero-copy p{font-size:clamp(13px,1.4vw,18px);line-height:1.8;margin:0 0 24px;color:#fff;text-shadow:0 1px 5px #0007}
+.uf-hero-icons{display:flex;align-items:stretch;color:#fff;gap:0;margin-top:2px}
+.uf-hero-icon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:0 clamp(14px,2.2vw,28px);font-size:clamp(13px,1.5vw,19px);font-weight:600;line-height:1.2;white-space:nowrap}
+.uf-hero-icon:first-child{padding-left:0}
+.uf-hero-icon+.uf-hero-icon{border-left:1px solid #ffffff85}
+.uf-hero-icon svg{width:clamp(37px,5.5vw,64px);height:clamp(37px,5.5vw,64px);display:block;overflow:visible}
+.uf-models{padding:24px 0 28px;border-bottom:1px solid #ddd}
+.uf-models-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
+.uf-models-heading h2{font-size:1.1rem;margin:0;font-weight:700}
+.uf-models-heading a,.uf-inline-link{color:#333;font-size:.84rem;text-underline-offset:3px}
+.uf-model-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.uf-model{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1fr);align-items:center;gap:14px;border:1px solid #d8d8d8;padding:12px 16px;background:#fff;color:#242424;text-decoration:none;min-width:0}
+.uf-model:hover,.uf-model:focus-visible{border-color:#242424;color:#242424}
+.uf-model img{display:block;width:100%;height:clamp(100px,13vw,150px);object-fit:contain}
+.uf-purpose{font-size:.8rem;color:#666;display:block;margin-bottom:3px}
+.uf-model h3{font-size:clamp(18px,2.2vw,26px);font-weight:700;margin:0 0 5px;line-height:1.2}
+.uf-model p{font-size:.85rem;line-height:1.4;margin:0 0 6px;color:#555}
+.uf-model strong{font-size:clamp(17px,1.8vw,23px);font-variant-numeric:tabular-nums}
+.uf-model small{font-size:.7rem;color:#666}
+.uf-more{display:block;font-size:.8rem;text-decoration:underline;text-underline-offset:3px;margin-top:7px}
+.uf-catalog section.section{padding:clamp(26px,4vw,48px) 0;border-color:#ddd}
+.uf-catalog section.section .container-narrow,.uf-models .container-narrow{padding-inline:clamp(14px,3vw,32px)}
+.uf-catalog .section .kicker{font-size:.77rem;letter-spacing:.17em;color:#666;font-weight:650;margin-bottom:7px}
+.uf-catalog .section h2{font-size:clamp(21px,2.7vw,30px);line-height:1.45;font-weight:650;margin-bottom:16px}
+/* 3WAY + Carry on: independent CSS crops of the existing four-scene photo. */
+.uf-catalog #styles{padding:32px 0 28px;text-align:center;background:#fff}
+.uf-catalog #styles .uf-style-inner{max-width:820px;margin-inline:auto;padding-inline:clamp(12px,3vw,28px)}
+.uf-catalog #styles h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;margin:0 0 8px;letter-spacing:.02em}
+.uf-catalog #styles h2 span{color:#8a7658;font-weight:500}
+.uf-style-intro{font-size:.92rem;line-height:1.6;margin:0 0 17px;color:#444}
+.uf-style-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) clamp(12px,2.4vw,24px) minmax(0,1fr);gap:5px;align-items:start}
+.uf-style-item{min-width:0;margin:0}
+.uf-style-photo{position:relative;aspect-ratio:5/6;overflow:hidden;background:#e8e8e8}
+.uf-style-photo img{position:absolute;display:block;max-width:none;width:var(--crop-width);height:auto;left:var(--crop-left);top:var(--crop-top)}
+.uf-style-backpack{--crop-width:300%;--crop-left:-50%;--crop-top:-72.57%}
+.uf-style-briefcase{--crop-width:300%;--crop-left:-181.25%;--crop-top:-73.78%}
+.uf-style-shoulder{--crop-width:274.286%;--crop-left:-30.476%;--crop-top:-162.38%}
+.uf-style-carry{--crop-width:274.286%;--crop-left:-161.905%;--crop-top:-165.08%}
+.uf-style-item figcaption{font-size:clamp(11px,1.5vw,15px);font-weight:600;line-height:1.35;white-space:nowrap;margin-top:8px;letter-spacing:0}
+.uf-style-plus{display:grid;place-items:center;aspect-ratio:1;align-self:center;transform:translateY(-12px);color:#8a7658;font-size:clamp(16px,2.4vw,26px);font-weight:400;line-height:1}
+.uf-style-footer{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin-top:13px;text-align:left}
+.uf-style-note{font-size:.75rem;color:#666;line-height:1.5;margin:0}
+/* Desktop: three continuous diagonal photo panels, plus separate Carry on. */
+@media(min-width:768px){
+.uf-catalog #styles .uf-style-inner{max-width:1000px}
+.uf-catalog #styles h2{font-size:34px;margin-bottom:9px}
+.uf-style-intro{font-size:1rem;margin-bottom:20px}
+.uf-style-grid{container-type:inline-size;grid-template-columns:repeat(3,minmax(0,1fr)) 30px minmax(0,1fr);gap:4px;--style-cut:18px}
+.uf-style-photo{aspect-ratio:auto;height:calc((100cqw - 46px) / 4)}
+.uf-style-backpack .uf-style-photo,.uf-style-briefcase .uf-style-photo{width:calc(100% + var(--style-cut))}
+.uf-style-backpack .uf-style-photo{clip-path:polygon(0 0,100% 0,calc(100% - var(--style-cut)) 100%,0 100%)}
+.uf-style-briefcase .uf-style-photo{clip-path:polygon(var(--style-cut) 0,100% 0,calc(100% - var(--style-cut)) 100%,0 100%)}
+.uf-style-shoulder .uf-style-photo{clip-path:polygon(var(--style-cut) 0,100% 0,100% 100%,0 100%)}
+.uf-style-backpack{--crop-width:228.57%;--crop-left:-14.29%;--crop-top:-71%}
+.uf-style-briefcase{--crop-width:228.57%;--crop-left:-124.49%;--crop-top:-71%}
+.uf-style-shoulder{--crop-width:228.57%;--crop-left:-11.22%;--crop-top:-164.29%}
+.uf-style-carry{--crop-width:228.57%;--crop-left:-124.49%;--crop-top:-164.29%}
+.uf-style-item figcaption{font-size:16px;margin-top:10px}
+.uf-style-plus{transform:translateY(-15px)}
+}
+@media(max-width:767.98px){
+.uf-catalog #styles{padding:22px 0 20px}
+.uf-catalog #styles .uf-style-inner{padding-inline:10px}
+.uf-catalog #styles h2{font-size:23px;margin-bottom:6px}
+.uf-style-intro{font-size:clamp(11px,3.15vw,14px);margin-bottom:12px}
+.uf-style-grid{grid-template-columns:repeat(3,minmax(0,1fr)) 12px minmax(0,1fr);gap:3px}
+.uf-style-item figcaption{font-size:clamp(10px,2.9vw,13px);margin-top:6px}
+.uf-style-plus{transform:translateY(-9px)}
+.uf-style-footer{gap:4px;margin-top:10px}
+.uf-style-note{font-size:.66rem}
+}
+.uf-catalog #movie{background:#f5f5f5}
+.uf-catalog #movie .ratio{border-radius:0!important;box-shadow:none!important}
+.uf-catalog #movie .lead{font-size:.95rem;line-height:1.65}
+.uf-catalog #movie .mx-auto{max-width:800px!important}
+@media(max-width:767.98px){
+.uf-catalog #movie h2{font-size:clamp(13px,4.2vw,17px);line-height:1.45;margin-bottom:6px!important}
+.uf-catalog #movie .lead{font-size:clamp(11px,3.5vw,14px);line-height:1.6}
+.uf-catalog #movie .text-center.mb-4{margin-bottom:12px!important}
+}
+.uf-catalog #common .feature{--bs-gutter-x:clamp(24px,4vw,48px);--bs-gutter-y:14px;margin-top:0;margin-bottom:0!important;padding:25px 0;border-bottom:1px solid #e4e4e4;align-items:center!important}
+.uf-catalog #common .feature:last-child{border-bottom:0;padding-bottom:0}
+.uf-catalog #common .feature img{display:block;width:100%;height:auto;border-radius:0!important}
+.uf-catalog #common .feature h3{font-size:clamp(18px,2vw,23px);font-weight:650;line-height:1.5;margin:0 0 12px!important}
+.uf-catalog #common .feature p,.uf-catalog #common .feature li{font-size:.95rem;line-height:1.85}
+.uf-catalog #common .feature p.text-body-secondary{margin-bottom:10px!important}
+.uf-catalog #common .feature p.small{font-size:.78rem;line-height:1.6}
+.uf-catalog #common .feature a{color:#333;text-underline-offset:3px}
+.uf-catalog #common .uf-circled li::before{border-color:#555;color:#555}
+.uf-catalog #compare,.uf-catalog #size-2r18{background:#f5f5f5}
+.uf-catalog #compare .table-wrap{border-radius:0;box-shadow:none}
+.uf-catalog #size-3rex40 img,.uf-catalog #size-2r18 img,.uf-catalog #options img{border-radius:0!important}
+.uf-catalog #size-3rex40 .bg-light,.uf-catalog #size-2r18 .bg-light{background:#fff!important;border-radius:0!important}
+.uf-catalog #options .opt-card{border-radius:0;box-shadow:none}
+.uf-catalog #faq .accordion{--bs-accordion-active-bg:#f1f1f1;--bs-accordion-active-color:#242424;--bs-accordion-btn-focus-box-shadow:0 0 0 2px #bbb}
+.uf-catalog #faq .accordion-button{font-size:.94rem;line-height:1.6}
+.uf-catalog [id]{scroll-margin-top:calc(var(--header-desktop,64px) + 12px)}
+/* Features: paired desktop cards; mobile retains the original single-column flow. */
+.uf-catalog #common .uf-feature-pair{display:contents}
+.uf-catalog #common .uf-feature-pair>.feature:last-child{border-bottom:1px solid #e4e4e4;padding-bottom:25px}
+@media(min-width:768px){
+.uf-catalog #common .uf-feature-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px);align-items:stretch;padding:25px 0;border-bottom:1px solid #e4e4e4}
+.uf-catalog #common .uf-feature-pair>.feature{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch!important;gap:14px;margin:0!important;padding:0;border:0;min-width:0}
+.uf-catalog #common .uf-feature-pair>.feature:last-child{padding:0;border:0}
+.uf-catalog #common .uf-feature-pair>.feature>div{width:100%;max-width:none;min-width:0;margin:0;padding:0;order:0}
+.uf-catalog #common .uf-feature-pair>.feature>div:first-child{flex:0 0 auto}
+.uf-catalog #common .uf-feature-pair>.feature>div:last-child{flex:1 1 auto}
+.uf-catalog #common .uf-feature-pair>.feature img{aspect-ratio:4/3;object-fit:contain;object-position:center}
+}
+@media(max-width:767.98px){
+.uf-catalog #common .uf-feature-pair>.feature:last-child{padding-bottom:18px}
+}
+@media(max-width:991.98px){
+.uf-catalog [id]{scroll-margin-top:calc(var(--header-mobile,64px) + 12px)}
+}
+@media(max-width:767.98px){
+body.uf-renewal{background:#fff}
+.uf-new-hero{aspect-ratio:4/3}
+.uf-hero-photo{inset:0}
+.uf-hero-photo img{object-position:100% 50%}
+.uf-new-hero::after{background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.48) 39%,rgba(0,0,0,.15) 63%,rgba(0,0,0,0) 85%)}
+.uf-hero-copy{width:68%;padding:12px 8px 12px 16px}
+.uf-brandline{font-size:clamp(14px,3.65vw,21px);margin-bottom:13px}
+.uf-hero-copy h1{font-size:clamp(19px,5.6vw,36px);margin-bottom:10px;white-space:nowrap}
+.uf-hero-copy p{font-size:clamp(11px,3.1vw,17px);line-height:1.55;margin-bottom:13px}
+.uf-hero-icon{gap:3px;padding:0 clamp(8px,2.4vw,18px);font-size:clamp(10px,2.9vw,14px)}
+.uf-hero-icon svg{width:clamp(26px,8vw,46px);height:clamp(26px,8vw,46px)}
+.uf-models{padding:16px 0 20px}
+.uf-model-grid{gap:10px}
+.uf-model{grid-template-columns:1fr;padding:8px 9px 11px;gap:7px}
+.uf-model img{height:clamp(86px,28vw,130px)}
+.uf-purpose{font-size:.71rem}
+.uf-model h3{font-size:1.08rem}
+.uf-model p{font-size:.73rem;min-height:2.05em;margin-bottom:3px}
+.uf-model strong{font-size:1.03rem}
+.uf-model small{font-size:.65rem}
+.uf-more{font-size:.72rem;margin-top:4px}
+
+.uf-catalog #common .feature{padding:18px 0;--bs-gutter-y:12px}
+.uf-catalog #common .feature h3{margin-bottom:7px!important}
+.uf-catalog #common .feature p,.uf-catalog #common .feature li{font-size:.9rem;line-height:1.8}
+.uf-catalog #compare .table{font-size:.78rem}
+.uf-catalog #compare .table th,.uf-catalog #compare .table td{padding:.42rem}
+.uf-catalog #compare tbody th{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){.uf-renewal .sticky-cta{animation:none}}
+</style>
 </head>
-<body>
+<body class="uf-renewal">
   <!-- 共通ヘッダー -->
   <div data-include="/includes/header.html" aria-busy="true"></div>
 
-  <!-- サブナビ（固定） -->
-  <nav class="subnav-shadow" style="position:sticky; top: var(--header-desktop, 64px); z-index:1020; background:#fff; border-bottom:1px solid var(--line);">
-    <div class="container container-narrow">
-      <ul class="nav gap-2 py-2 small flex-wrap">
-        <li class="nav-item"><a class="nav-link px-2" href="#compare">サイズ比較</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#size-3rex40">3REX-40</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#size-2r18">2R-18</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#options">オプション</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#faq">FAQ</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <main>
+  <main class="uf-catalog">
 
     <!-- ADDEVAのご紹介 -->
 <!--
@@ -185,87 +364,67 @@
 </div>
 -->
 
-<!-- Beatas BSC-20 バナー -->
-<div class="container container-narrow pb-2 pb-md-3">
-  <a href="/product/bsc20/" class="d-block" aria-label="Beatas BSC-20 ソフトキャリーケースを見る">
-    <img
-      src="/assets/img/items/bsc20/BSC20_Banner_3079-511_2.jpg"
-      alt="丈夫さと飽きのこないデザインで選ばれる Beatas BSC-20 ソフトキャリーケース"
-      class="img-fluid w-100">
+<!-- Beatas BSC-20 バナー：写真とHTMLコピーを分離 -->
+<div class="uf-bsc-banner-wrap">
+  <a href="/product/bsc20/" class="uf-bsc-banner" aria-label="Beatas BSC-20 ソフトキャリーケース 詳しく見る">
+    <img src="/assets/img/items/bsc20/bsc20_banner02.webp" alt="Beatas BSC-20 ソフトキャリーケース4モデル" width="2172" height="353">
+    <div class="uf-bsc-copy">
+      <span class="uf-bsc-headline">丈夫だから、また選ばれる。</span>
+      <span class="uf-bsc-description">飽きのこないデザインで、リピート購入の多い<br>ソフトキャリー</span>
+      <span class="uf-bsc-brand">Beatas BSC-20</span>
+      <span class="uf-bsc-cta">詳しく見る <span aria-hidden="true">›</span></span>
+    </div>
   </a>
 </div>
 
-   <!-- Top HERO（クリア表示に最適化） -->
-<section class="hero uf-hero">
-  <div class="container container-narrow">
-    <div class="row g-4 align-items-stretch">
-      <!-- 左：背景画像＋コピー -->
-      <div class="col-12 col-lg-7 col-left">
-        <div class="bg-wrap">
-          <img
-            src="/assets/img/urbanflex/urbanflex_20260722_left.jpg"
-            alt="都市の通勤風景と3WAYビジネスリュック ADDEVA UrbanFlex"
-            class="uf-bg">
-          <div class="uf-tint"></div>
-        </div>
-
-        <div class="copy">
-          <div class="uf-head">
-            <div class="eyebrow">Flagship – ADDEVA UrbanFlex</div>
-            <h1 class="uf-title">2アクションで<br/>ビジネスバッグ。</h1>
-          </div>
-          <div class="uf-sub">
-            <p class="lead">防水・軽量の3WAYビジネスリュック＆ビジネスバッグ。<br/>17インチPC対応で、通勤から出張までカバーします。</p>
-            
-            <!-- ファーストビュー用CTAボタン -->
-            <div class="d-flex gap-2 mt-4 flex-wrap">
-              <a class="btn btn-dark rounded-pill px-4" href="#size-3rex40">Amazonでもっと見る</a>
-            </div>
-
-          </div>
-        </div>
+<!-- TYPE A: 全面写真＋HTMLコピー・SVGアイコン -->
+<section class="uf-new-hero" aria-labelledby="uf-hero-title">
+  <div class="uf-hero-photo"><img src="/assets/img/items/urbanflex/urbanflex_hero02.webp" alt="都市の通勤風景と3WAYビジネスリュック ADDEVA UrbanFlex" fetchpriority="high"></div>
+  <div class="uf-hero-copy">
+    <div class="uf-brandline">ADDEVA<sup>®</sup> <span>UrbanFlex</span></div>
+    <h1 id="uf-hero-title">2アクションで<br>ビジネスバッグ。</h1>
+    <p><span class="uf-copy-lead">通勤から出張まで。</span><br>防水・軽量の3WAYビジネスリュック。</p>
+    <div class="uf-hero-icons" aria-label="UrbanFlexの特徴">
+      <div class="uf-hero-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 7C34 21 18 35 18 48a22 22 0 0 0 44 0C62 35 46 21 40 7Z"/><path d="M41 61Q53 58 53 47"/></svg>
+        <span>防水</span>
       </div>
-
-      <!-- 右：コラージュ画像＋SEO対応HTMLテキスト -->
-      <div class="col-12 col-lg-5">
-        <div class="uf-modes-panel rounded-4">
-          <div class="uf-modes-canvas">
-            <img
-              src="/assets/img/urbanflex/urbanflex_20260722_right.jpg"
-              alt="UrbanFlexをバックパック、ビジネスバッグ、ショルダーバッグ、キャリーオンで使用するイメージ"
-              class="uf-modes-image">
-
-            <div class="uf-modes-title">
-              <span class="uf-modes-title-main">3WAY</span>
-              <span class="uf-modes-title-sub" lang="en">+ Carry on</span>
-            </div>
-
-            <div class="uf-mode-label uf-mode-backpack">
-              <span class="uf-mode-en" lang="en">BACKPACK</span>
-              <span class="uf-mode-jp">リュック</span>
-            </div>
-
-            <div class="uf-mode-label uf-mode-briefcase">
-              <span class="uf-mode-en" lang="en">BRIEFCASE</span>
-              <span class="uf-mode-jp">ビジネス<br>バッグ</span>
-            </div>
-
-            <div class="uf-mode-label uf-mode-shoulder">
-              <span class="uf-mode-en" lang="en">SHOULDER BAG</span>
-              <span class="uf-mode-jp">ショルダー<br>バッグ</span>
-            </div>
-
-            <div class="uf-mode-label uf-mode-carry">
-              <span class="uf-mode-en" lang="en">CARRY ON</span>
-              <span class="uf-mode-jp">キャリー<br>オン</span>
-            </div>
-
-            <p class="uf-modes-note">
-              ※ショルダーバッグ用のストラップは付属しません
-            </p>
-          </div>
-        </div>
+      <div class="uf-hero-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 73Q17 66 24 64C32 35 48 16 76 9Q78 21 74 29L62 35L72 36Q68 44 61 48L49 51L59 53Q49 62 24 64Z"/><path d="M45 34Q47 23 57 18"/></svg>
+        <span>軽量</span>
       </div>
+      <div class="uf-hero-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 27L34 11Q40 2 46 11L62 36M51 32L63 38L65 25M68 46L75 59Q82 71 69 71H40M49 63L38 71L49 79M28 71H13Q1 71 8 59L23 34M12 38L24 32L27 44"/><text x="40" y="52" font-size="10" font-weight="600" text-anchor="middle" fill="currentColor" stroke="none">3WAY</text></svg>
+        <span>3WAY</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="styles" class="section uf-styles" aria-labelledby="uf-style-heading">
+  <div class="uf-style-inner">
+    <h2 id="uf-style-heading" lang="en">3WAY <span>+ Carry on</span></h2>
+    <p class="uf-style-intro">3つの持ち方。さらにスーツケースにも装着可能。</p>
+    <div class="uf-style-grid">
+      <figure class="uf-style-item uf-style-backpack">
+        <div class="uf-style-photo"><img src="/assets/img/urbanflex/urbanflex_20260722_right.jpg" alt="背負って使用するUrbanFlex" loading="lazy" decoding="async"></div>
+        <figcaption>リュック</figcaption>
+      </figure>
+      <figure class="uf-style-item uf-style-briefcase">
+        <div class="uf-style-photo"><img src="/assets/img/urbanflex/urbanflex_20260722_right.jpg" alt="ビジネスバッグとして手に持ったUrbanFlex" loading="lazy" decoding="async"></div>
+        <figcaption>手持ち</figcaption>
+      </figure>
+      <figure class="uf-style-item uf-style-shoulder">
+        <div class="uf-style-photo"><img src="/assets/img/urbanflex/urbanflex_20260722_right.jpg" alt="肩掛けストラップを使ったUrbanFlex" loading="lazy" decoding="async"></div>
+        <figcaption>肩掛け</figcaption>
+      </figure>
+      <span class="uf-style-plus" aria-hidden="true">+</span>
+      <figure class="uf-style-item uf-style-carry">
+        <div class="uf-style-photo"><img src="/assets/img/urbanflex/urbanflex_20260722_right.jpg" alt="スーツケースのハンドルに取り付けたUrbanFlex" loading="lazy" decoding="async"></div>
+        <figcaption>キャリーオン</figcaption>
+      </figure>
+    </div>
+    <div class="uf-style-footer">
+      <p class="uf-style-note">※ショルダーバッグ用のストラップは付属しません。</p>
     </div>
   </div>
 </section>
@@ -277,7 +436,7 @@
       <div class="kicker">Movie</div>
       <h2 class="mb-3">動画で見る UrbanFlex (※音声あり)</h2>
       <p class="lead mb-0">
-        3WAYの切り替えや、UrbanFlexならではの機能・収納設計を動画でご紹介します。
+        3WAYの切り替えや、UrbanFlexならではの<br class="d-md-none">機能・収納設計を動画でご紹介します。
       </p>
     </div>
 
@@ -303,162 +462,166 @@
         <h2>3WAYビジネスリュック「UrbanFlex」の共通特徴（2R-18 / 3REX-40）</h2>
 
         <!-- X) Ultra Light Design -->
-        <div class="row g-4 align-items-start mb-4 feature" id="quick-fix-strap">
+        <div class="uf-feature-pair">
+        <div class="row g-4 align-items-start mb-4 feature" id="ultra-light">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/urbanflex/uf02.jpg" alt="“ultra light design” 超軽量ビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/uf02.jpg" alt="“ultra light design” 超軽量ビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
             <h3 class="h5 mb-2">“Ultra Light Design”</h3>
-            <p class="mb-1 text-body-secondary">思わず声が出る軽さを実現。</p><br/>
-            <p class="mb-0">
-              軽量かつ防水性に優れた高品質素材を贅沢に使用し、これだけの多機能性とサイズを有しながら、<b>2R-18(2room)でわずか1.1kg</b>（付属品除く）という驚きの軽量化を実現しました。手に取った瞬間、「軽い！？」と思わず声に出してしまうほどの軽さ。ビジネスリュックとして毎日の通勤や出張での負担を大幅に軽減し、長時間の移動も快適にサポートします。
-            </p>
+            <p class="mb-1"><strong>思わず声が出る軽さ。</strong></p>
+            <p class="mb-0">軽量かつ防水性に優れた素材を採用。多機能ながら、2R-18でわずか1.1kg（付属品除く）を実現しました。</p>
           </div>
         </div>
         
         <!-- 1) AquaShield -->
-        <div class="row g-4 align-items-start mb-4 feature">
+        <div class="row g-4 align-items-start mb-4 feature uf-reverse">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/uf_waterproof3.jpg" alt="“AquaShield” 防水軽量ビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/uf_waterproof3.jpg" alt="“AquaShield” 防水軽量ビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“AquaShield” 防水軽量ビジネスリュック</h3><br/>
-            <p class="mb-2">毎日の使用を想定し、防水性と軽量性を高次元で両立したビジネスリュックです。止水ジッパーを贅沢に使用し、単に防水素材を使用するだけではなく、降雨テストを繰り返しながら、設計・縫製まで徹底的に見直しました。突然の雨にも中身を守り、ビジネスバッグとしてもストレスフリーな移動を実現します。</p>
-            <p class="small text-body-secondary mb-0">※浸水、長時間降雨への防水性はありません。リュック使用時のみ想定。</p>
+            <h3 class="h5 mb-2">“AquaShield”</h3>
+            <p class="mb-1"><strong>突然の雨にも安心を。</strong></p>
+            <p class="mb-2">防水素材と止水ジッパーを採用。繰り返し降雨テストを行い、設計・縫製に至るまで防水性を追求しました。</p>
+            <p class="small text-body-secondary mb-0">※浸水・長時間の降雨には対応していません。リュック使用時のみ想定。</p>
           </div>
+        </div>
         </div>
 
         <!-- 2) Flexible room -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/9_4.jpg" alt="“Flexible room” 自在な収納空間を備えたビジネスバッグ">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/9_4.jpg" alt="“Flexible room” 自在な収納空間を備えたビジネスバッグ">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Flexible room”</h3>
-            <p class="mb-0">荷物量に応じて形が変わる自在な収納空間。</p><br/>
-            <p>
-              「いつも同じ場所に収納して、迷わず取り出したい。」<br/>
-              2ルーム以上でポケットが豊富なリュックを選べば解決すると思われがちですが、実際に使ってみると意外にうまくいかないものです。ある部分はパンパンに膨らみ、別の部分はスカスカになって、バッグ全体が型崩れを起こしてしまいます。<br/>
-              そんな悩みを解決するのが、独自の「フレキシブルルーム」。仕切り板にマチを設けることで、収納物の量に応じて柔軟に形を変え、常に美しいシルエットを保ちます。荷物が少ない日でも多い日でも、ビジネスバッグとして型崩れすることなく快適にお使いいただけます。<br/>
-            </p>
+            <h3 class="h5 mb-2">“Flexible Room”</h3>
+            <p class="mb-1"><strong>荷物に合わせて変化する収納空間。</strong></p>
+            <p class="mb-2">収納室が多くても、一方はパンパンに膨らみ、もう一方はスカスカ。そんな経験はありませんか？</p>
+            <p class="mb-0">仕切り板にマチを設けることで、それぞれの収納室が荷物の量に応じて柔軟に変化。収納場所を変えることなく、バッグ全体の容量を効率よく活用でき、美しいシルエットも保ちます。</p>
           </div>
         </div>
                       
         <!-- 4) Smart Expandable Zip（3REX-40のみ） -->
-        <div class="row g-4 align-items-start mb-4 feature">
+        <div class="row g-4 align-items-start mb-4 feature uf-reverse">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/14_3.jpg" alt="“Smart Expandable Zip” スマートエキスパンダブルジッパー付きビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/14_3.jpg" alt="“Smart Expandable Zip” スマートエキスパンダブルジッパー付きビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Smart Expandable Zip”<br/> スマートエキスパンダブルジッパー</h3><p class="small text-danger mb-0">※この機能は <strong>3REX-40</strong> のみ搭載です。</p><br/>
-            <p class="mb-2">ADDEVAの拡張ジッパーは、収納室を増やすのではなく、<b>メイン収納室そのものを広げる</b>設計です。これにより、幅のあるアイテムもスムーズに収納できます。さらに、「Wスライダー」を採用することで、下部のみをスマートに拡張可能。お弁当箱や少し大きめのアイテムを収納したい時に、必要な分だけ容量をアップできる便利な機能で、ビジネスバッグ兼トラベルリュックとして活躍します。</p>
+            <h3 class="h5 mb-2">“Smart Expandable Zip”</h3>
+            <p class="mb-1"><strong>必要なときに、必要な分だけ拡張。</strong></p>
+            <p class="mb-2">収納室を増やすのではなく、メイン収納室そのものを拡張する設計。</p>
+            <p class="mb-2">さらに、Wスライダーの採用により、バッグの下部だけを拡張できます。お弁当箱など幅のある荷物を収納する際も、バッグ全体を膨らませる必要がありません。</p>
+            <p class="small text-danger mb-0">※3REX-40のみ搭載。</p>
           </div>
+        </div>
         </div>
 
         <!-- X) Quick Fix Strap -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature" id="quick-fix-strap">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/urbanflex/uf06.jpg" alt="“Quick Fix Strap” ショルダーストラップを簡単に固定できるビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/uf06.jpg" alt="“Quick Fix Strap” ショルダーストラップを簡単に固定できるビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
             <h3 class="h5 mb-2">“Quick Fix Strap”</h3>
-            <p class="mb-1 text-body-secondary">訪問先の直前まで、リュックスタイルで移動。</p><br/>
-            <p class="mb-0">
-              従来の3wayバッグは、ブリーフケースモードにする際、ショルダーストラップをジッパー内に完全収納する必要があり、手間と時間がかかっていました。ADDEVAは、ストラップを収納するのではなく、本体に固定する方式を採用。これにより、<b>わずか2アクションで収納できる</b>ので、訪問先の直前までリュックとして快適に移動し、到着と同時にビジネスバッグ（ブリーフケース）スタイルへ瞬時に変身できます。
-            </p>
+            <p class="mb-1"><strong>わずか2アクションでビジネスバッグへ。</strong></p>
+            <p class="mb-0">ストラップを収納するのではなく、本体に固定する方式を採用。訪問先の直前までリュックで快適に移動し、わずか2アクションでビジネスバッグへ切り替えられます。</p>
           </div>
         </div>
         
         <!-- X) Detach Pocket -->
-        <div class="row g-4 align-items-start mb-4 feature" id="quick-fix-strap">
+        <div class="row g-4 align-items-start mb-4 feature uf-reverse" id="detach-pocket">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/urbanflex/13_2.jpg" alt="“Detach Pocket” 脱着式大ポケットを装備したビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/13_2.jpg" alt="“Detach Pocket” 脱着式大ポケットを装備したビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
             <h3 class="h5 mb-2">“Detach Pocket”</h3>
-            <p class="mb-1 text-body-secondary">脱着式大型ポケット</p><br/>
-            <p class="mb-0">
-              メインルーム上部に配置された大ポケットは、メガネなど“すぐ取り出したい大きめ小物”をスマートに収納。<br/>取り外せばサコッシュとして持ち出せる2WAY仕様。<br/>移動中〜現地まで使い方が広がります。
-            </p>
+            <p class="mb-1"><strong>取り外して、そのまま持ち出せる。</strong></p>
+            <p class="mb-2">メインルーム上部に、メガネなどの大きめの小物もサッと取り出せる大型ポケットを配置。</p>
+            <p class="mb-0">さらに、ポケットを取り外せばサコッシュに。出張先や旅行先で、リュックを置いて身軽に出かけたいときにも便利です。</p>
           </div>
+        </div>
         </div>
         
         <!-- 5) 3D Ergo Back Panel -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/15.jpg" alt="“3D Ergo Back Panel” 疲れを軽減させる背面設計のビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/15.jpg" alt="“3D Ergo Back Panel” 疲れを軽減させる背面設計のビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“3D Ergo Back Panel”<br/> 疲れを軽減させる背面設計</h3><br/>
-            <p class="mb-0">
-              ショルダーストラップは幅広8cmで、クッション性の高い3Dメッシュを採用。肩の角度にフィットし、肩への負担を軽減します。背面は全面に3Dメッシュを採用し、十字の通気ルートを確保することで背中の蒸れを効果的に低減。ビジネスリュックとして、人間工学に基づいた設計により、長時間の使用でも快適な背負い心地を実現します。
-            </p>
+            <h3 class="h5 mb-2">“3D Ergo Back Panel”</h3>
+            <p class="mb-1"><strong>長時間の移動も快適に。</strong></p>
+            <p class="mb-0">幅広8cmのショルダーストラップが肩への負担を軽減。背面には3Dメッシュと十字の通気ルートを採用し、蒸れを抑えます。</p>
           </div>
         </div>
         <!-- 6) Wet Safe Pocket -->
-        <div class="row g-4 align-items-start mb-4 feature" id="wet-safe-pocket">
+        <div class="row g-4 align-items-start mb-4 feature uf-reverse" id="wet-safe-pocket">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/16.jpg" alt="“Wet Safe Pocket” 濡れた傘も入れられるペットボトルポケット付きビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/16.jpg" alt="“Wet Safe Pocket” 濡れた傘も入れられるペットボトルポケット付きビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Wet Safe Pocket”<br/> 濡れた傘も入れられるペットボトルポケット</h3><br/>
-            <p class="mb-0">
-              3wayビジネスリュックやビジネスバッグでペットボトルポケットを備えたものは多くありません。しかし、ADDEVA UrbanFlexはリュックとしての使用時間が長い方のために設計しているため、専用のペットボトルポケットを装備しました。ポケット底部にメッシュ素材を採用し、水分が下に流れる構造になっているので、ペットボトルはもちろん、濡れた折りたたみ傘を収納する際にも重宝します。
-            </p>
+            <h3 class="h5 mb-2">“Wet Safe Pocket”</h3>
+            <p class="mb-1"><strong>濡れた傘も収納できる。</strong></p>
+            <p class="mb-0">底部に水分を逃がすメッシュ素材を採用。ペットボトルはもちろん、濡れた折りたたみ傘の収納にも便利です。</p>
           </div>
+        </div>
         </div>
 
         <!-- 7) Smart Access Strap -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature" id="smart-access-strap">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/urbanflex/17.jpg" alt="“Smart Access Strap” ショルダーストラップポケット付きビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/urbanflex/17.jpg" alt="“Smart Access Strap” ショルダーストラップポケット付きビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Smart Access Strap”<br/> ショルダーストラップポケット</h3><br/>
-            <p class="mb-0">
-              リュックのショルダーストラップに、スマホと交通カードサイズのポケットを搭載。混雑した電車内でスマホが収納できず、「ここにポケットがあったらいいのに」と思ったことはありませんか？ADDEVAは、まさにそこにポケットを作りました。開発では、外観と機能の両立にポイントを置き、部分的に伸縮素材を使用することで、ポケットが目立たない設計になっています。ポケットのない服装で出かけた日、歩きながら連絡を待っているときなどに重宝します。携帯電話を湾曲から守る構造になっているので、安心して収納できます。
-            </p>
-            <p class="small text-danger mb-0">※カードポケットに、スキミング防止機能はございません。スキミング防止カードケースのご利用を推奨しています。</p>
+            <h3 class="h5 mb-2">“Smart Access Strap”</h3>
+            <p class="mb-1"><strong>スマホも交通カードも、手元に。</strong></p>
+            <p class="mb-2">ショルダーストラップにスマホと交通カード用のポケットを搭載。</p>
+            <p class="mb-2">部分的に伸縮素材を使用し、ポケットの存在を感じさせないスマートな外観と使いやすさを両立。スマホを湾曲から守る構造も採用しています。</p>
+            <p class="small text-danger mb-0">※スキミング防止機能はありません。対策用カードケースのご利用を推奨します。</p>
           </div>
         </div>
 
         <!-- 8) Immigration Access Pocket -->
-        <div class="row g-4 align-items-start mb-4 feature">
+        <div class="row g-4 align-items-start mb-4 feature uf-reverse">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/18.jpg" alt="“Immigration Access Pocket” 空港利用を想定したスマート収納付きビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/18.jpg" alt="“Immigration Access Pocket” 空港利用を想定したスマート収納付きビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Immigration Access Pocket”<br/> 空港利用を想定したスマート収納</h3><br/>
-            <p class="mb-0">
-              ADDEVA UrbanFlexは、出張や旅行でも快適に使えるよう設計された3WAYビジネスリュックです。空港での保安検査や搭乗手続きでは、長蛇の列に並ぶこともあり、機内持ち込みスーツケースにオンキャリーして使用したい方も多いのではないでしょうか。ADDEVA UrbanFlexは、オンキャリーして使用する際に最も便利な位置にポケットを配置しました。また、リュックを前に抱えて持つときにもスムーズにアクセスできます。ポケットはパスポートケースがすっぽり入るサイズで、普段使いでも、マスクやモバイルバッテリー、イヤホンなどの小物を整理して保管できるよう設計しています。
-            </p>
+            <h3 class="h5 mb-2">“Immigration Access Pocket”</h3>
+            <p class="mb-1"><strong>空港での長い列も、手ぶらで快適に。</strong></p>
+            <p class="mb-2">スーツケースにキャリーオンしたまま、パスポートケースをスムーズに取り出せる位置にポケットを配置。</p>
+            <p class="mb-0">保安検査や搭乗手続きの列でも、パスポートケースを手に持ち続ける必要がなく、手ぶらで並べます。リュックを前に抱えたときにもアクセスしやすい設計です。</p>
           </div>
+        </div>
         </div>
 
         <!-- 9) Rain Lock cable hole -->
+        <div class="uf-feature-pair">
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/19.jpg" alt="“Rain Lock cable hole” 防水ケーブルホール付きビジネスリュック">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/19.jpg" alt="“Rain Lock cable hole” 防水ケーブルホール付きビジネスリュック">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Rain Lock cable hole”<br/>防水ケーブルホール</h3><br/>
-            <p class="mb-0">
-              PCルーム内のモバイルバッテリーから、スマートにケーブルを引き出すことができます。ケーブルは、ショルダーストラップ上の専用ガイドを通して、ショルダーストラップポケットの携帯電話に接続可能。ケーブルホールは、独自の防水設計により、雨水の浸入をシャットアウト。従来のUSB接続ポートとは異なり、物理的な接続部がないため、長期使用による接触不良のリスクを根本から排除しています。
-            </p>
+            <h3 class="h5 mb-2">“Rain Lock Cable Hole”</h3>
+            <p class="mb-1"><strong>移動中の充電もスマートに。</strong></p>
+            <p class="mb-0">防水ケーブルホールと専用ガイドで、収納したモバイルバッテリーからスマホへ直接接続。USB接続ポートを介さないため、ポート自体の接触不良を心配する必要もありません。</p>
           </div>
         </div>
 
         <!-- 10) Garment Guard -->
-        <div class="row g-4 align-items-start feature">
+        <div class="row g-4 align-items-start feature uf-reverse">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3" src="/assets/img/items/urbanflex/20.jpg" alt="“Garment Guard” シワを防止する衣類収納スペース付きビジネスバッグ">
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async" src="/assets/img/items/urbanflex/20.jpg" alt="“Garment Guard” シワを防止する衣類収納スペース付きビジネスバッグ">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Garment Guard”<br/>シワを防止する衣類収納スペース</h3><br/>
-            <p class="mb-0">
-              ビジネスルームの書類ポケットは、ジャケット等の衣類をシワを付けずに保管できる多機能ポケットです。衣類収納としてご使用される際は、両サイドのスライダーを開けてから収納し、スライダーを閉めて衣類をホールドして使用します。出張用ビジネスバッグとしても活用しやすい設計です。
-            </p>
+            <h3 class="h5 mb-2">“Garment Guard”</h3>
+            <p class="mb-1"><strong>ジャケットも美しく収納。</strong></p>
+            <p class="mb-0">書類ポケットを衣類収納としても活用可能。両サイドのジッパーで衣類をホールドし、移動中のシワを抑えます。</p>
           </div>
+        </div>
         </div>
 
                 <!-- X) Smart Pockets -->
@@ -482,23 +645,20 @@
             
         <div class="row g-4 align-items-start mb-4 feature">
           <div class="col-12 col-md-6">
-            <img class="img-fluid rounded-3"
+            <img class="img-fluid rounded-3" loading="lazy" decoding="async"
                  src="/assets/img/items/urbanflex/UF_smart_pokets.jpg"
                  alt="“Smart Pockets” 時短を叶えるビジネスリュックの収納設計">
           </div>
           <div class="col-12 col-md-6">
-            <h3 class="h5 mb-2">“Smart Pockets”<br/> 時短を叶える収納設計</h3>
-            <p class="mb-2">
-              よく使う物に“最短動線”でアクセスできるよう、UrbanFlexは細部まで工夫した収納を随所に配置。
-              電車内・移動中・出張時など、ビジネスシーンごとに最適な取り出しやすさを追求したビジネスリュックです。
-            </p><br/>
+            <h3 class="h5 mb-2">“Smart Pockets”</h3>
+            <p class="mb-1"><strong>使いたいものに、最短動線でアクセス。</strong></p>
             <ol class="uf-circled mb-0">
-              <li data-num="1"><b>ショルダーストラップポケット</b>：スマホとカードサイズのポケットを装備。<a href="#smart-access-strap">詳細はこちら</a></li>
-              <li data-num="2"><b>隠しポケット</b>：PCルーム中央に、財布やパスポートケースが入る隠しポケットを装備。横持ちでもリュック使用でも、スムーズに出し入れ出来ます。</li>
-              <li data-num="3"><b>水筒（ペットボトル）ポケット</b>：水筒や濡れた折りたたみ傘の収納に。<a href="#wet-safe-pocket">詳細はこちら</a></li>
-              <li data-num="4"><b>フロント上部ポケット</b>：自転車や車のキーなど、毎日使う小物を整理して保管できます。</li>
-              <li data-num="5"><b>フロント下部ポケット</b>：内部にスマートフォン用ポケットを2つ装備。斜め配置で、横持ち時でも取り出しやすい工夫を施しています。</li>
-              <li data-num="6"><b>フロント大ポケット</b>：雑誌やノートが入る大型サイズ。毎日使う鍵を取り付けられるストラップフックと専用ポケットを装備します。</li>
+              <li data-num="1"><b><a href="#smart-access-strap">ショルダーストラップ</a></b>：スマホ・交通カード専用収納。</li>
+              <li data-num="2"><b>隠しポケット</b>：財布やパスポートケースを収納。縦持ち・横持ちの両方でアクセス可能。</li>
+              <li data-num="3"><b><a href="#wet-safe-pocket">水筒・ペットボトル</a></b>：濡れた折りたたみ傘も収納可能。</li>
+              <li data-num="4"><b>フロント上部</b>：車や自転車の鍵など、小物の収納に。</li>
+              <li data-num="5"><b>フロント下部</b>：横持ちでも取り出しやすい、斜め配置のスマホ用ポケット2つ。</li>
+              <li data-num="6"><b>フロント大</b>：雑誌やノートの収納に。鍵用ストラップフックと専用ポケットを装備。</li>
             </ol>
             <p class="small text-body-secondary mt-2 mb-0">※モデルにより一部仕様が異なる場合があります。</p>
           </div>
@@ -508,6 +668,16 @@
     </section>
 
 <!-- サイズ比較 -->
+<section id="models" class="uf-models">
+  <div class="container container-narrow">
+    <div class="uf-models-heading"><h2>2つのモデル</h2><a href="#compare">仕様を比較する →</a></div>
+    <div class="uf-model-grid">
+      <a class="uf-model" href="#size-3rex40"><img src="/assets/img/items/urbanflex/3REX-40_top_2.jpg" alt="UrbanFlex 3REX-40" decoding="async"><div><span class="uf-purpose">通勤・出張・旅行</span><h3>3REX-40</h3><p>20–40L / 3ルーム・拡張</p><strong>¥14,800</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
+      <a class="uf-model" href="#size-2r18"><img src="/assets/img/items/urbanflex/2R-18_top_1.jpg" alt="UrbanFlex 2R-18" decoding="async"><div><span class="uf-purpose">毎日の通勤・訪問</span><h3>2R-18</h3><p>18L / 2ルーム</p><strong>¥11,760</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
+    </div>
+  </div>
+</section>
+
 <section id="compare" class="section">
   <style>
     #compare .table-wrap { border: 1px solid rgba(0,0,0,.08); border-radius: .75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.04); }
@@ -631,7 +801,7 @@
           <div class="col-12 col-lg-6">
             <ul>
               <li><span class="quote" data-quote="2r18-1">2ルーム（ビジネスルーム / メインルーム)</span></li>
-              <li><span class="quote" data-quote="2r18-2">18Ｌ / 1.1kg/41 × 30.5 × 14 cm<span></li>
+              <li><span class="quote" data-quote="2r18-2">18Ｌ / 1.1kg/41 × 30.5 × 14 cm</span></li>
               <li><span class="quote" data-quote="2r18-3">※メインルームにPCポケット有/拡張マチは無し。</span></li>
             </ul>
 
@@ -822,6 +992,8 @@
   </div>
 </section>
 
+
+  </main>
 
   <!-- 共通フッター -->
   <div data-include="/includes/footer.html" aria-busy="true"></div>
