@@ -137,17 +137,21 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-renewal .uf-catalog{max-width:1120px;width:100%;margin-inline:auto;background:#fff}
 .uf-catalog>.container-narrow{padding-inline:0}
 .uf-catalog>.container-narrow img{display:block}
-.uf-new-hero{position:relative;isolation:isolate;overflow:hidden;background:#444;aspect-ratio:2.15/1;color:#fff}
-.uf-hero-photo{position:absolute;inset:0 0 0 32%;z-index:-2}
+.uf-new-hero{position:relative;isolation:isolate;overflow:hidden;background:#242424;aspect-ratio:16/9;color:#fff}
+.uf-hero-photo{position:absolute;inset:0;z-index:-2}
 .uf-hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 48%}
-.uf-new-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#444 0%,#444 26%,#303030e8 34%,#23232370 49%,transparent 72%);pointer-events:none}
-.uf-hero-copy{height:100%;width:60%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(22px,4.7vw,56px)}
-.uf-brandline{font-size:clamp(19px,2.5vw,32px);font-weight:700;line-height:1.2;margin-bottom:clamp(18px,3.5vw,38px)}
-.uf-brandline span{font-weight:400}
-.uf-hero-copy h1{font-size:clamp(26px,3.7vw,46px);font-weight:700;line-height:1.35;letter-spacing:.01em;margin:0 0 18px;color:#fff;text-shadow:0 1px 6px #0005}
+.uf-new-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.53) 35%,rgba(0,0,0,.20) 57%,rgba(0,0,0,0) 76%);pointer-events:none}
+.uf-hero-copy{height:100%;width:63%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(24px,5vw,68px)}
+.uf-brandline{font-size:clamp(19px,2.5vw,32px);font-weight:700;line-height:1.2;margin-bottom:clamp(18px,3.1vw,36px)}
+.uf-brandline sup{font-size:.42em;vertical-align:super;top:0}
+.uf-brandline span{font-weight:400;border-left:1px solid #ffffffa0;padding-left:.55em;margin-left:.4em}
+.uf-hero-copy h1{font-size:clamp(26px,4.8vw,62px);font-weight:700;line-height:1.32;letter-spacing:.01em;margin:0 0 18px;color:#fff;text-shadow:0 1px 6px #0005}
 .uf-hero-copy p{font-size:clamp(13px,1.4vw,18px);line-height:1.8;margin:0 0 24px;color:#fff;text-shadow:0 1px 5px #0007}
-.uf-hero-link{display:inline-flex;gap:22px;align-items:center;justify-content:space-between;color:#242424;background:#fff;border:1px solid #fff;padding:11px 19px;font-size:.92rem;font-weight:650;text-decoration:none;line-height:1.3}
-.uf-hero-link:hover,.uf-hero-link:focus-visible{background:#eee;color:#111}
+.uf-hero-icons{display:flex;align-items:stretch;color:#fff;gap:0;margin-top:2px}
+.uf-hero-icon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:0 clamp(14px,2.2vw,28px);font-size:clamp(13px,1.5vw,19px);font-weight:600;line-height:1.2;white-space:nowrap}
+.uf-hero-icon:first-child{padding-left:0}
+.uf-hero-icon+.uf-hero-icon{border-left:1px solid #ffffff85}
+.uf-hero-icon svg{width:clamp(37px,5.5vw,64px);height:clamp(37px,5.5vw,64px);display:block;overflow:visible}
 .uf-models{padding:24px 0 28px;border-bottom:1px solid #ddd}
 .uf-models-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
 .uf-models-heading h2{font-size:1.1rem;margin:0;font-weight:700}
@@ -198,13 +202,14 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 body.uf-renewal{background:#fff}
 .uf-new-hero{aspect-ratio:4/3}
 .uf-hero-photo{inset:0}
-.uf-hero-photo img{object-position:50% 45%}
-.uf-new-hero::after{background:linear-gradient(90deg,#000b,#0008 37%,#0002 61%,transparent 83%)}
-.uf-hero-copy{width:66%;padding:14px 12px 14px 16px}
+.uf-hero-photo img{object-position:100% 50%}
+.uf-new-hero::after{background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.48) 39%,rgba(0,0,0,.15) 63%,rgba(0,0,0,0) 85%)}
+.uf-hero-copy{width:68%;padding:12px 8px 12px 16px}
 .uf-brandline{font-size:clamp(16px,4.8vw,27px);margin-bottom:13px}
-.uf-hero-copy h1{font-size:clamp(20px,5.9vw,36px);margin-bottom:10px}
-.uf-hero-copy p{font-size:clamp(11px,3.25vw,17px);line-height:1.55;margin-bottom:13px}
-.uf-hero-link{padding:8px 11px;gap:10px;font-size:.78rem}
+.uf-hero-copy h1{font-size:clamp(19px,5.6vw,36px);margin-bottom:10px;white-space:nowrap}
+.uf-hero-copy p{font-size:clamp(11px,3.1vw,17px);line-height:1.55;margin-bottom:13px}
+.uf-hero-icon{gap:3px;padding:0 clamp(8px,2.4vw,18px);font-size:clamp(10px,2.9vw,14px)}
+.uf-hero-icon svg{width:clamp(26px,8vw,46px);height:clamp(26px,8vw,46px)}
 .uf-models{padding:16px 0 20px}
 .uf-model-grid{gap:10px}
 .uf-model{grid-template-columns:1fr;padding:8px 9px 11px;gap:7px}
@@ -277,22 +282,26 @@ body.uf-renewal{background:#fff}
   </a>
 </div>
 
-<!-- TYPE A: 既存写真＋HTMLコピー -->
+<!-- TYPE A: 全面写真＋HTMLコピー・SVGアイコン -->
 <section class="uf-new-hero" aria-labelledby="uf-hero-title">
-  <div class="uf-hero-photo"><img src="/assets/img/urbanflex/urbanflex_20260722_left.jpg" alt="都市の通勤風景と3WAYビジネスリュック ADDEVA UrbanFlex" fetchpriority="high"></div>
+  <div class="uf-hero-photo"><img src="/assets/img/items/urbanflex/urbanflex_hero01.webp" alt="都市の通勤風景と3WAYビジネスリュック ADDEVA UrbanFlex" fetchpriority="high"></div>
   <div class="uf-hero-copy">
-    <div class="uf-brandline">ADDEVA <span>UrbanFlex</span></div>
+    <div class="uf-brandline">ADDEVA<sup>®</sup> <span>UrbanFlex</span></div>
     <h1 id="uf-hero-title">2アクションで<br>ビジネスバッグ。</h1>
     <p>通勤から出張まで。<br>防水・軽量の3WAYビジネスリュック。</p>
-    <a href="#models" class="uf-hero-link">モデルを見る <span aria-hidden="true">↓</span></a>
-  </div>
-</section>
-<section id="models" class="uf-models">
-  <div class="container container-narrow">
-    <div class="uf-models-heading"><h2>2つのモデル</h2><a href="#compare">仕様を比較する →</a></div>
-    <div class="uf-model-grid">
-      <a class="uf-model" href="#size-3rex40"><img src="/assets/img/items/urbanflex/3REX-40_top_2.jpg" alt="UrbanFlex 3REX-40" decoding="async"><div><span class="uf-purpose">通勤・出張・旅行</span><h3>3REX-40</h3><p>20–40L / 3ルーム・拡張</p><strong>¥14,800</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
-      <a class="uf-model" href="#size-2r18"><img src="/assets/img/items/urbanflex/2R-18_top_1.jpg" alt="UrbanFlex 2R-18" decoding="async"><div><span class="uf-purpose">毎日の通勤・訪問</span><h3>2R-18</h3><p>18L / 2ルーム</p><strong>¥11,760</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
+    <div class="uf-hero-icons" aria-label="UrbanFlexの特徴">
+      <div class="uf-hero-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 7C34 21 18 35 18 48a22 22 0 0 0 44 0C62 35 46 21 40 7Z"/><path d="M41 61Q53 58 53 47"/></svg>
+        <span>防水</span>
+      </div>
+      <div class="uf-hero-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 73Q17 66 24 64C32 35 48 16 76 9Q78 21 74 29L62 35L72 36Q68 44 61 48L49 51L59 53Q49 62 24 64Z"/><path d="M45 34Q47 23 57 18"/></svg>
+        <span>軽量</span>
+      </div>
+      <div class="uf-hero-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 27L34 11Q40 2 46 11L62 36M51 32L63 38L65 25M68 46L75 59Q82 71 69 71H40M49 63L38 71L49 79M28 71H13Q1 71 8 59L23 34M12 38L24 32L27 44"/><text x="40" y="52" font-size="10" font-weight="600" text-anchor="middle" fill="currentColor" stroke="none">3WAY</text></svg>
+        <span>3WAY</span>
+      </div>
     </div>
   </div>
 </section>
@@ -585,6 +594,16 @@ body.uf-renewal{background:#fff}
     </section>
 
 <!-- サイズ比較 -->
+<section id="models" class="uf-models">
+  <div class="container container-narrow">
+    <div class="uf-models-heading"><h2>2つのモデル</h2><a href="#compare">仕様を比較する →</a></div>
+    <div class="uf-model-grid">
+      <a class="uf-model" href="#size-3rex40"><img src="/assets/img/items/urbanflex/3REX-40_top_2.jpg" alt="UrbanFlex 3REX-40" decoding="async"><div><span class="uf-purpose">通勤・出張・旅行</span><h3>3REX-40</h3><p>20–40L / 3ルーム・拡張</p><strong>¥14,800</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
+      <a class="uf-model" href="#size-2r18"><img src="/assets/img/items/urbanflex/2R-18_top_1.jpg" alt="UrbanFlex 2R-18" decoding="async"><div><span class="uf-purpose">毎日の通勤・訪問</span><h3>2R-18</h3><p>18L / 2ルーム</p><strong>¥11,760</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
+    </div>
+  </div>
+</section>
+
 <section id="compare" class="section">
   <style>
     #compare .table-wrap { border: 1px solid rgba(0,0,0,.08); border-radius: .75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.04); }
