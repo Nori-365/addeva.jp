@@ -36,8 +36,7 @@
 
   <style>
     /* セクション内アンカーのオフセット（固定ヘッダー分） */
-    section[id]{ scroll-margin-top: calc(var(--header-desktop, 64px) + 56px); }
-    .subnav-shadow{ box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    section[id]{ scroll-margin-top: calc(var(--header-desktop, 64px) + 12px); }
     .muted{color: var(--bs-secondary-color, #6c757d);}
     
     /* スマホ用固定フッターのスタイル */
@@ -138,11 +137,6 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-renewal .uf-catalog{max-width:1120px;width:100%;margin-inline:auto;background:#fff}
 .uf-catalog>.container-narrow{padding-inline:0}
 .uf-catalog>.container-narrow img{display:block}
-.uf-renewal .uf-subnav{max-width:1120px;margin-inline:auto;box-shadow:none;border-color:#ddd!important}
-.uf-subnav .nav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;gap:0!important;justify-content:space-between}
-.uf-subnav .nav::-webkit-scrollbar{display:none}
-.uf-subnav .nav-link{color:#333;white-space:nowrap;font-size:.83rem;padding:.35rem .65rem!important}
-.uf-subnav .nav-link:hover,.uf-subnav .nav-link:focus-visible{color:#111;text-decoration:underline}
 .uf-new-hero{position:relative;isolation:isolate;overflow:hidden;background:#444;aspect-ratio:2.15/1;color:#fff}
 .uf-hero-photo{position:absolute;inset:0 0 0 32%;z-index:-2}
 .uf-hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 48%}
@@ -195,11 +189,10 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-catalog #options .opt-card{border-radius:0;box-shadow:none}
 .uf-catalog #faq .accordion{--bs-accordion-active-bg:#f1f1f1;--bs-accordion-active-color:#242424;--bs-accordion-btn-focus-box-shadow:0 0 0 2px #bbb}
 .uf-catalog #faq .accordion-button{font-size:.94rem;line-height:1.6}
-.uf-catalog [id]{scroll-margin-top:calc(var(--header-desktop,64px) + 48px)}
+.uf-catalog [id]{scroll-margin-top:calc(var(--header-desktop,64px) + 12px)}
 @media(min-width:768px){.uf-catalog #common .feature.uf-reverse>div:first-child{order:2}}
 @media(max-width:991.98px){
-.uf-renewal .uf-subnav{top:var(--header-mobile,64px)!important}
-.uf-catalog [id]{scroll-margin-top:calc(var(--header-mobile,64px) + 48px)}
+.uf-catalog [id]{scroll-margin-top:calc(var(--header-mobile,64px) + 12px)}
 }
 @media(max-width:767.98px){
 body.uf-renewal{background:#fff}
@@ -231,7 +224,6 @@ body.uf-renewal{background:#fff}
 .uf-catalog #compare .table{font-size:.78rem}
 .uf-catalog #compare .table th,.uf-catalog #compare .table td{padding:.42rem}
 .uf-catalog #compare tbody th{white-space:normal}
-.uf-subnav .nav-link{font-size:.76rem;padding:.35rem .36rem!important}
 }
 @media(prefers-reduced-motion:reduce){.uf-renewal .sticky-cta{animation:none}}
 </style>
@@ -239,19 +231,6 @@ body.uf-renewal{background:#fff}
 <body class="uf-renewal">
   <!-- 共通ヘッダー -->
   <div data-include="/includes/header.html" aria-busy="true"></div>
-
-  <!-- サブナビ（固定） -->
-  <nav class="subnav-shadow uf-subnav" style="position:sticky; top: var(--header-desktop, 64px); z-index:1020; background:#fff; border-bottom:1px solid var(--line);">
-    <div class="container container-narrow">
-      <ul class="nav gap-2 py-2 small flex-wrap">
-        <li class="nav-item"><a class="nav-link px-2" href="#compare">サイズ比較</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#size-3rex40">3REX-40</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#size-2r18">2R-18</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#options">オプション</a></li>
-        <li class="nav-item"><a class="nav-link px-2" href="#faq">FAQ</a></li>
-      </ul>
-    </div>
-  </nav>
 
   <main class="uf-catalog">
 
@@ -289,7 +268,7 @@ body.uf-renewal{background:#fff}
 -->
 
 <!-- Beatas BSC-20 バナー -->
-<div class="container container-narrow pb-2 pb-md-3">
+<div class="container container-narrow pb-1 pb-md-2">
   <a href="/product/bsc20/" class="d-block" aria-label="Beatas BSC-20 ソフトキャリーケースを見る">
     <img
       src="/assets/img/items/bsc20/BSC20_Banner_3079-511_2.jpg"
