@@ -16,7 +16,7 @@
 - Google Analytics：https://analytics.google.com/
 - Google Search Console：https://search.google.com/search-console/
 - 本番サイト：https://addeva.jp/
-- 開発サイト：https://dev.addeva.jp/（Basic認証）
+- 開発サイト：https://dev.addeva.jp/（TRACE共通認証）
 - 管理用URLは必要に応じて更新し、ユーザーへの提示時は通常のリンク形式またはURL文字列とする。Google系サービスはaddeva.jp用アカウントで利用する。
 - 公開リポジトリには認証情報、非公開管理画面のURL、アカウント固有の情報を記載しない。
 
@@ -26,7 +26,7 @@
 - 本番のみの緊急修正を行った場合は`dev`にも同期し、両ブランチの差分を確認する。
 - `.github/workflows/deploy_vps.yml` は`main`へのpushで本番へ、`dev`へのpushで開発へrsync配備する。開発先は固定パス `/var/www/addeva/site-dev/` とし、本番用VPS_PATHを使用しない。
 - `GITHUB_TOKEN`によるpushではpushトリガーが起動しないため、一時workflowから別Commitさせる方式は使用しない。
-- 開発サイトはNginxのBasic認証で保護し、認証ファイルは `/etc/nginx/.htpasswd-addeva-dev` に置く。認証情報はGitHubに記載しない。開発デプロイ前にHTTPSでHTTP 401が返ることを確認する。
+- 開発サイトはTRACE共通認証で保護する。認証情報はGitHubに記載しない。開発デプロイ前に未認証のHTTPSアクセスでHTTP 401が返ることを確認する。
 - 開発サイトのAPI・認証・データ更新機能は本番から分離されていないため、実データを書き込む試験は行わない。proc-scheduleの開発環境は別管理とする。
 - API・サーバー設定：GitHub管理外。必要時にユーザーからファイルを受け取る
 - API・設定ファイルのアップロード：WinSCP
@@ -111,7 +111,8 @@
 ## TRACE（独自アクセス解析）
 - 2026-12-09導入。Python/FastAPI・SQLiteの独立サービス。既存業務API・PostgreSQLとは分離し、PHPは使用しない。
 - 開発者モード：本番ホストの `/trace-mode/`。本番・Dev・解析画面へのリンクを設置。ON/OFFはブラウザ単位で新規セッションに適用する。
-- 解析画面：開発ホストの `/trace/`。TRACE専用Basic認証（最低8文字）。開発者アクセスは通常集計・CSVから除外し、画面で一時表示・個別セッションの登録解除が可能。
+- 解析画面：開発ホストの `/trace/`。開発者アクセスは通常集計・CSVから除外し、画面で一時表示・個別セッションの登録解除が可能。
+- TRACE MODE・開発サイト・解析画面の認証を共通化する。いずれかで認証すれば、同一ブラウザでは再認証不要。署名付き認証Cookieの有効期間は24時間とし、開発者モードのON/OFFとは独立する。
 - 本番ホストの `/trace-collect/` で収集し、`/includes/head-common.html` から `/trace-collect/tracking.js` を本番だけで読み込む。Devのアクセスは収集しない。GA4・Meta Pixelは併用。
 - PV・UU、流入元、訪問回数、ページ表示時間、行動履歴、商品閲覧、Amazonへの遷移クリックを記録。問い合わせ送信成功のイベントはサイト側に組み込まない。完了ページは通常のページ閲覧として扱う。
 - 日本語・ベトナム語の解析画面、ページ名マスター、期間指定CSV。集計・保存期間は今日を含む30日（UTC+7）、CSVは最大7日間。クエリ文字列やフォーム内容は記録しない。認証・管理ページ等は計測対象外。商品ガイド等の未対応公開ページを追加する場合は計測対象パスを確認する。
