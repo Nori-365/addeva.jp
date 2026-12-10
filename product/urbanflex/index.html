@@ -219,7 +219,24 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-style-plus{display:grid;place-items:center;aspect-ratio:1;align-self:center;transform:translateY(-12px);color:#8a7658;font-size:clamp(16px,2.4vw,26px);font-weight:400;line-height:1}
 .uf-style-footer{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin-top:13px;text-align:left}
 .uf-style-note{font-size:.75rem;color:#666;line-height:1.5;margin:0}
-.uf-style-footer .uf-inline-link{font-size:.78rem}
+/* Desktop: three continuous diagonal photo panels, plus separate Carry on. */
+@media(min-width:768px){
+.uf-catalog #styles .uf-style-inner{max-width:1000px}
+.uf-catalog #styles h2{font-size:34px;margin-bottom:9px}
+.uf-style-intro{font-size:1rem;margin-bottom:20px}
+.uf-style-grid{container-type:inline-size;grid-template-columns:repeat(3,minmax(0,1fr)) 30px minmax(0,1fr);gap:4px;--style-cut:18px}
+.uf-style-photo{aspect-ratio:auto;height:calc((100cqw - 46px) / 4)}
+.uf-style-backpack .uf-style-photo,.uf-style-briefcase .uf-style-photo{width:calc(100% + var(--style-cut))}
+.uf-style-backpack .uf-style-photo{clip-path:polygon(0 0,100% 0,calc(100% - var(--style-cut)) 100%,0 100%)}
+.uf-style-briefcase .uf-style-photo{clip-path:polygon(var(--style-cut) 0,100% 0,calc(100% - var(--style-cut)) 100%,0 100%)}
+.uf-style-shoulder .uf-style-photo{clip-path:polygon(var(--style-cut) 0,100% 0,100% 100%,0 100%)}
+.uf-style-backpack{--crop-width:228.57%;--crop-left:-14.29%;--crop-top:-71%}
+.uf-style-briefcase{--crop-width:228.57%;--crop-left:-124.49%;--crop-top:-71%}
+.uf-style-shoulder{--crop-width:228.57%;--crop-left:-11.22%;--crop-top:-164.29%}
+.uf-style-carry{--crop-width:228.57%;--crop-left:-124.49%;--crop-top:-164.29%}
+.uf-style-item figcaption{font-size:16px;margin-top:10px}
+.uf-style-plus{transform:translateY(-15px)}
+}
 @media(max-width:767.98px){
 .uf-catalog #styles{padding:22px 0 20px}
 .uf-catalog #styles .uf-style-inner{padding-inline:10px}
@@ -230,7 +247,6 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-style-plus{transform:translateY(-9px)}
 .uf-style-footer{gap:4px;margin-top:10px}
 .uf-style-note{font-size:.66rem}
-.uf-style-footer .uf-inline-link{font-size:.72rem}
 }
 .uf-catalog #movie{background:#f5f5f5}
 .uf-catalog #movie .ratio{border-radius:0!important;box-shadow:none!important}
@@ -390,7 +406,6 @@ body.uf-renewal{background:#fff}
     </div>
     <div class="uf-style-footer">
       <p class="uf-style-note">※ショルダーバッグ用のストラップは付属しません。</p>
-      <a href="#quick-fix-strap" class="uf-inline-link">2アクションの仕組みを見る →</a>
     </div>
   </div>
 </section>
