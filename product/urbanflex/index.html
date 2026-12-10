@@ -201,8 +201,10 @@
   .ufr-page [id]{scroll-margin-top:calc(var(--header-desktop,64px) + 60px)}
   .ufr-page .ufr-banner{padding-block:10px}
   .ufr-page .ufr-banner img{display:block;width:100%;height:auto}
-  body.ufr-body .sticky-cta{box-shadow:none;padding:9px 14px calc(9px + env(safe-area-inset-bottom,0px));background:#fff}
-  body.ufr-body .sticky-cta .btn{border-radius:0!important;background:#243e51!important;border:1px solid #243e51;color:white!important;box-shadow:none!important}
+  body.ufr-body .sticky-cta{box-shadow:none;padding:9px 14px calc(9px + env(safe-area-inset-bottom,0px));background:#111;border-top-color:#333;color:#fff}
+  body.ufr-body .sticky-cta .text-muted{color:#bbb!important}
+  body.ufr-body .sticky-cta .text-dark{color:#fff!important}
+  body.ufr-body .sticky-cta .btn{border-radius:0!important;background:#fff!important;border:1px solid #fff;color:#111!important;box-shadow:none!important}
   @media(max-width:767.98px){
    .ufr-page .ufr-hero-grid,.ufr-page .ufr-transform-grid,.ufr-page .ufr-major{grid-template-columns:1fr;gap:20px}
    .ufr-page .ufr-hero-grid{padding-inline:0}
@@ -820,6 +822,8 @@
   </div>
 </section>
 
+
+</main>
 
   <!-- 共通フッター -->
   <div data-include="/includes/footer.html" aria-busy="true"></div>
