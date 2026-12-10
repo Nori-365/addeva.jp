@@ -137,6 +137,21 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-renewal .uf-catalog{max-width:1120px;width:100%;margin-inline:auto;background:#fff}
 .uf-catalog>.container-narrow{padding-inline:0}
 .uf-catalog>.container-narrow img{display:block}
+/* BSC-20: photo-only banner, responsive HTML copy */
+.uf-bsc-banner-wrap{background:#f3f2f1;padding-bottom:4px}
+.uf-bsc-banner{position:relative;display:block;width:100%;max-width:840px;margin-inline:auto;container-type:inline-size;color:#242424;text-decoration:none}
+.uf-bsc-banner>img{display:block;width:100%;height:auto}
+.uf-bsc-copy{position:absolute;inset:0;line-height:1.2;pointer-events:none}
+.uf-bsc-headline,.uf-bsc-description,.uf-bsc-brand,.uf-bsc-cta{position:absolute;white-space:nowrap}
+.uf-bsc-headline{left:43%;top:11%;font-size:3.3cqw;font-weight:700;letter-spacing:.01em}
+.uf-bsc-headline::after{content:"";display:block;width:17%;height:1px;margin-top:.18em;background:currentColor}
+.uf-bsc-description{left:43.5%;top:44%;font-size:1.72cqw;line-height:1.42;font-weight:500;letter-spacing:.025em}
+.uf-bsc-brand{left:43.5%;bottom:8%;font-size:2.05cqw;font-weight:500;letter-spacing:.06em}
+.uf-bsc-cta{right:4.2%;bottom:8%;display:inline-flex;gap:.65em;align-items:center;justify-content:center;background:#a89477;color:#fff;border-radius:999px;padding:.42em 1.05em;font-size:1.65cqw;line-height:1.1;font-weight:650;letter-spacing:.045em}
+.uf-bsc-banner:hover,.uf-bsc-banner:focus-visible{color:#242424}
+.uf-bsc-banner:hover .uf-bsc-cta,.uf-bsc-banner:focus-visible .uf-bsc-cta{background:#8f7d64}
+.uf-bsc-banner:focus-visible{outline:2px solid #242424;outline-offset:-2px}
+@media(min-width:768px){.uf-bsc-banner-wrap{padding-bottom:8px}}
 .uf-new-hero{position:relative;isolation:isolate;overflow:hidden;background:#242424;aspect-ratio:16/9;color:#fff}
 .uf-hero-photo{position:absolute;inset:0;z-index:-2}
 .uf-hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 48%}
@@ -272,13 +287,16 @@ body.uf-renewal{background:#fff}
 </div>
 -->
 
-<!-- Beatas BSC-20 バナー -->
-<div class="container container-narrow pb-1 pb-md-2">
-  <a href="/product/bsc20/" class="d-block" aria-label="Beatas BSC-20 ソフトキャリーケースを見る">
-    <img
-      src="/assets/img/items/bsc20/BSC20_Banner_3079-511_2.jpg"
-      alt="丈夫さと飽きのこないデザインで選ばれる Beatas BSC-20 ソフトキャリーケース"
-      class="img-fluid w-100">
+<!-- Beatas BSC-20 バナー：写真とHTMLコピーを分離 -->
+<div class="uf-bsc-banner-wrap">
+  <a href="/product/bsc20/" class="uf-bsc-banner" aria-label="Beatas BSC-20 ソフトキャリーケース 詳しく見る">
+    <img src="/assets/img/items/bsc20/bsc20_banner02.webp" alt="Beatas BSC-20 ソフトキャリーケース4モデル" width="2172" height="353">
+    <div class="uf-bsc-copy">
+      <span class="uf-bsc-headline">丈夫だから、また選ばれる。</span>
+      <span class="uf-bsc-description">飽きのこないデザインで、リピート購入の多い<br>ソフトキャリー</span>
+      <span class="uf-bsc-brand">Beatas BSC-20</span>
+      <span class="uf-bsc-cta">詳しく見る <span aria-hidden="true">›</span></span>
+    </div>
   </a>
 </div>
 
