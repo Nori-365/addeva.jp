@@ -94,7 +94,8 @@
   </script>
   <link rel="stylesheet" href="/product/bsc20/bsc20-common.css?v=1">
   <style>
-    .bsc20-detail-btn{--bs-btn-bg:#092351;--bs-btn-border-color:#092351;--bs-btn-hover-bg:#153765;--bs-btn-hover-border-color:#153765;--bs-btn-active-bg:#092351;--bs-btn-active-border-color:#092351;--bs-btn-focus-shadow-rgb:9,35,81}
+    .bsc20-detail-btn{--bs-btn-bg:#092351;--bs-btn-border-color:#092351;--bs-btn-hover-bg:#153765;--bs-btn-hover-border-color:#153765;--bs-btn-active-bg:#092351;--bs-btn-active-border-color:#092351;--bs-btn-focus-shadow-rgb:9,35,81;position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:.65rem 1.4rem;font-size:.95rem;border-radius:3px}
+    .bsc20-detail-btn::after{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.85);border-radius:1px;pointer-events:none}
   </style>
 </head>
 <body>
@@ -169,7 +170,7 @@
                 
                 <!-- 詳細ボタン（移動） -->
                 <div class="text-end mb-3">
-                  <a href="/product/bsc20/yoko.html" class="btn bsc20-detail-btn btn-sm text-white fw-bold px-3 shadow-sm">
+                  <a href="/product/bsc20/yoko.html" class="btn bsc20-detail-btn text-white fw-bold">
                     横型をもっと見る &raquo;
                   </a>
                 </div>
@@ -227,7 +228,7 @@
 
                 <!-- 詳細ボタン（移動） -->
                 <div class="text-end mb-3">
-                  <a href="/product/bsc20/ss.html" class="btn bsc20-detail-btn btn-sm text-white fw-bold px-3 shadow-sm">
+                  <a href="/product/bsc20/ss.html" class="btn bsc20-detail-btn text-white fw-bold">
                     SSサイズをもっと見る &raquo;
                   </a>
                 </div>
@@ -264,7 +265,7 @@
 
                 <!-- 詳細ボタン（移動） -->
                 <div class="text-end mb-3">
-                  <a href="/product/bsc20/s.html" class="btn bsc20-detail-btn btn-sm text-white fw-bold px-3 shadow-sm">
+                  <a href="/product/bsc20/s.html" class="btn bsc20-detail-btn text-white fw-bold">
                     Sサイズをもっと見る &raquo;
                   </a>
                 </div>
@@ -301,7 +302,7 @@
 
                 <!-- 詳細ボタン（移動） -->
                 <div class="text-end mb-3">
-                  <a href="/product/bsc20/m.html" class="btn bsc20-detail-btn btn-sm text-white fw-bold px-3 shadow-sm">
+                  <a href="/product/bsc20/m.html" class="btn bsc20-detail-btn text-white fw-bold">
                     Mサイズをもっと見る &raquo;
                   </a>
                 </div>
