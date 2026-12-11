@@ -23,17 +23,12 @@
 
       // シリーズTOPのヒーロー・訴求画像とブランド紹介だけを再利用する。
       const visualSection = doc.getElementById('bsc20-visuals');
-      const brandSection = doc.getElementById('brand');
-
-      if (!visualSection || !brandSection) {
+      if (!visualSection || !visualSection.querySelector('#brand')) {
         throw new Error('BSC-20 common sections not found');
       }
 
       const fragment = document.createDocumentFragment();
-      fragment.append(
-        document.importNode(visualSection, true),
-        document.importNode(brandSection, true)
-      );
+      fragment.append(document.importNode(visualSection, true));
 
       productSection.after(fragment);
     } catch (error) {
