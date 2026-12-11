@@ -92,38 +92,14 @@
     ]
   }
   </script>
-  <style>
-    /* BSC-20 hero: localized HTML overlay on the original Monoport photograph. */
-    .bsc20-hero{position:relative;overflow:hidden;width:100%;container-type:inline-size}
-    .bsc20-hero-photo{display:block;width:100%;height:auto}
-    .bsc20-hero-brand,.bsc20-hero-message{
-      position:absolute;left:4%;max-width:50%;color:#d9d9d9;
-      background:rgba(9,14,18,.69);border-radius:7px;padding:15px 20px;
-      box-shadow:0 1px 8px rgba(0,0,0,.12)
-    }
-    .bsc20-hero-brand{top:7%;width:31%;display:flex;flex-direction:column;align-items:flex-start;padding-bottom:12px}
-    .bsc20-hero-logo{display:block;width:82%;max-width:230px;height:auto;object-fit:contain;filter:brightness(0) invert(0.85)}
-    .bsc20-hero-model{align-self:flex-end;font-size:clamp(25px,3.65cqw,38px);font-weight:400;line-height:1.15;letter-spacing:.03em;margin-top:clamp(-15px,-1.4cqw,-7px);transform:translateX(-16px)}
-    .bsc20-hero-message{bottom:12%;max-width:51%;display:flex;flex-direction:column;gap:10px}
-    .bsc20-hero-message strong{font-size:clamp(20px,2.8cqw,29px);line-height:1.35;font-weight:700}
-    .bsc20-hero-message span{font-size:clamp(12px,1.65cqw,17px);line-height:1.5}
-    @container (max-width:620px){
-      .bsc20-hero-brand,.bsc20-hero-message{left:3.5%;padding:7px 9px;border-radius:5px;max-width:55%;background:rgba(9,14,18,.75)}
-      .bsc20-hero-brand{top:5%;width:38%;padding-bottom:6px}
-      .bsc20-hero-logo{width:82%;max-width:160px}
-      .bsc20-hero-model{font-size:clamp(16px,5.1cqw,26px);margin-top:clamp(-8px,-1.4cqw,-3px);transform:translateX(-5px)}
-      .bsc20-hero-message{bottom:8%;max-width:57%;gap:4px}
-      .bsc20-hero-message strong{font-size:clamp(11px,3.2cqw,16px);line-height:1.3}
-      .bsc20-hero-message span{font-size:clamp(9px,2.6cqw,12px);line-height:1.35}
-    }
-  </style>
+  <link rel="stylesheet" href="/product/bsc20/bsc20-common.css?v=1">
 </head>
 <body>
   <div data-include="/includes/header.html" aria-busy="true"></div>
   <main>
 
-    <!-- ブランドトップ画像（サイズ一覧の上・4枚） -->
-    <section class="section">
+    <!-- ブランドトップ画像（ヒーロー・訴求画像3枚） -->
+    <section id="bsc20-visuals" class="section">
       <div class="container container-narrow">
         <div class="mb-4">
           <div class="bsc20-hero rounded shadow-sm">
@@ -153,47 +129,14 @@
     </section>
 
     <!-- Beatasのご紹介 -->
-    <section id="brand" class="section section-border-top">
+    <section id="brand" class="section section-border-top py-3">
       <div class="container container-narrow">
-        <div class="kicker">Introducing Beatas</div>
-        <div class="row g-4 align-items-start">
-          <div class="col-12 col-md-4">
-            <br><img src="/assets/img/items/bsc20/beatas_logo.png" alt="Beatas ロゴ" style="max-width:300px">
-          </div>
-          <div class="col-12 col-md-8">
-            <p>Beatasは、株式会社モノポートがEC時代に向けて2010年から販売を開始したフラッグシップ・トラベルバッグブランド。機能的でしっかりとした作りと高級感あるデザインから、ヘビーユーザーに人気が高いソフトキャリーケース・スーツケースシリーズです。</p>
-            <p>コロナ禍以降、BSC-20ソフトキャリーケースの入荷は一時休止されていましたが、ADDEVA製品が同じ生産工場であった繋がりから、当社で販売できる運びとなりました。</p>
-          </div>
-        </div><br>
-      </div>
-    </section>
-
-    <!-- 特徴 -->
-    <section class="section">
-      <div class="container container-narrow">
-        <div class="kicker">FEATURES</div>
-        <h1 class="h3">ビータス BSC-20 ソフトキャリーケース｜機内持ち込み対応4輪スーツケース</h1>
-
-        <div class="row align-items-center mt-3">
-          <!-- 左：主生地画像 -->
-          <div class="col-12 col-md-4 mb-3 mb-md-0 order-1 order-md-1">
-            <img
-              src="/assets/img/items/bsc20/bsc20_fabric3.jpg"
-              alt="BSC-20 主生地（1680Dポリエステル・PVCラミネート）"
-              class="img-fluid rounded shadow-sm">
-          </div>
-
-          <!-- 右：特徴リスト -->
-          <div class="col-12 col-md-8 order-2 order-md-2">
-            <ul class="mb-0">
-              <li>1680D（太糸）ポリエステルオックスフォード生地を採用。PVCラミネート加工により、優れた防水性と高級感を両立したソフトキャリーケースです。</li>
-              <li>剛性と軽量性のバランス、そして信頼できる走行性能により、数多くの法人が指定出張用スーツケースとして採用。</li>
-              <li>360度回転自由自在の4輪ダブルホイールを装備し、駅や空港の人混みでもスムーズに取り回し可能。</li>
-              <li>TSAダイヤルロックシステム標準装備で、海外旅行や出張時のセキュリティ検査も安心。</li>
-              <li>フロントポケットや内装のメッシュポケットなど、小物の整理に便利な収納スペースを多数搭載。</li>
-            </ul>
-          </div>
+        <div class="d-flex align-items-center justify-content-between gap-3 mb-2">
+          <div class="kicker mb-0">Introducing Beatas</div>
+          <img src="/assets/img/items/bsc20/beatas_logo.png" alt="Beatas ロゴ" width="110" style="height:auto;max-width:32%">
         </div>
+        <p class="mb-2">Beatasは、株式会社モノポートがEC時代に向けて2010年から販売を開始したフラッグシップ・トラベルバッグブランド。</p>
+        <p class="mb-0">剛性と軽量性のバランス、信頼できる走行性能、優れた機能性と高級感のあるデザインから、数多くの法人に指定出張用スーツケースとして採用され、ヘビーユーザーにも人気が高いソフトキャリーケース・スーツケースシリーズです。</p>
       </div>
     </section>
 
@@ -201,7 +144,7 @@
     <section class="section">
       <div class="container container-narrow">
         <div class="kicker">LINEUP</div>
-        <h2 class="h3">サイズラインアップ（機内持ち込み対応ソフトキャリーケースを中心に展開）</h2>
+        <h1 class="h3">BSC-20 サイズラインアップ（機内持ち込み対応ソフトキャリーケースを中心に展開）</h1>
 
         <div class="row row-cols-1 row-cols-md-2 g-4">
           <!-- 横型（SS相当） -->

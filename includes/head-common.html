@@ -254,8 +254,13 @@
     ]);
     if (!sizePages.has(location.pathname)) return;
 
+    const stylesheet = document.createElement('link');
+    stylesheet.rel = 'stylesheet';
+    stylesheet.href = '/product/bsc20/bsc20-common.css?v=1';
+    document.head.appendChild(stylesheet);
+
     const script = document.createElement('script');
-    script.src = '/product/bsc20/bsc20-common.js?v=1';
+    script.src = '/product/bsc20/bsc20-common.js?v=2';
     script.defer = true;
     document.head.appendChild(script);
   })();
