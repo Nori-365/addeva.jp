@@ -78,7 +78,7 @@
         "@type": "Offer",
         "url": "https://addeva.jp/product/urbanflex/#size-2r18",
         "priceCurrency": "JPY",
-        "price": "11760",
+        "price": "9800",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/NewCondition"
       }
@@ -195,6 +195,15 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-model h3{font-size:clamp(18px,2.2vw,26px);font-weight:700;margin:0 0 5px;line-height:1.2}
 .uf-model p{font-size:.85rem;line-height:1.4;margin:0 0 6px;color:#555}
 .uf-model strong{font-size:clamp(17px,1.8vw,23px);font-variant-numeric:tabular-nums}
+.uf-sale-price{color:#b42318}
+.uf-sale-deadline{display:block;font-size:.75rem;line-height:1.4;color:#555;margin-top:3px}
+.uf-sale-deadline[hidden]{display:none!important}
+.uf-sale-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 20px;padding:12px 16px;background:#2b2b2b;color:#fff;text-decoration:none;text-align:center}
+.uf-sale-banner:hover,.uf-sale-banner:focus-visible{color:#fff;background:#353535}
+.uf-sale-banner strong{font-size:1.35rem;color:#f1c99a}
+.uf-sale-banner .uf-sale-deadline{color:#fff;margin:0}
+.uf-sale-banner .uf-sale-link{color:#f1c99a;font-size:.83rem;text-decoration:underline}
+@media(max-width:575.98px){.uf-sale-banner{gap:4px 12px;padding:10px 12px}.uf-sale-banner .uf-sale-deadline{flex-basis:100%}.sticky-cta .uf-sale-deadline{font-size:.65rem;white-space:nowrap}.sticky-cta .btn{font-size:.85rem;min-width:0}.sticky-cta .gap-3{gap:.5rem!important}body.uf-renewal{padding-bottom:86px}}
 .uf-model small{font-size:.7rem;color:#666}
 .uf-more{display:block;font-size:.8rem;text-decoration:underline;text-underline-offset:3px;margin-top:7px}
 .uf-catalog section.section{padding:clamp(26px,4vw,48px) 0;border-color:#ddd}
@@ -400,6 +409,11 @@ body.uf-renewal{background:#fff}
     </div>
   </div>
 </section>
+<a class="uf-sale-banner" href="#size-2r18">
+  <span>2R-18 <strong>¥9,800</strong> <small>（税込）</small></span>
+  <time class="uf-sale-deadline" data-uf-sale-deadline datetime="2026-12-30T08:59:00+09:00">12月30日（水）8:59まで</time>
+  <span class="uf-sale-link">商品詳細を見る →</span>
+</a>
 <section id="styles" class="section uf-styles" aria-labelledby="uf-style-heading">
   <div class="uf-style-inner">
     <h2 id="uf-style-heading" lang="en">3WAY <span>+ Carry on</span></h2>
@@ -673,7 +687,7 @@ body.uf-renewal{background:#fff}
     <div class="uf-models-heading"><h2>2つのモデル</h2><a href="#compare">仕様を比較する →</a></div>
     <div class="uf-model-grid">
       <a class="uf-model" href="#size-3rex40"><img src="/assets/img/items/urbanflex/3REX-40_top_2.jpg" alt="UrbanFlex 3REX-40" decoding="async"><div><span class="uf-purpose">通勤・出張・旅行</span><h3>3REX-40</h3><p>20–40L / 3ルーム・拡張</p><strong>¥13,800</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
-      <a class="uf-model" href="#size-2r18"><img src="/assets/img/items/urbanflex/2R-18_top_1.jpg" alt="UrbanFlex 2R-18" decoding="async"><div><span class="uf-purpose">毎日の通勤・訪問</span><h3>2R-18</h3><p>18L / 2ルーム</p><strong>¥11,760</strong><small>（税込）</small><span class="uf-more">詳細・購入先 →</span></div></a>
+      <a class="uf-model" href="#size-2r18"><img src="/assets/img/items/urbanflex/2R-18_top_1.jpg" alt="UrbanFlex 2R-18" decoding="async"><div><span class="uf-purpose">毎日の通勤・訪問</span><h3>2R-18</h3><p>18L / 2ルーム</p><strong class="uf-sale-price">¥9,800</strong><small>（税込）</small><time class="uf-sale-deadline" data-uf-sale-deadline datetime="2026-12-30T08:59:00+09:00">12月30日（水）8:59まで</time><span class="uf-more">詳細・購入先 →</span></div></a>
     </div>
   </div>
 </section>
@@ -808,9 +822,10 @@ body.uf-renewal{background:#fff}
             <!-- 価格・購入エリア (Updated) -->
             <div class="mt-3 p-3 bg-light rounded-3 border">
               <div class="d-flex align-items-baseline gap-2 mb-2">
-                <span class="h4 mb-0 fw-bold">¥11,760</span>
+                <span class="h4 mb-0 fw-bold uf-sale-price">¥9,800</span>
                 <span class="small text-muted">（税込）</span>
               </div>
+              <time class="uf-sale-deadline mb-2" data-uf-sale-deadline datetime="2026-12-30T08:59:00+09:00">12月30日（水）8:59まで</time>
               
               <a href="https://www.amazon.co.jp/dp/B0FS79N3SV" class="btn btn-warning w-100 fw-bold text-dark border-warning shadow-sm rounded-pill" target="_blank" rel="noopener">
                 Amazonでもっと見る
@@ -1002,8 +1017,9 @@ body.uf-renewal{background:#fff}
   <div class="sticky-cta">
     <div class="d-flex align-items-center justify-content-between gap-3">
       <div class="lh-1">
-        <span class="d-block small text-muted fw-bold" style="font-size:0.7rem;">ADDEVA UrbanFlex</span>
-        <span class="d-block fw-bold text-dark">¥11,760<span class="small fw-normal">〜</span></span>
+        <span class="d-block small text-muted fw-bold" style="font-size:0.7rem;">ADDEVA UrbanFlex 2R-18</span>
+        <span class="d-block fw-bold uf-sale-price">¥9,800<span class="small fw-normal text-dark">（税込）</span></span>
+        <time class="uf-sale-deadline" data-uf-sale-deadline datetime="2026-12-30T08:59:00+09:00">12月30日（水）8:59まで</time>
       </div>
       <!-- Amazon直リンクに変更 -->
       <a href="https://www.amazon.co.jp/dp/B0FS79N3SV" target="_blank" rel="noopener" class="btn btn-warning fw-bold text-dark rounded-pill shadow-sm flex-grow-1" style="max-width: 240px;">
@@ -1012,6 +1028,22 @@ body.uf-renewal{background:#fff}
     </div>
   </div>
 
+  <script>
+    (function () {
+      const deadline = Date.parse('2026-12-30T09:00:00+09:00');
+      const labels = document.querySelectorAll('[data-uf-sale-deadline]');
+      let timeout;
+      function updateDeadline() {
+        clearTimeout(timeout);
+        const remaining = deadline - Date.now();
+        labels.forEach(label => { label.hidden = remaining <= 0; });
+        if (remaining > 0) timeout = setTimeout(updateDeadline, Math.min(remaining, 60000));
+      }
+      updateDeadline();
+      window.addEventListener('pageshow', updateDeadline);
+      document.addEventListener('visibilitychange', updateDeadline);
+    })();
+  </script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     (function () {
