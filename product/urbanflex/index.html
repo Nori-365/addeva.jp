@@ -205,9 +205,7 @@ body.uf-renewal{background:#e8e8e8;color:#242424}
 .uf-sale-banner{display:grid;grid-template-columns:repeat(2,minmax(0,350px));justify-content:center;align-items:stretch;padding:12px 16px;background:#2b2b2b;color:#fff;text-align:center}
 .uf-sale-model{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:6px 12px;min-width:0;color:#fff;text-decoration:none}
 .uf-sale-model+.uf-sale-model{border-left:1px solid #ffffff42}
-.uf-sale-model:hover,.uf-sale-model:focus-visible{color:#fff;background:#353535}
 .uf-sale-model-name{font-size:1rem;font-weight:700}
-.uf-sale-model-name span{font-weight:400;color:#d3c0a5;font-size:.85em;margin-left:5px}
 .uf-sale-model-price{display:flex;align-items:baseline;justify-content:center;gap:4px;white-space:nowrap;line-height:1.2}
 .uf-sale-banner strong{font-size:clamp(24px,3vw,32px);color:#fff}
 .uf-sale-banner .uf-sale-model--discount strong{color:#ff7777}
@@ -420,15 +418,15 @@ body.uf-renewal{background:#fff}
   </div>
 </section>
 <div class="uf-sale-banner" aria-label="UrbanFlex モデル別価格">
-  <a class="uf-sale-model" href="#size-3rex40" aria-label="3REX-40の商品詳細">
-    <span class="uf-sale-model-name">3REX-40 <span aria-hidden="true">→</span></span>
+  <div class="uf-sale-model">
+    <span class="uf-sale-model-name">3REX-40</span>
     <span class="uf-sale-model-price"><strong>¥13,800</strong><small>（税込）</small></span>
-  </a>
-  <a class="uf-sale-model uf-sale-model--discount" href="#size-2r18" aria-label="2R-18の商品詳細">
-    <span class="uf-sale-model-name">2R-18 <span aria-hidden="true">→</span></span>
+  </div>
+  <div class="uf-sale-model uf-sale-model--discount">
+    <span class="uf-sale-model-name">2R-18</span>
     <span class="uf-sale-model-price"><strong>¥9,800</strong><small>（税込）</small></span>
     <time class="uf-sale-deadline" data-uf-sale-deadline datetime="2026-12-30T08:59:00+09:00">12月30日（水）8:59まで</time>
-  </a>
+  </div>
 </div>
 <section id="styles" class="section uf-styles" aria-labelledby="uf-style-heading">
   <div class="uf-style-inner">
