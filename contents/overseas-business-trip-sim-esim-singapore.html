@@ -64,6 +64,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -141,6 +159,28 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p>シンガポールのSIM・eSIMを、購入方法や利用目的から比較します。</p>
+          <ul class="intro-jump-links" aria-label="シンガポールでの通信手段・選び方">
+            <li><a href="#prearrival-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（StarHub：14日・100GB・約1,450円）</strong></a></li>
+            <li><a href="#carrier">現地の旅行者向けSIM・eSIM <strong class="intro-price">（Singtel：7日・500GB・約1,210円）</strong></a></li>
+            <li><a href="#roaming">周辺国でも使えるSIM <strong class="intro-price">（ローミング対応を比較）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#prearrival-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">現地の通信会社を比較</a></li>
+                <li><a href="#seven-days">7日出張で選ぶSIM</a></li>
+                <li><a href="#roaming">周辺国でも使えるSIM</a></li>
+                <li><a href="#where-to-buy">現地購入方法</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>シンガポールでは、旅行者向けの現地SIM・eSIMを比較的低料金で利用できます。国内向けプランと旅行者向けプランでは、契約資格や更新条件が異なるため、旅行者が申し込める商品を中心に紹介します。</p>
           <p>しかもデータ容量が非常に大きく、Singtelなら<strong>7日間・500GBでS$10、日本円で約1,210円</strong>です。</p>
           <p>500GBもあれば、短期出張で容量を気にする必要はほとんどないでしょう。</p>
