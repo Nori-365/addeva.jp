@@ -64,6 +64,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -141,6 +159,32 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p>ブルネイのSIM・eSIMを、購入方法や利用目的から比較します。</p>
+          <ul class="intro-jump-links" aria-label="ブルネイでの通信手段・選び方">
+            <li><a href="#prearrival-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（7日・1GB・約1,100円～）</strong></a></li>
+            <li><a href="#seven-days">現地で購入する旅行者向けSIM・eSIM <strong class="intro-price">（7日間・約1,820円の掲載例）</strong></a></li>
+            <li><a href="#network">各社共通の通信インフラ <strong class="intro-price">（料金・容量・購入方法で比較）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#prearrival-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#network">各社共通の通信インフラ</a></li>
+                <li><a href="#dst">DST：空港で購入</a></li>
+                <li><a href="#progresif">Progresif：Tourist Plan</a></li>
+                <li><a href="#imagine">imagine：Tourist SIM</a></li>
+                <li><a href="#seven-days">7日出張で選ぶSIM</a></li>
+                <li><a href="#registration">パスポートによるSIM購入</a></li>
+                <li><a href="#esim">現地eSIMと旅行用eSIMの違い</a></li>
+                <li><a href="#quality">通信環境</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>ブルネイで使う通信手段には、日本で購入・設定しておける旅行用データeSIMと、現地通信会社から契約する旅行者向けSIMがあります。必要な容量と購入方法を比較しましょう。</p>
           <p>現地購入のTourist SIMは、ベトナムやカンボジアほど激安ではありません。</p>
           <p>今回、旅行者向け商品として確認できたDSTとProgresifのプランは、<strong>7日間でB$15、日本円で約1,820円</strong>が一つの目安です。ブルネイ全体の最安値を保証するものではありません。</p>
