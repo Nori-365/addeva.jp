@@ -70,6 +70,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -147,6 +165,28 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p>インドネシアのSIM・eSIMを、購入方法や利用目的から比較します。</p>
+          <ul class="intro-jump-links" aria-label="インドネシアでの通信手段・選び方">
+            <li><a href="#pre-arrival-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（Smartfren：30日・5GB・約390円／有効期間の開始に注意）</strong></a></li>
+            <li><a href="#carrier">旅行者向け現地SIM・eSIMの比較 <strong class="intro-price">（料金・通信エリア・SIM区分）</strong></a></li>
+            <li><a href="#registration">パスポート・IMEIなどの契約条件 <strong class="intro-price">（登録条件を確認）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#pre-arrival-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">現地の通信会社・旅行者向け料金</a></li>
+                <li><a href="#seven-days">7日出張で選ぶSIM</a></li>
+                <li><a href="#where-to-buy">現地購入方法</a></li>
+                <li><a href="#registration">パスポートによるSIM登録</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>インドネシアでは、外国人旅行者向けのSIM・eSIMを比較的安く利用できます。</p>
           <p>例えばXLの旅行者向けeSIMには、<strong>30日・14GBで46,000ルピア（約400円）</strong>というプランがあります。</p>
           <p>旅行者向けプランには、滞在許可証（KITASなど）を持たない短期旅行者が、パスポートを使って申し込めるものがあります。ただし、IMEIやメールアドレスなど、別途必要な情報はプランによって異なります。</p>
