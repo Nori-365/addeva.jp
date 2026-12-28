@@ -110,13 +110,17 @@
     #sim-product-promo-spacer{height:calc(68px + env(safe-area-inset-bottom,0px));}
     #sim-product-promo{position:fixed;left:0;right:0;bottom:0;z-index:1030;background:#fff;color:#202830;border-top:1px solid #d9dee3;box-shadow:0 -3px 14px rgba(0,0,0,.09);padding-bottom:env(safe-area-inset-bottom,0px);}
     .sim-promo-inner{max-width:880px;height:67px;margin:0 auto;display:flex;align-items:stretch;padding:0 10px;gap:6px;}
-    .sim-promo-slides{flex:1;min-width:0;position:relative;overflow:hidden;}
+    .sim-promo-slides{flex:1;min-width:0;position:relative;overflow:hidden;touch-action:pan-y pinch-zoom;}
     .sim-promo-slide{position:absolute;inset:0;display:flex;align-items:center;gap:12px;padding:4px 5px;color:#202830;text-decoration:none;visibility:hidden;pointer-events:none;transform:translateX(100%);}
     .sim-promo-slide.is-active{visibility:visible;pointer-events:auto;transform:translateX(0);}
     .sim-promo-slide.is-entering{animation:sim-promo-enter .6s ease-in-out both;}
     .sim-promo-slide.is-leaving{visibility:visible;pointer-events:none;animation:sim-promo-leave .6s ease-in-out both;}
     @keyframes sim-promo-enter{from{transform:translateX(100%);}to{transform:translateX(0);}}
     @keyframes sim-promo-leave{0%{transform:translateX(0);visibility:visible;}99%{visibility:visible;}100%{transform:translateX(-100%);visibility:hidden;}}
+    .sim-promo-slide.is-entering.is-reverse{animation-name:sim-promo-enter-reverse;}
+    .sim-promo-slide.is-leaving.is-reverse{animation-name:sim-promo-leave-reverse;}
+    @keyframes sim-promo-enter-reverse{from{transform:translateX(-100%);}to{transform:translateX(0);}}
+    @keyframes sim-promo-leave-reverse{0%{transform:translateX(0);visibility:visible;}99%{visibility:visible;}100%{transform:translateX(100%);visibility:hidden;}}
     .sim-promo-slide:hover,.sim-promo-slide:focus-visible{color:#202830;text-decoration:none;background:#f7f8fa;}
     .sim-promo-slide img{display:block;width:84px;height:56px;flex:none;object-fit:contain;}
     .sim-promo-slide img.sim-promo-bsc-photo{width:118px;height:47px;object-fit:cover;object-position:left center;border-radius:3px;}
@@ -141,7 +145,7 @@
       .sim-promo-controls{flex-direction:column;justify-content:center;gap:0;}
       .sim-promo-controls button{width:36px;height:36px;font-size:17px;}
     }
-    @media(prefers-reduced-motion:reduce){.sim-promo-slide.is-entering,.sim-promo-slide.is-leaving{animation:none;}.sim-promo-slide.is-leaving{visibility:hidden;}}
+    @media(prefers-reduced-motion:reduce){.sim-promo-slide.is-entering,.sim-promo-slide.is-leaving,.sim-promo-slide.is-entering.is-reverse,.sim-promo-slide.is-leaving.is-reverse{animation:none;}.sim-promo-slide.is-leaving{visibility:hidden;}}
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -547,12 +551,14 @@
     (function(){
       const banner=document.getElementById('sim-product-promo');
       const spacer=document.getElementById('sim-product-promo-spacer');
-      const slides=[...banner.querySelectorAll('.sim-promo-slide')];
+      const slideArea=banner.querySelector('.sim-promo-slides');
+      const slides=[...slideArea.querySelectorAll('.sim-promo-slide')];
       const toggle=document.getElementById('sim-promo-toggle');
       const close=document.getElementById('sim-promo-close');
       const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
       let current=0,timer=null,paused=motion.matches,hovered=false,focused=false,closed=false;
-      function show(index){
+      let gesture=null,suppressClickUntil=0;
+      function show(index,direction=1){
         const previous=current;
         const animate=previous!==index&&!motion.matches;
         current=index;
@@ -561,13 +567,14 @@
           slide.classList.toggle('is-active',active);
           slide.classList.toggle('is-entering',animate&&active);
           slide.classList.toggle('is-leaving',animate&&i===previous);
+          slide.classList.toggle('is-reverse',animate&&direction<0&&(active||i===previous));
           slide.setAttribute('aria-hidden',String(!active));
           slide.tabIndex=active?0:-1;
         });
       }
       function schedule(){
         clearTimeout(timer);
-        if(!closed&&!paused&&!hovered&&!focused&&!document.hidden){
+        if(!closed&&!paused&&!hovered&&!focused&&!gesture&&!document.hidden){
           timer=setTimeout(()=>{show((current+1)%slides.length);schedule();},7000);
         }
       }
@@ -584,6 +591,40 @@
       });
       close.addEventListener('click',()=>{
         closed=true;clearTimeout(timer);banner.hidden=true;spacer.hidden=true;
+      });
+      // Horizontal swipe changes slides; vertical scrolling and ordinary taps remain available.
+      slideArea.addEventListener('touchstart',e=>{
+        suppressClickUntil=0;
+        const touch=e.touches.length===1?e.touches[0]:null;
+        gesture=touch?{id:touch.identifier,x:touch.clientX,y:touch.clientY}:null;
+        schedule();
+      },{passive:true});
+      slideArea.addEventListener('touchend',e=>{
+        const start=gesture;
+        gesture=null;
+        const touch=start?[...e.changedTouches].find(t=>t.identifier===start.id):null;
+        if(touch){
+          const dx=touch.clientX-start.x,dy=touch.clientY-start.y;
+          if(Math.abs(dx)>=40&&Math.abs(dx)>Math.abs(dy)*1.25){
+            if(e.cancelable)e.preventDefault();
+            suppressClickUntil=Date.now()+450;
+            const direction=dx<0?1:-1;
+            show((current+direction+slides.length)%slides.length,direction);
+          }
+        }
+        schedule();
+      },{passive:false});
+      slideArea.addEventListener('touchcancel',()=>{gesture=null;schedule();},{passive:true});
+      slideArea.addEventListener('click',e=>{
+        if(Date.now()<suppressClickUntil&&e.detail!==0){e.preventDefault();e.stopImmediatePropagation();}
+      },true);
+      slideArea.addEventListener('keydown',e=>{
+        if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
+        e.preventDefault();
+        const direction=e.key==='ArrowRight'?1:-1;
+        show((current+direction+slides.length)%slides.length,direction);
+        slides[current].focus({preventScroll:true});
+        schedule();
       });
       banner.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hovered=true;schedule();}});
       banner.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){hovered=false;schedule();}});
