@@ -70,6 +70,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -147,6 +165,29 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p>カンボジアのSIM・eSIMを、購入方法や利用目的から比較します。</p>
+          <ul class="intro-jump-links" aria-label="カンボジアでの通信手段・選び方">
+            <li><a href="#prearrival">日本で事前購入・設定するeSIM <strong class="intro-price">（7日・1GB・約610円～）</strong></a></li>
+            <li><a href="#traveller-sim">現地の旅行者向けSIM・eSIM <strong class="intro-price">（Smart：15日・30GB・約760円）</strong></a></li>
+            <li><a href="#esim">格安eSIM・eArrival連携 <strong class="intro-price">（購入・本人確認の条件を確認）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#prearrival">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">現地の通信会社を比較</a></li>
+                <li><a href="#traveller-sim">Traveller SIMと通常プラン</a></li>
+                <li><a href="#esim">CellcardのeArrival連携と契約条件</a></li>
+                <li><a href="#buying">現地購入方法と初回支払額</a></li>
+                <li><a href="#registration">外国人のSIM契約・必要書類</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>カンボジアには、外国人旅行者向けのSIM・eSIMに加え、現地の一般利用者向けの低価格プランがあります。ただし、<strong>通常プランの表示価格を、そのまま短期旅行者の新規購入価格とは判断できません。</strong></p>
           <p>例えばCellcardの通常プランには7日間30GB・US$2（約300円）の商品があり、公式SIM・eSIM購入サイトにも掲載されています。一方、外国人旅行者が本人確認・決済まで同じ条件で完了できるかは未確認です。30日間90GB・US$6（約910円）の商品は、外国人旅行者向けのeArrival連携購入経路にも掲載されていますが、本人確認の詳細条件と最終支払額は別途確認が必要です。</p>
           <p>旅行者専用商品としては、Smart Traveller SIM（15日間30GB・US$5（約760円））やCellcard Traveller SIM（7日間7GB・US$7（約1,070円）など）があります。日本で事前購入・設定して到着後すぐに使うデータ専用eSIMは、第2章で別に比較します。</p>
