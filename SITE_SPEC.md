@@ -125,6 +125,7 @@
 - `/includes/head-common.html`：共通ヘッダーのページラベル表示・固定ヘッダー高さの同期・TRACE計測タグも管理する。
 - `/includes/header.html`：TOPはH1、その他ページはページラベルを共通のタイトル帯へ表示する。
 - `/includes/footer.html`
+- `/includes/content-product-promo.js`：`/contents/`配下の全ページ（一覧・記事）に表示する固定商品バナーの正本。画像・文言・リンク・CSS・自動切替・スワイプはこの1ファイルで管理する。`/includes/head-common.html` からコンテンツページだけに読み込み、各記事にコードを重複記述しない。
 
 ## 商品固有ファイルの管理ルール
 - 商品シリーズ専用の共通HTML / JS等は、原則として `/includes/` ではなく各商品ディレクトリ内に置く。
