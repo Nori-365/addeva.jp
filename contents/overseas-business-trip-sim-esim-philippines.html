@@ -4,8 +4,8 @@
   <script>(async(d,u)=>{try{const r=await fetch(u,{cache:'no-cache'}),h=await r.text(),tpl=d.createElement('template');tpl.innerHTML=h;[...tpl.content.childNodes].forEach(n=>{if(n.tagName==='SCRIPT'){const s=d.createElement('script');[...n.attributes].forEach(a=>s.setAttribute(a.name,a.value));s.textContent=n.textContent;d.head.appendChild(s);}else{d.head.appendChild(n);}});}catch(e){console.error('head include failed:',u,e);}})(document,'/includes/head-common.html');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>フィリピンのSIM・eSIM｜現地購入ならどれ？7日・30日料金とおすすめ通信会社｜ADDEVA</title>
-  <meta name="description" content="フィリピンのSIM・eSIMを比較。Smart・Globe・DITOの現地SIM料金、日本で事前設定できる旅行向けeSIMの価格・申込先、到着後のSIM登録条件を紹介。">
+  <title>フィリピンのSIM・eSIMはどれがおすすめ？料金・現地購入方法を比較｜ADDEVA</title>
+  <meta name="description" content="フィリピンのSIM・eSIMはどれがおすすめ？7日間の料金を比較。日本で事前購入できるeSIM、Smart・Globe・DITOの現地SIM・eSIM、空港での購入方法、海外ローミングを紹介します。">
   <link rel="canonical" href="https://addeva.jp/contents/overseas-business-trip-sim-esim-philippines.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -18,6 +18,30 @@
     .article-body{font-size:1.05rem;line-height:1.8;}
     .article-body h2{margin:0 0 .85rem;}
     .article-body h3{margin:1.6rem 0 .7rem;}
+    .article-body h4{margin:1.25rem 0 .6rem;}
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links a{ text-decoration:underline; text-underline-offset:3px; }
+    .intro-jump-links li{margin-bottom:6px;}
+    .intro-jump-links .intro-price{white-space:nowrap;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:20px 0 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:12px 0 0;padding-left:1.6em;}
+    .article-toc ol>li{padding:4px 0;}
+    .article-toc ul{margin:2px 0 2px;padding-left:1.25em;list-style-type:disc;font-size:.94em;}
+    .article-toc ul li{margin:4px 0;}
+    .article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-recommendation a,.carrier-jump-links a{text-decoration:underline;text-underline-offset:3px;}
+    .carrier-jump-links ul{display:flex;flex-wrap:wrap;gap:7px 18px;list-style:none;padding:0;margin:12px 0;}
+    .plan-details{margin:14px 0 20px;border:1px solid var(--line,#d9dee3);border-radius:10px;background:#fff;}
+    .plan-details summary{padding:12px 14px;background:#f7f8fa;border-radius:9px;font-weight:700;cursor:pointer;line-height:1.55;overflow-wrap:anywhere;}
+    .plan-details[open] summary{border-bottom:1px solid var(--line,#d9dee3);border-radius:9px 9px 0 0;}
+    .plan-details summary small{display:block;padding-left:1.1em;font-size:.85em;font-weight:400;color:#4e5862;}
+    .plan-details-body{padding:4px 14px 14px;}
+    .plan-details-body>p:first-child{margin-top:12px;}
+    .data-table.quick-compare td:last-child{font-weight:700;white-space:nowrap;}
+    .recommend-price{display:block;margin-top:4px;font-weight:700;}
+    .recommend-price small{display:block;color:#4e5862;font-size:.85em;font-weight:400;}
     .article-body p{margin-bottom:.8rem;}
     .article-body p:last-child{margin-bottom:0;}
     .article-body strong{font-weight:700;}
@@ -25,12 +49,12 @@
     .quick-answer-title{margin:0 0 .55rem;font-weight:700;}
     .quick-answer p{margin:.25rem 0;}
     .price-highlight{margin:16px 0;padding:14px 16px;background:#f7f8fa;border-radius:10px;text-align:center;}
-    .price-highlight-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:center;}
+    .price-highlight-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;}
     .price-highlight strong{display:block;font-size:1.08rem;}
     .price-highlight span{display:block;color:#68717a;font-size:.86rem;}
     .data-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0 18px;border:1px solid var(--line,#d9dee3);border-radius:12px;background:#fff;}
     .data-table{width:100%;margin:0;border-collapse:separate;border-spacing:0;font-size:.92rem;line-height:1.5;}
-    .data-table.wide{min-width:720px;}
+    .data-table.wide{min-width:760px;}
     .data-table.medium{min-width:560px;}
     .data-table th,.data-table td{padding:12px 14px;border-right:1px solid #e3e7eb;border-bottom:1px solid #e3e7eb;vertical-align:middle;}
     .data-table th:last-child,.data-table td:last-child{border-right:0;}
@@ -46,11 +70,21 @@
       .article-page .article-content-section{padding:20px 0;}
       .article-body{font-size:1rem;line-height:1.75;}
       .article-body h3{margin-top:1.35rem;}
+      .article-toc{padding:13px 14px;}
+      .article-toc ol{padding-left:1.5em;}
       .quick-answer{padding:14px;}
       .price-highlight-grid{grid-template-columns:1fr;gap:8px;}
       .price-highlight-item{padding:5px 0;}
       .data-table-wrap{border-radius:8px;}
       .data-table{font-size:.84rem;}
+      .data-table.quick-compare{width:100%;min-width:0;table-layout:fixed;}
+      .data-table.quick-compare th,.data-table.quick-compare td{padding:8px 6px;white-space:normal;overflow-wrap:anywhere;}
+      .data-table.quick-compare th:first-child{width:43%;}
+      .data-table.quick-compare th:nth-child(2){width:30%;}
+      .data-table.quick-compare th:nth-child(3){width:27%;}
+      .data-table.quick-compare td:last-child{white-space:nowrap;}
+      .plan-details summary{padding:12px 10px;}
+      .plan-details-body{padding:4px 10px 12px;}
       .data-table.medium{width:100%;min-width:0;table-layout:fixed;}
       .data-table.medium th:first-child,.data-table.medium td:first-child{width:50%;white-space:normal;overflow-wrap:anywhere;}
       .data-table.medium th:nth-child(2),.data-table.medium td:nth-child(2){width:50%;white-space:normal;overflow-wrap:anywhere;}
@@ -58,27 +92,72 @@
       .table-scroll-note{display:block;}
       .article-note{padding:12px 13px;font-size:.84rem;}
     }
+  
+    /* SIM/eSIM記事の階層ナビゲーション */
+    .sim-breadcrumb{font-size:.83rem;line-height:1.55;margin:0 0 12px;color:#59616b;}
+    .sim-breadcrumb ol{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 7px;list-style:none;margin:0;padding:0;}
+    .sim-breadcrumb li{display:inline-flex;align-items:baseline;min-width:0;max-width:100%;overflow-wrap:anywhere;}
+    .sim-breadcrumb li+li::before{content:"\203A";margin-right:7px;color:#747d86;flex:none;}
+    .sim-breadcrumb a,.sim-related-nav a{text-decoration:underline;text-underline-offset:3px;}
+    .sim-breadcrumb a,.sim-breadcrumb [aria-current="page"]{min-width:0;overflow-wrap:anywhere;}
+    .sim-related-nav p{margin:0 0 10px;}
+    .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
+    .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
+    @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://addeva.jp/contents/overseas-business-trip-sim-esim-philippines.html">
-  <meta property="og:title" content="フィリピンのSIM・eSIM｜現地購入ならどれ？7日・30日料金とおすすめ通信会社">
-  <meta property="og:description" content="現地通信会社のSIM料金と、日本で事前設定できる旅行向けデータeSIMの料金・申込先・利用開始条件を比較。">
+  <meta property="og:title" content="フィリピンのSIM・eSIMはどれがおすすめ？料金・現地購入方法を比較">
+  <meta property="og:description" content="フィリピンのSIM・eSIMはどれがおすすめ？7日間の料金を比較。日本で事前購入できるeSIM、Smart・Globe・DITOの現地SIM・eSIM、空港での購入方法、海外ローミングを紹介します。">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="フィリピンのSIM・eSIM｜現地購入ならどれ？7日・30日料金とおすすめ通信会社">
-  <meta name="twitter:description" content="フィリピンの現地SIMと渡航前に設定できるデータeSIMを料金・購入方法で比較します。">
+  <meta name="twitter:title" content="フィリピンのSIM・eSIMはどれがおすすめ？料金・現地購入方法を比較">
+  <meta name="twitter:description" content="フィリピンのSIM・eSIMはどれがおすすめ？7日間の料金を比較。日本で事前購入できるeSIM、Smart・Globe・DITOの現地SIM・eSIM、空港での購入方法、海外ローミングを紹介します。">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"Article",
-    "headline":"フィリピンのSIM・eSIM｜現地購入ならどれ？7日・30日料金とおすすめ通信会社",
-    "description":"フィリピン出張向けに、現地通信会社のSIM・eSIMと日本で事前設定できる旅行向けデータeSIMの料金・申込先・利用開始条件を比較します。",
+    "headline":"フィリピンのSIM・eSIMはどれがおすすめ？料金・現地購入方法を比較",
+    "description":"フィリピンのSIM・eSIMはどれがおすすめ？7日間の料金を比較。日本で事前購入できるeSIM、Smart・Globe・DITOの現地SIM・eSIM、空港での購入方法、海外ローミングを紹介します。",
     "mainEntityOfPage":"https://addeva.jp/contents/overseas-business-trip-sim-esim-philippines.html",
     "datePublished":"2026-09-12",
-    "dateModified":"2026-09-25",
+    "dateModified":"2026-12-28",
     "author":{"@type":"Organization","name":"ADDEVA","url":"https://addeva.jp/"},
     "publisher":{"@type":"Organization","name":"ADDEVA","url":"https://addeva.jp/","logo":{"@type":"ImageObject","url":"https://addeva.jp/assets/img/addeva_logo.png"}}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ホーム",
+        "item": "https://addeva.jp/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "読み物",
+        "item": "https://addeva.jp/contents/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "海外出張のSIM・eSIM比較",
+        "item": "https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "フィリピンのSIM・eSIM",
+        "item": "https://addeva.jp/contents/overseas-business-trip-sim-esim-philippines.html"
+      }
+    ]
   }
   </script>
 </head>
@@ -88,262 +167,324 @@
     <article>
       <section class="section article-hero">
         <div class="container container-narrow">
+          <nav class="sim-breadcrumb" aria-label="パンくずリスト">
+            <ol>
+              <li><a href="/">ホーム</a></li>
+              <li><a href="/contents/">読み物</a></li>
+              <li><a href="/contents/overseas-business-trip-sim-esim-roaming.html">海外出張のSIM・eSIM比較</a></li>
+              <li><span aria-current="page">フィリピンのSIM・eSIM</span></li>
+            </ol>
+          </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・フィリピン通信編 ―</div>
-          <h1 class="h2 mb-0">フィリピンのSIM・eSIM｜現地購入ならどれ？7日・30日料金とおすすめ通信会社</h1>
+          <h1 class="h2 mb-0">フィリピンのSIM・eSIMはどれがおすすめ？料金と現地購入方法を比較</h1>
         </div>
       </section>
-
       <section class="section article-intro">
         <div class="container container-narrow article-body">
-          <p>フィリピンの現地SIMもかなり安く利用できます。</p>
-          <p>例えばSmartの通常プリペイドeSIM（約250円・99ペソ）を新規購入し、7日間・通常データ10GB（期間合計）のPower All 99を追加すると、<strong>初回合計約500円（198ペソ）</strong>で利用できます。</p>
-          <p>DITOは、SIM本体を39ペソで購入できる場合、7日間・通常データ5GB（期間合計）＋対象SNS向け無制限のプランを加え、<strong>初回合計約280円（109ペソ）</strong>です。ただし、SIM本体39ペソの公式掲載キャンペーンは終了期間が記載されているため、購入時の本体価格・初期特典は必ず確認してください。</p>
-          <p>ただしフィリピンでは、通信会社によって通信エリアにかなり差があります。</p>
-          <p>日本で事前にeSIMを購入・インストールして、到着後すぐデータ通信を始めたい場合は、<a href="#predeparture-esim">項目２の旅行向けデータeSIM</a>も比較できます。日本からフィリピンの通信会社の公式サイトで購入する場合も「現地通信会社からの直接購入」として扱い、渡航前の購入可否と、現地でSIM登録が必要かどうかは分けて説明します。</p>
-
-          <div class="quick-answer" aria-label="フィリピン出張でのSIM選びの結論">
-            <p class="quick-answer-title">先に結論を言うと、次の3つを基準に考えると分かりやすいです。</p>
-            <p><strong>価格と通信エリアのバランス → Smart</strong></p>
-            <p><strong>通信エリアを最優先 → Globe</strong></p>
-            <p><strong>都市部で安さ・速度を重視 → DITO</strong></p>
-          </div>
+          <p>フィリピンへの海外出張や旅行で携帯電話を使うには、大きく分けて3つの選択肢があります。</p>
+          <ul class="intro-jump-links">
+            <li><a href="#predeparture-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（7日間・500円～）</strong></a></li>
+            <li><a href="#carrier">フィリピンの現地通信会社で購入するSIM・eSIM <strong class="intro-price">（7日間の利用で約250円～）</strong></a></li>
+            <li><a href="#roaming">日本で契約している携帯電話の海外ローミング <strong class="intro-price">（7日間・追加料金0円～）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※7日間利用でき、通常データ容量が確認できたプランの料金です。海外ローミングは対象契約の場合です。</p>
+          <p>フィリピンでは、<strong>15日間・9GBのeSIMを約250円</strong>で購入できます。ただし、現地SIM・eSIMは通信会社による通信エリアの違いや、本人確認・登録に注意が必要です。</p>
+          <p class="intro-recommendation"><a href="#recommendation"><strong>→ 結局、フィリピンのSIM・eSIMはどれがおすすめ？</strong></a></p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#predeparture-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">フィリピンの現地SIM・eSIM比較</a></li>
+                <li><a href="#seven-days">7日間の料金比較・海外ローミング</a></li>
+                <li><a href="#where-to-buy">SIM・eSIMの現地購入方法</a></li>
+                <li><a href="#passport">SIM購入に必要なもの</a></li>
+                <li><a href="#capacity">SIM選びで注意すべきこと</a></li>
+                <li><a href="#recommendation">結局、どれがおすすめ？</a></li>
+              </ol>
+            </details>
+          </nav>
         </div>
       </section>
 
       <section class="section article-content-section" id="data-usage">
         <div class="container container-narrow article-body">
           <h2 class="h3">1．まず、何GBあればいい？</h2>
-          <p>マニラやセブなどの都市部では、ホテル、ショッピングモール、カフェなどでWi-Fiを利用できる場所が多くあります。</p>
-          <p>一方、フィリピンは島が多く、都市部を離れると通信環境に差があります。</p>
-          <p>そのため、7日程度の出張なら、次の容量を目安にできます。</p>
-
-          <div class="data-table-wrap">
-            <table class="data-table">
-              <thead><tr><th scope="col">使い方</th><th scope="col">7日間の目安</th></tr></thead>
-              <tbody>
-                <tr><td>メール・LINE・地図が中心</td><td>3GB程度</td></tr>
-                <tr><td>Web検索・SNSも普通に使う</td><td>5GB程度</td></tr>
-                <tr><td>動画も時々見る</td><td>10GB程度</td></tr>
-                <tr><td>PCのテザリングや動画を多く使う</td><td>20GB以上</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p>ただし、フィリピンでも容量を細かく節約する必要はあまりありません。</p>
-          <p>新規購入では、通信プランの料金だけでなくSIM本体の代金も必要です。Smartは通常eSIMと7日間プランの組み合わせで初回約500円、DITOはSIM本体が39ペソで買える場合に7日間プランと合わせて初回約280円が目安です。</p>
-          <p>用途別データ（SNS専用・5G専用）は通常データとは別です。<strong>利用できるデータ容量の内訳と、滞在先の通信エリア</strong>も合わせて比較しましょう。</p>
+          <p>マニラやセブなどの都市部では、ホテルやショッピングモール、カフェなどでWi-Fiを利用できる場所も多くあります。</p>
+          <p>Wi-Fiを併用する場合、7日間程度のフィリピン出張や旅行では以下のデータ容量が一つの目安になります。</p>
+          
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">主な使い方</th><th scope="col">7日間のデータ容量</th></tr></thead>
+            <tbody><tr><th scope="row">メール・メッセージ・地図</th><td>1～3GB</td></tr>
+            <tr><th scope="row">Web検索・SNS</th><td>3～5GB</td></tr>
+            <tr><th scope="row">動画視聴・ビデオ会議</th><td>10GB程度</td></tr>
+            <tr><th scope="row">PCへのテザリング・頻繁なビデオ会議</th><td>20GB以上</td></tr></tbody>
+          </table></div>
+          <p>フィリピンでは大容量のSIMカードも比較的安く購入できますが、島や地方によって通信環境は異なります。データ容量だけでなく、滞在先の通信エリアも確認しましょう。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="predeparture-esim">
         <div class="container container-narrow article-body">
-          <h2 class="h3">2．日本で事前購入・設定を済ませ、現地到着後すぐにデータ通信を利用できるeSIM</h2>
-          <p>日本で購入し、Wi-Fi環境でeSIMをスマートフォンへインストールしておけば、フィリピン到着後に対象回線へ接続してデータ通信を始められるサービスがあります。現地のSIM売り場で購入したり、フィリピンの通信会社のSIM登録を到着後に行ったりする必要がない点が特徴です。ただし、現地でeSIM回線をオンにする、データ回線を切り替える、データローミングを有効にするなどの端末操作は必要な場合があります。</p>
-          <p>以下は、通信会社からのSIM直接購入とは別に、海外旅行向けデータeSIMサービスから申し込む方法です。購入時に日本にいるかどうかだけで「国内購入」「現地購入」を分類するものではありません。料金は各販売ページの日本円表示を基にした目安で、容量は<strong>利用期間中の合計</strong>です。</p>
+          <h2 class="h3">2．日本で事前購入・設定し、フィリピン到着後に使えるeSIM</h2>
+          <p>eSIM対応のスマートフォンであれば、日本で旅行用eSIMを購入・設定し、現地到着後すぐにデータ通信を利用できます。空港でSIMを購入・登録する手間を省けるのがメリットです。</p>
+          <h3 class="h4">フィリピン向けeSIMの料金比較｜7日間</h3>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
-          <div class="data-table-wrap">
-            <table class="data-table wide">
-              <thead><tr><th scope="col">サービス・プラン</th><th scope="col">SIM区分</th><th scope="col">利用期間</th><th scope="col">データ容量</th><th scope="col">日本円料金</th><th scope="col">申込先（公式）</th></tr></thead>
-              <tbody>
-                <tr><td>Ubigi</td><td>eSIM</td><td>7日</td><td>1GB（期間合計）</td><td class="price-yen">700円</td><td><a href="https://cellulardata.ubigi.com/ja/rates-and-coverage/philippines-data-plan/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3-1gb-7%E6%97%A5/" target="_blank" rel="noopener">1GB・7日間を申し込む</a></td></tr>
-                <tr><td>Ubigi</td><td>eSIM</td><td>7日</td><td>10GB（期間合計）</td><td class="price-yen">2,300円</td><td><a href="https://cellulardata.ubigi.com/ja/rates-and-coverage/philippines-data-plan/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3-10gb-7%E6%97%A5/?wmc-currency=JPY" target="_blank" rel="noopener">10GB・7日間を申し込む</a></td></tr>
-                <tr><td>Nomad</td><td>eSIM</td><td>7日</td><td>1GB（期間合計）</td><td class="price-yen">約630円（確認時627円）</td><td><a href="https://www.nomadesim.com/philippines-eSIM" target="_blank" rel="noopener">フィリピン向けプランを選ぶ</a></td></tr>
-                <tr><td>Nomad</td><td>eSIM</td><td>30日</td><td>3GB（期間合計）</td><td class="price-yen">約1,100円（確認時1,098円）</td><td><a href="https://www.nomadesim.com/philippines-eSIM" target="_blank" rel="noopener">フィリピン向けプランを選ぶ</a></td></tr>
-                <tr><td>Nomad</td><td>eSIM</td><td>30日</td><td>10GB（期間合計）</td><td class="price-yen">約2,670円（確認時2,667円）</td><td><a href="https://www.nomadesim.com/philippines-eSIM" target="_blank" rel="noopener">フィリピン向けプランを選ぶ</a></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p>Ubigiは旅行前にQRコードでインストールでき、対象地域に到着して回線に接続した時点で利用期間が始まるSmartstart方式です。Nomadも渡航前にインストールでき、到着後に対象回線へ接続して利用開始します。Nomadは原則、購入後60日以内に利用開始する必要があるため、早すぎる購入に注意してください。商品によって手動アクティベーションが必要な場合は、購入後の案内を優先してください。</p>
-          <p>これらは<strong>データ通信用</strong>です。フィリピン国内の携帯電話番号、通常の音声通話・SMSが必要なら、<a href="#carrier">項目３の現地通信会社のSIM・eSIM</a>も確認してください。端末はeSIM対応・SIMロック解除済みである必要があります。日本での事前インストール後、現地到着時にeSIMをデータ回線に設定し、サービス指定のデータローミングをオンにします。接続には現地ネットワークの電波が必要です。</p>
-          <p>なお、Smartの通常Prepaid eSIMやDigital Tourist eSIM、GlobeのTraveler eSIMも日本からオンライン購入・事前インストールできる場合がありますが、利用開始にはフィリピン到着後のSIM登録が必要です。購入しただけで通信開始できる商品としては上表に含めていません。</p>
-          <div class="article-note"><p>※Ubigiの料金は公式サイトの日本円表示。Nomadの円価格は確認時の表示で、販売ページの通貨設定・キャンペーン・決済時点により変わる場合があります。最終金額、インストール期限、利用開始条件は各申込画面で確認してください。各社の公式説明：<a href="https://cellulardata.ubigi.com/ja/rates-and-coverage/philippines-data-plan/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3-1gb-7%E6%97%A5/" target="_blank" rel="noopener">Ubigi</a>／<a href="https://www.nomadesim.com/help-center/en/articles/9886337-when-should-i-activate-my-nomad-esim" target="_blank" rel="noopener">Nomad利用開始条件</a>／<a href="https://www.globe.com.ph/help/international/prepaid-traveler-esim" target="_blank" rel="noopener">Globeの到着後SIM登録</a>。</p></div>
+          <div class="data-table-wrap"><table class="data-table wide">
+            <thead><tr><th scope="col">データ容量</th><th scope="col"><a href="https://cellulardata.ubigi.com/ja/esim-philippines/" target="_blank" rel="noopener noreferrer">Ubigi</a></th><th scope="col"><a href="https://www.nomadesim.com/philippines-eSIM" target="_blank" rel="noopener noreferrer">Nomad</a></th><th scope="col"><a href="https://www.airalo.com/philippines-esim" target="_blank" rel="noopener noreferrer">Airalo</a></th></tr></thead>
+            <tbody><tr><th scope="row">1GB</th><td><a href="https://cellulardata.ubigi.com/rates-and-coverage/best-asia-data-plans/best-asia-1gb-7-days/?wmc-currency=JPY" target="_blank" rel="noopener noreferrer">500円</a>※</td><td>648円</td><td>―</td></tr>
+            <tr><th scope="row">3GB</th><td>―</td><td>―</td><td>約1,302円</td></tr>
+            <tr><th scope="row">5GB</th><td>―</td><td>―</td><td>約1,627円</td></tr>
+            <tr><th scope="row">10GB</th><td>2,300円</td><td>―</td><td>約2,604円</td></tr>
+            <tr><th scope="row">無制限</th><td>3,800円</td><td>3,076円</td><td>約3,417円</td></tr></tbody>
+          </table></div>
+          <p>※Ubigiの1GBはフィリピンを対象国に含むアジア周遊eSIMです。Holaflyにも7日間無制限4,490円のプランがあります。</p>
+          <h3 class="h4">15日間・30日間の利用｜eSIMの料金比較</h3>
+          
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">利用期間・容量</th><th scope="col"><a href="https://cellulardata.ubigi.com/ja/esim-philippines/" target="_blank" rel="noopener noreferrer">Ubigi</a></th><th scope="col"><a href="https://www.nomadesim.com/philippines-eSIM" target="_blank" rel="noopener noreferrer">Nomad</a></th></tr></thead>
+            <tbody><tr><th scope="row">15日間・3GB</th><td>1,200円</td><td>―</td></tr>
+            <tr><th scope="row">15日間・無制限</th><td>6,500円</td><td>―</td></tr>
+            <tr><th scope="row">30日間・3GB</th><td>―</td><td>971円</td></tr>
+            <tr><th scope="row">30日間・5GB</th><td>―</td><td>1,457円</td></tr>
+            <tr><th scope="row">30日間・10GB</th><td>2,600円</td><td>2,105円</td></tr>
+            <tr><th scope="row">30日間・20GB</th><td>―</td><td>3,076円</td></tr>
+            <tr><th scope="row">30日間・25GB</th><td>4,700円</td><td>―</td></tr>
+            <tr><th scope="row">30日間・50GB</th><td>7,300円</td><td>6,638円</td></tr>
+            <tr><th scope="row">30日間・無制限</th><td>9,600円</td><td>―</td></tr></tbody>
+          </table></div>
+          <p>※「―」は今回の比較表に掲載していないプランです。これらは主にデータ通信専用eSIMで、現地の電話番号や通常の音声通話は含まれません。無制限プランでも公平利用条件による速度制限がある場合があります。Airaloの7日間無制限は1日3GBを超えると低速になります。</p>
+          <p><a href="https://cellulardata.ubigi.com/ja/esim-philippines/" target="_blank" rel="noopener noreferrer">Ubigi公式サイト・申し込み</a> ／ <a href="https://www.nomadesim.com/philippines-eSIM" target="_blank" rel="noopener noreferrer">Nomad公式サイト・申し込み</a> ／ <a href="https://www.airalo.com/philippines-esim" target="_blank" rel="noopener noreferrer">Airalo公式サイト</a> ／ <a href="https://esim.holafly.com/ja/esim-philippines/" target="_blank" rel="noopener noreferrer">Holafly公式サイト</a></p>
+          <h3 class="h4">フィリピンの現地通信会社のeSIMを日本から購入できる？</h3>
+          <p>SmartやGlobeは旅行者向けeSIMなどをオンラインで購入・事前インストールできます。ただし、フィリピン到着後に外国人旅行者としてSIM登録を行わなければ通信を開始できない場合があります。DITOなどもSIM登録が必要です。日本で購入したかどうかではなく、現地通信会社によるSIM登録が必要かどうかで旅行用eSIMと区別しましょう。</p>
+          <h3 class="h4">eSIMを利用する前に確認しておきたいこと</h3>
+          <ul><li>スマートフォンのeSIM対応・SIMロックの有無</li><li>利用期間の開始条件</li><li>eSIMのインストール方法</li><li>データローミングの設定</li></ul>
+          <p>Nomadは購入後60日以内に利用を開始するよう案内されています。サービスごとの利用開始条件に従い、日本の主回線で意図しない海外データ通信が発生しないよう設定を確認してください。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="carrier">
         <div class="container container-narrow article-body">
-          <h2 class="h3">3．どの通信会社を選ぶ？</h2>
-          <p>フィリピンの主な通信会社は、<strong>Globe、Smart、DITO</strong>です。</p>
-
-          <div class="data-table-wrap">
-            <table class="data-table medium">
-              <thead><tr><th scope="col">利用状況</th><th scope="col">おすすめ</th></tr></thead>
-              <tbody>
-                <tr><td>価格と通信エリアのバランス</td><td><strong>Smart</strong></td></tr>
-                <tr><td>地方も含め通信エリアを重視</td><td><strong>Globe</strong></td></tr>
-                <tr><td>DITOの通信エリア内で安さ・速度重視</td><td><strong>DITO</strong></td></tr>
-                <tr><td>現地SIM登録をせず、渡航前にデータeSIMを準備したい</td><td><a href="#predeparture-esim"><strong>項目２の旅行向けeSIM</strong></a></td></tr>
-                <tr><td>現地の電話番号や通話・SMS付きの旅行者専用eSIMを使いたい</td><td><strong>Smart Tourist eSIM（到着後SIM登録が必要）</strong></td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 class="h4">Smart｜出張なら最初に検討しやすい</h3>
-          <p>Smartは、料金と通信エリアのバランスがかなり良い通信会社です。</p>
-          <p>Opensignalの2025年10月調査では、Coverage Experienceは、Globe：7.4、Smart：7.2、DITO：3.8でした。</p>
-          <p>Globeにはわずかに届きませんが、DITOよりかなり広い通信エリアがあります。</p>
-          <p>Smartの通常プリペイドSIM・eSIMは外国人旅行者も購入できます。日本人旅行者が通常eSIMを購入する方法は<a href="https://smart.com.ph/Pages/esim" target="_blank" rel="noopener">Smartの公式案内</a>にも掲載されています。旅行者専用商品に限定せず、初回費用を比較できます。ただし、Smart公式サイトで日本からeSIMを購入・インストールしても、通信開始にはSIM登録が必要です。<a href="#predeparture-esim">項目２の事前準備型データeSIM</a>とは開通条件が異なります。</p>
-
+          <h2 class="h3">3．フィリピンの現地SIM・eSIMはどの通信会社を選ぶ？</h2>
+          <p>フィリピンでSIMカードやeSIMを現地購入する場合、主な通信会社はSmart、Globe、DITOです。旅行者専用SIMと通常のプリペイドSIMでは料金が異なるため、SIM本体を含む初回購入総額で比較しましょう。</p>
+          <nav class="carrier-jump-links" aria-label="通信会社別の料金・通信エリア">
+            <ul>
+              <li><a href="#carrier-smart">Smart</a></li>
+              <li><a href="#carrier-globe">Globe</a></li>
+              <li><a href="#carrier-dito">DITO</a></li>
+              <li><a href="#carrier-tnt">TNT</a></li>
+              <li><a href="#coverage">通信エリア・通信品質</a></li>
+            </ul>
+          </nav>
+          <p><a href="#seven-days">→ 7日間のSIM・eSIM料金をまとめて比較する</a></p>
+          <h3 class="h4" id="carrier-smart">Smart｜料金と通信エリアのバランスを重視するなら</h3>
+          <p>Smartの通常プリペイドeSIMは99PHP（約250円）。現在のデジタル商品はMagic Data付きで、有効期限のない通常データ2GBが付属します。ただし観光客として登録したSIM回線の有効期間は原則30日間です。</p>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
-          <div class="data-table-wrap">
-            <table class="data-table wide">
-              <thead><tr><th scope="col">期間</th><th scope="col">SIM区分</th><th scope="col">データ容量</th><th scope="col">現地価格</th><th scope="col">日本円目安</th><th scope="col">ポイント</th></tr></thead>
-              <tbody>
-                <tr><td>7日</td><td>SIM/eSIM</td><td>通常10GB（期間合計）＋対象アプリ7GB・5G専用4GB</td><td>99 PHP</td><td class="price-yen">約250円</td><td>Power All 99</td></tr>
-                <tr><td>7日</td><td>SIM/eSIM</td><td>5G無制限＋4G継続通信</td><td>225 PHP</td><td class="price-yen">約570円</td><td>UNLI 5G+／5Gエリア・対応端末を確認</td></tr>
-                <tr><td>30日</td><td>SIM/eSIM</td><td>24GB（期間合計）</td><td>299 PHP</td><td class="price-yen">約760円</td><td>ALL DATA 299</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p>上表は<strong>通信プランだけの料金</strong>です。Smartの通常プリペイドeSIMを新規購入する場合はSIM本体99ペソ（約250円）が別途必要です。Power All 99なら<strong>初回合計198ペソ（約500円）</strong>、UNLI 5G+ 225なら324ペソ（約820円）、ALL DATA 299なら398ペソ（約1,010円）です。物理SIMの本体価格は購入先で確認してください。</p>
-          <p>通常eSIM本体には最初から通常データ5GB（3日間合計）などの初期特典が含まれます。3日以内の滞在なら、追加プランを買う必要がない場合もあります。追加プランは必要に応じて<a href="https://store.smart.com.ph/smart-prepaid/new-power-all-99/PA_99.html" target="_blank" rel="noopener">公式ストア</a>などで選択します。</p>
-          <p>Power All 99のアプリ専用7GBや5G専用4GBは通常データ10GBとは利用条件が異なります。UNLI 5G+も5G無制限の利用には5G対応端末と対応エリアが必要です。</p>
-
-          <p>上表の「SIM/eSIM」は、通常のSmart Prepaid SIM・eSIMで同じ追加通信プランを利用できるという意味です。eSIM本体は99ペソ、物理SIMの本体価格は購入先で確認してください。<a href="https://smart.com.ph/Pages/esim" target="_blank" rel="noopener">Smartの通常eSIM案内</a>でも、通常プリペイド向けの追加プランを利用できることが確認できます。</p>
-
-          <h3 class="h4">Smart Tourist eSIM｜外国人にはかなり分かりやすい</h3>
-          <p>Smartには外国人旅行者向けのDigital Tourist eSIMがあります。</p>
-
+          <div class="data-table-wrap"><table class="data-table wide">
+            <thead><tr><th scope="col">利用期間・通常データ容量</th><th scope="col">追加料金</th><th scope="col">eSIM込み初回総額</th></tr></thead>
+            <tbody><tr><th scope="row">7日間・10GB（Power All 99）</th><td>99PHP</td><td>198PHP（約501円）</td></tr>
+            <tr><th scope="row">7日間・5G無制限＋4G継続通信</th><td>225PHP</td><td>324PHP（約820円）</td></tr>
+            <tr><th scope="row">30日間・24GB（ALL DATA 299）</th><td>299PHP</td><td>398PHP（約1,007円）</td></tr></tbody>
+          </table></div>
+          <p>Power All 99には通常データ10GBに加え、選択したアプリ専用7GB、5G専用4GB、国内通話・SMS無制限が付きます。5G無制限は対象端末・エリアなど利用条件を確認してください。追加プランは通常SIM・eSIMで利用でき、物理SIMの本体料金は別途確認が必要です。</p>
+          <p><a href="https://smart.com.ph/Pages/esim" target="_blank" rel="noopener noreferrer">Smart公式eSIM案内</a> ／ <a href="https://store.smart.com.ph/smart-prepaid/prepaid-digital-esim-with-magic-data-99/CDSMPD14600ACM.html" target="_blank" rel="noopener noreferrer">通常eSIM購入</a> ／ <a href="https://store.smart.com.ph/smart-prepaid/new-power-all-99/PA_99.html" target="_blank" rel="noopener noreferrer">Power All 99</a> ／ <a href="https://store.smart.com.ph/promos-and-add-ons/smart-prepaid/data" target="_blank" rel="noopener noreferrer">データプラン一覧</a> ／ <a href="https://store.smart.com.ph/promos-and-add-ons/smart-prepaid/all-in" target="_blank" rel="noopener noreferrer">無制限プラン一覧</a></p>
+          <details class="plan-details">
+            <summary><span>Smart Tourist eSIM（旅行者専用）</span><small>30日間・約1,515円～</small></summary>
+            <div class="plan-details-body">
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
-          <div class="data-table-wrap">
-            <table class="data-table wide">
-              <thead><tr><th scope="col">期間</th><th scope="col">SIM区分</th><th scope="col">データ容量</th><th scope="col">現地価格</th><th scope="col">日本円目安</th><th scope="col">ポイント</th></tr></thead>
-              <tbody>
-                <tr><td>30日</td><td>eSIM</td><td>24GB（期間合計）</td><td>599 PHP</td><td class="price-yen">約1,520円</td><td>外国人向けeSIM。容量・有効期間は購入画面で再確認</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p>SIM区分の「eSIM」は、599ペソの旅行者専用セット商品として確認できた販売形態です。同じ24GB・30日間のセット商品を物理SIMでも購入できることは確認できていません。通常のSmart物理SIMに別の追加プランを購入する方法とは区別しています。</p>
-          <p>24GBに加えて、フィリピン国内の全ネットワークへの通話とSMSが無制限で利用できます。</p>
-          <p>QRコードがメールで届くデジタル商品なので、eSIM対応端末なら物理SIMを購入する必要がありません。ただし、事前購入してもフィリピン到着後に外国人旅行者としてのSIM登録が必要です。</p>
-          <p>通常eSIM＋ALL DATA 299の初回約1,010円に対して、旅行者専用eSIMは約1,520円です。旅行者専用商品は通信プランがセットで、国内向け通話・SMSも含まれます。ただし、<strong>通常eSIMでも外国人旅行者としての本人確認・SIM登録は可能で、旅行者専用eSIMでもSIM登録は必要</strong>です。購入画面で旅行者専用商品の最新の容量・利用日数を確認してください。</p>
-
-          <h3 class="h4">Globe｜通信エリアを優先するなら候補</h3>
-          <p>通信エリアを重視するならGlobeも有力です。</p>
-          <p>OpensignalのCoverage Experienceでは、Globeが3社中トップの7.4でした。</p>
-          <p>Smartとの差は小さいものの、出張先によってはGlobeの方がつながりやすい場所もあります。</p>
-          <p>Globeには外国人旅行者向けのTraveler SIM / eSIMがあり、15日20GB、15日30GB、30日80GB以上などの大容量プランが用意されています。</p>
-
+          <div class="data-table-wrap"><table class="data-table wide">
+            <thead><tr><th scope="col">利用期間</th><th scope="col">データ容量</th><th scope="col">SIM区分</th><th scope="col">料金</th></tr></thead>
+            <tbody><tr><th scope="row">30日間</th><td>24GB</td><td>eSIM</td><td>599PHP（約1,515円）</td></tr>
+            <tr><th scope="row">30日間</th><td>無制限</td><td>eSIM</td><td>1,599PHP（約4,045円）</td></tr></tbody>
+          </table></div>
+          <p>国内の全ネットワークへの通話・SMSが無制限。旅行者専用のセット商品ですが、到着後のSIM登録は必要です。2026年11月以降の発表を伝える報道に掲載された料金であり、公式購入画面の最新条件は申し込み時に確認してください。</p>
+          <p><a href="https://store.smart.com.ph/smart-prepaid/smart-prepaid-digital-tourist-esim-599/CDSMPD13400ACM.html" target="_blank" rel="noopener noreferrer">24GBの公式購入先</a> ／ <a href="https://store.smart.com.ph/smart-prepaid/smart-prepaid-philippine-tourist-esim-p1599/CDSMPD12600ACM.html" target="_blank" rel="noopener noreferrer">無制限の公式購入先</a> ／ <a href="https://www.yugatech.com/news/smart-introduces-tourist-esim/" target="_blank" rel="noopener noreferrer">商品発表情報</a></p>
+            </div>
+          </details>
+          <h3 class="h4" id="carrier-globe">Globe｜通信エリアの広さを重視するなら</h3>
+          <p>Globeは通信エリアの広さに強みがあります。旅行者向け商品だけでなく、外国人旅行者も通常のプリペイドSIMを購入できます。</p>
+          <h3 class="h4">通常プリペイドSIM・eSIMの料金</h3>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
-          <div class="data-table-wrap">
-            <table class="data-table wide">
-              <thead><tr><th scope="col">期間</th><th scope="col">SIM区分</th><th scope="col">データ容量</th><th scope="col">現地価格</th><th scope="col">日本円目安</th><th scope="col">ポイント</th></tr></thead>
-              <tbody>
-                <tr><td>30日</td><td>SIM/eSIM</td><td>80GB（期間合計）</td><td>1,750 PHP</td><td class="price-yen">約4,430円</td><td>Traveler eSIM代表例</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p>渡航前にGlobeOneアプリからTraveler eSIMを購入・インストールすることはできますが、フィリピン到着後にGlobe回線で認証コードを受け取ってSIM登録を完了する必要があります。<a href="#predeparture-esim">項目２</a>の、登録手続きなしでデータ通信を開始できる商品とは区別してください。</p>
-          <p>SIM区分は「SIM/eSIM」です。Globe公式の<a href="https://www.globe.com.ph/international/traveler-sim" target="_blank" rel="noopener">旅行者向け商品一覧</a>には、80GB・30日間の物理SIMが掲載され、追加99ペソでeSIMを選べることも案内されています。上表の1,750ペソ（約4,430円）はGlobeOneで販売する旅行者専用eSIMの確認済み価格であり、空港販売の物理SIMや追加99ペソのeSIMと同額という意味ではありません。空港販売の商品価格は購入窓口でご確認ください。</p>
-          <p>SmartやDITOの通常プリペイドと比べると高めですが、旅行者向けに最初から用意された商品なので、分かりやすさを重視する場合の候補になります。</p>
-
-          <h3 class="h4">DITO｜とにかく安い。ただし通信エリアを確認</h3>
-          <p>料金だけならDITOは非常に魅力的です。</p>
-
+          <div class="data-table-wrap"><table class="data-table wide">
+            <thead><tr><th scope="col">利用期間</th><th scope="col">通常データ容量</th><th scope="col">SIM区分</th><th scope="col">初回購入総額</th></tr></thead>
+            <tbody><tr><th scope="row">7日間</th><td>8GB</td><td>SIM</td><td>139PHP（約352円）</td></tr>
+            <tr><th scope="row">7日間</th><td>11GB</td><td>SIM</td><td>189PHP（約478円）</td></tr>
+            <tr><th scope="row">15日間</th><td>15GB</td><td>SIM</td><td>290PHP（約734円）</td></tr>
+            <tr><th scope="row">7日間</th><td>8GB</td><td>eSIM</td><td>198PHP（約501円）</td></tr>
+            <tr><th scope="row">7日間</th><td>10GB</td><td>eSIM</td><td>208PHP（約526円）</td></tr></tbody>
+          </table></div>
+          <p>物理SIMはGo+プランとのセット販売価格です。eSIMは通常eSIM99PHPとGo+99またはGo+109の合計で、3日間5GBの初期特典もあります。商品によってアプリ専用データや5G専用データ、通話・SMSが含まれます。表は通常データ容量のみで比較しています。</p>
+          <p><a href="https://www.globe.com.ph/help/prepaid/5g-sim-go-plus-bundle" target="_blank" rel="noopener noreferrer">物理SIMセット料金</a> ／ <a href="https://shop.globe.com.ph/esim" target="_blank" rel="noopener noreferrer">通常eSIM購入</a> ／ <a href="https://www.globe.com.ph/help/prepaid/go-plus" target="_blank" rel="noopener noreferrer">Go+追加プラン</a></p>
+          <details class="plan-details">
+            <summary><span>Globe Traveler SIM・eSIM（旅行者専用）</span><small>30日間・80GB 約4,428円の例</small></summary>
+            <div class="plan-details-body">
+          
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">利用期間</th><th scope="col">通常データ容量</th><th scope="col">SIM区分</th></tr></thead>
+            <tbody><tr><th scope="row">15日間</th><td>20GB</td><td>SIM/eSIM※</td></tr>
+            <tr><th scope="row">15日間</th><td>30GB</td><td>SIM/eSIM※</td></tr>
+            <tr><th scope="row">30日間</th><td>80GB</td><td>SIM/eSIM※</td></tr>
+            <tr><th scope="row">30日間</th><td>120GB</td><td>SIM/eSIM※</td></tr></tbody>
+          </table></div>
+          <p>GlobeOneアプリの80GB・30日間の旅行者向けeSIMは1,750PHP（約4,428円）で、国内通話・SMS無制限です。オンライン購入・事前インストールが可能ですが、到着後に認証・SIM登録が必要です。※空港販売の物理SIMは窓口で価格を確認し、eSIMを選択する場合は追加99PHPが案内されています。</p>
+          <p><a href="https://www.globe.com.ph/prepaid" target="_blank" rel="noopener noreferrer">Globe公式サイト</a> ／ <a href="https://www.globe.com.ph/international/traveler-sim" target="_blank" rel="noopener noreferrer">旅行者向けSIM</a> ／ <a href="https://www.globe.com.ph/blog/traveler-esim-for-tourists" target="_blank" rel="noopener noreferrer">eSIM購入・登録方法</a></p>
+            </div>
+          </details>
+          <h3 class="h4" id="carrier-dito">DITO｜格安SIM・eSIMを利用したいなら</h3>
+          <p>DITOは料金の安さが魅力です。初回購入だけで通信プランが付属する通常プリペイドSIM・eSIMも販売されています。</p>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
-          <div class="data-table-wrap">
-            <table class="data-table wide">
-              <thead><tr><th scope="col">期間</th><th scope="col">SIM区分</th><th scope="col">データ容量</th><th scope="col">現地価格</th><th scope="col">日本円目安</th><th scope="col">ポイント</th></tr></thead>
-              <tbody>
-                <tr><td>7日</td><td>SIM/eSIM</td><td>通常5GB（期間合計）＋対象SNS無制限</td><td>70 PHP</td><td class="price-yen">約180円</td><td>Level-Up Socials 70</td></tr>
-                <tr><td>30日</td><td>SIM/eSIM</td><td>10GB（期間合計）</td><td>109 PHP</td><td class="price-yen">約280円</td><td>Level-Up 109</td></tr>
-                <tr><td>30日</td><td>SIM/eSIM</td><td>12GB（期間合計）</td><td>129 PHP</td><td class="price-yen">約330円</td><td>Level-Up 129</td></tr>
-                <tr><td>30日</td><td>SIM/eSIM</td><td>32GB（期間合計）</td><td>299 PHP</td><td class="price-yen">約760円</td><td>Level-Up 299</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p>上表は<strong>通信プランだけの料金</strong>です。物理SIMのStarter Packは公式サイトで39ペソ（約100円）と案内されていますが、掲載キャンペーンの終了日が2025年12月31日となっているため、2026年9月の販売価格と初期特典は購入前に確認してください。<strong>39ペソで購入できる場合</strong>、Level-Up Socials 70との初回合計は109ペソ（約280円）、30日間のLevel-Up 129なら168ペソ（約430円）です。付属する初期データは時期・商品条件によって異なるため、追加購入前に確認しましょう。</p>
-          <p>上表の「SIM/eSIM」は通常のDITO物理SIM・eSIMで同じLevel-Up通信プランを追加購入できるという意味です。DITO公式の<a href="https://dito.ph/blog/prepaid-esim-promos-philippines" target="_blank" rel="noopener">eSIM向けプラン案内</a>でも、物理SIMとeSIMで同じ通常プリペイドプランを利用できると説明されています。ただし、先に示したSIM本体39ペソを含む初回約280円という試算は物理Starter Packを39ペソで購入できる場合のもので、eSIMの初回総額ではありません。</p>
-          <p>DITOの<a href="https://dito.ph/prepaid/level-up" target="_blank" rel="noopener">公式プラン一覧</a>では、Level-Up Socials 70の通常通信に使える容量は5GBで、無制限部分は対象SNS向けです。<a href="https://dito.ph/help-center" target="_blank" rel="noopener">DITO公式FAQ</a>は、同プランが通常のDITOプリペイド加入者向けであると説明しています。</p>
-          <p>料金も安く、Opensignalでは平均ダウンロード速度が3社中最速でした。</p>
-          <p>また、通信品質の安定性や信頼性でも高い評価を獲得しています。</p>
-          <p>ただし問題は通信エリアです。Coverage ExperienceはDITO：3.8で、Globe 7.4、Smart 7.2よりかなり低くなっています。</p>
-          <p>ですから、<strong>「DITOが一番速くて安いからDITO」ではなく、「自分の出張先がDITOの通信エリアならDITO」</strong>と考えた方がよいでしょう。</p>
+          <div class="data-table-wrap"><table class="data-table wide">
+            <thead><tr><th scope="col">商品</th><th scope="col">利用期間・通常容量</th><th scope="col">SIM区分</th><th scope="col">初回購入総額</th></tr></thead>
+            <tbody><tr><th scope="row">通常プリペイドeSIM</th><td>15日間・9GB</td><td>eSIM</td><td>99PHP（約250円）</td></tr>
+            <tr><th scope="row">Level-Up 199 eSIM</th><td>30日間・20GB</td><td>eSIM</td><td>199PHP（約503円）</td></tr>
+            <tr><th scope="row">Starter Pack</th><td>5日間・3GB</td><td>SIM</td><td>39PHP（約99円）</td></tr>
+            <tr><th scope="row">No Expiry Bundle</th><td>期限なし・7GB※</td><td>SIM</td><td>99PHP（約250円）</td></tr>
+            <tr><th scope="row">Level-Up SIM Pack</th><td>30日間・20GB</td><td>SIM</td><td>199PHP（約503円）</td></tr></tbody>
+          </table></div>
+          <p>※データ容量に期限がない商品でも、外国人観光客として登録したSIM回線の有効期間は原則30日間です。通常eSIMには国内SMS無制限、DITO同士の通話無料、他社回線への一定時間の通話が含まれます。物理SIMは購入先・在庫状況によって料金が異なる場合があります。</p>
+          <p><a href="https://dito.ph/esim" target="_blank" rel="noopener noreferrer">DITO通常eSIM</a> ／ <a href="https://eshop.dito.ph/product/detail/576?cmpType=7&amp;distributorId=1130" target="_blank" rel="noopener noreferrer">20GB eSIM</a> ／ <a href="https://eshop.dito.ph/product/detail/11?cmpType=7&amp;distributorId=1130" target="_blank" rel="noopener noreferrer">Starter Pack</a> ／ <a href="https://eshop.dito.ph/web/product/detail/517?productId=1447" target="_blank" rel="noopener noreferrer">No Expiry Bundle</a> ／ <a href="https://eshop.dito.ph/product/detail/4?cmpType=7&amp;distributorId=1119" target="_blank" rel="noopener noreferrer">20GB SIM Pack</a></p>
+          <details class="plan-details">
+            <summary><span>DITO DATA Maxx（追加通信プラン）</span><small>7日間・10GB 約177円（追加料金）</small></summary>
+            <div class="plan-details-body">
+          
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">利用期間</th><th scope="col">通常データ容量</th><th scope="col">追加料金</th></tr></thead>
+            <tbody><tr><th scope="row">5日間</th><td>7GB</td><td>50PHP（約127円）</td></tr>
+            <tr><th scope="row">7日間</th><td>10GB</td><td>70PHP（約177円）</td></tr>
+            <tr><th scope="row">15日間</th><td>15GB</td><td>129PHP（約326円）</td></tr>
+            <tr><th scope="row">15日間</th><td>20GB</td><td>149PHP（約377円）</td></tr>
+            <tr><th scope="row">30日間</th><td>30GB</td><td>299PHP（約756円）</td></tr></tbody>
+          </table></div>
+          <p>通常プリペイド回線に追加するプランです。国内通話・SMS無制限が含まれ、一部プランには対象SNSの通信特典もあります。料金はSIM本体代を含みません。</p>
+          <p><a href="https://dito.ph/prepaid/datamaxx" target="_blank" rel="noopener noreferrer">DITO DATA Maxx公式料金</a></p>
+            </div>
+          </details>
+          <details class="plan-details">
+            <summary><span>DITO Traveler eSIM（旅行者専用）</span><small>15日間・25GB 約1,265円</small></summary>
+            <div class="plan-details-body">
+          <p>15日間・25GBの旅行者向けeSIMは500PHP（約1,265円）。他社回線への通話300分、DITO同士の通話・国内SMS無制限が付属します。外国人としてのSIM登録は必要です。</p>
+          <p><a href="https://dito.ph/traveler-sim" target="_blank" rel="noopener noreferrer">DITO旅行者向けSIM</a> ／ <a href="https://eshop.dito.ph/web/product/detail/573?cmpType=7&amp;distributorId=1130" target="_blank" rel="noopener noreferrer">Traveler eSIM 500購入</a></p>
+            </div>
+          </details>
+          <p><strong>注意：</strong> DITOを選ぶ場合は、滞在先が通信エリア内か、利用端末が対応しているかを確認してください。DITO公式eSIM案内ではiOS端末は現在4G通信のみ対応と記載されています。</p>
+          <h3 class="h4" id="carrier-tnt">格安ブランドTNT</h3>
+          <p>Smartと同じ企業グループのTNTでは、75PHP（約190円）で7日間最大21GBのDigital eSIMが販売されています。外国人向けの登録方法も用意されています。ただし、通常データ容量の内訳が確認できていないため、冒頭や7日間の料金比較表の最安料金には含めていません。購入前に条件を確認してください。</p>
+          <p><a href="https://store.smart.com.ph/tnt/tnt-esim---digital/CDSMTT07500ACM.html" target="_blank" rel="noopener noreferrer">TNT公式販売ページ</a> ／ <a href="https://tntph.com/Pages/sim-reg" target="_blank" rel="noopener noreferrer">外国人のSIM登録案内</a></p>
+          <h3 class="h4" id="coverage">フィリピンの通信会社の通信エリア・通信品質</h3>
+          <p>2026年7月のOpensignal調査について公表された報道では、次のような結果が紹介されています。</p>
+          
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">評価項目</th><th scope="col">評価が高い通信会社</th></tr></thead>
+            <tbody><tr><th scope="row">通信エリアの広さ</th><td>Globe</td></tr>
+            <tr><th scope="row">通信品質の安定性</th><td>Globe</td></tr>
+            <tr><th scope="row">ダウンロード・アップロード速度</th><td>DITO</td></tr>
+            <tr><th scope="row">通信の信頼性</th><td>DITO</td></tr>
+            <tr><th scope="row">ゲーム・インターネット通話品質</th><td>Smart</td></tr></tbody>
+          </table></div>
+          <p>島や地方に移動する場合はGlobeやSmartが有力な候補です。DITOは対応エリア内で料金や速度を重視する人に向いています。実際の通信品質は滞在場所や端末によって異なります。</p>
+          <p><a href="https://techpilipinas.com/dito-tops-philippine-mobile-network-rankings-opensignal-report/" target="_blank" rel="noopener noreferrer">2026年7月の通信品質調査についての報道</a></p>
         </div>
       </section>
 
       <section class="section article-content-section" id="seven-days">
         <div class="container container-narrow article-body">
-          <h2 class="h3">4．結局、7日出張ならどれを選ぶ？</h2>
-          <p>7日程度なら、私は次のように考えます。</p>
-          <p><strong>Smartの通常eSIMを新規購入 → 7日間・通常10GB（期間合計）＋用途別データ、初回約500円</strong></p>
-          <p><strong>通信エリアを最優先 → 渡航先でGlobeの対応状況を確認</strong></p>
-          <p><strong>DITOのエリア内で費用を抑える → 7日間・通常5GB（期間合計）＋対象SNS無制限。SIM本体39ペソで購入できる場合は初回約280円</strong></p>
-          <p><strong>大容量が必要 → Smart UNLI 5G+（7日間）は通常eSIM新規購入なら初回約820円。5G利用条件を確認</strong></p>
-          <p><strong>日本で事前に設定し、到着後すぐデータ通信したい → <a href="#predeparture-esim">項目２のUbigi・Nomadなど</a>を比較</strong>。例えばUbigiは1GB・7日間で700円です。通常の音声通話・SMSやフィリピンの電話番号は含まれません。</p>
-          <p>SmartとDITOは初回費用の目安だけで約220円の差がありますが、通常データ容量や利用エリアも異なります。DITOのSIM本体の現行価格が異なる場合は差額も変わります。</p>
-          <p>短期出張では、初回費用・通常データ容量・通信エリアを比較して選びましょう。</p>
-        </div>
-      </section>
-
-      <section class="section article-content-section" id="registration">
-        <div class="container container-narrow article-body">
-          <h2 class="h3">5．フィリピンはSIM登録の必要書類が少し多い</h2>
-          <p>ここは出発前に知っておいた方がいいポイントです。</p>
-          <p>フィリピンでは、外国人旅行者もSIM登録が義務付けられています。</p>
-          <p>観光客の場合は、基本的に次の3点を用意します。</p>
-          <div class="quick-answer" aria-label="フィリピンで外国人旅行者がSIM登録に用意するもの">
-            <p><strong>パスポート</strong></p>
-            <p><strong>フィリピンでの滞在先を証明するもの</strong></p>
-            <p><strong>帰国便または第三国へ出国する航空券</strong></p>
-          </div>
-          <p class="mt-3">滞在先の証明には、ホテル予約などを利用できます。</p>
-          <p>この項目は<strong>フィリピンの現地通信会社が発行するSIM・eSIM</strong>の登録について説明しています。<a href="#predeparture-esim">項目２の海外旅行向けデータeSIM</a>は別のサービスで、購入後の案内に沿って事前設定し、現地通信会社のSIM登録手続きをせずデータ通信を始められます。</p>
-          <p>Globe、Smart、DITOとも外国人旅行者のSIM登録に対応しています。<strong>外国人旅行者でも通常プリペイドSIMを購入・登録でき、通常の追加通信プランを利用できます。</strong>旅行者専用SIMを購入する必要はありません。通常SIMと旅行者専用SIMで外国人としての本人確認が省略されるわけではなく、専用商品では通信プランを別途選んで追加する作業が少なくなる点が主な違いです。</p>
-          <p>ベトナムやタイと比べると必要書類が少し多いので、SIMを購入してから慌てないように、ホテル予約情報と帰国便の情報をすぐ表示できるようにしておくとよいでしょう。</p>
-          <p>また、観光客として登録したSIMは、原則として30日間で無効になる仕組みです。短期出張なら問題ありません。</p>
+          <h2 class="h3">4．7日間のフィリピン出張・旅行におすすめのSIM・eSIMは？</h2>
+          <p>7日間のフィリピン出張や旅行に使えるSIM・eSIMの料金を比較します。現地SIMはSIM本体を含む初回購入総額、日本で事前購入するeSIMはプランの購入料金です。</p>
+          
+          <div class="data-table-wrap"><table class="data-table quick-compare">
+            <thead><tr><th scope="col">サービス・利用期間</th><th scope="col">通常データ容量</th><th scope="col">料金</th></tr></thead>
+            <tbody><tr><th scope="row">DITO通常eSIM（15日間）</th><td>9GB</td><td>約250円</td></tr>
+            <tr><th scope="row">Globe物理SIM（7日間）</th><td>8GB</td><td>約352円</td></tr>
+            <tr><th scope="row">Ubigi アジア周遊eSIM（7日間）</th><td>1GB</td><td>500円</td></tr>
+            <tr><th scope="row">Smart通常eSIM（7日間）</th><td>10GB</td><td>約501円</td></tr>
+            <tr><th scope="row">Globe通常eSIM（7日間）</th><td>8GB</td><td>約501円</td></tr>
+            <tr><th scope="row">Smart 5G無制限（7日間）</th><td>5G無制限＋4G継続通信</td><td>約820円</td></tr>
+            <tr><th scope="row">Airalo 旅行用eSIM（7日間）</th><td>5GB</td><td>約1,627円</td></tr>
+            <tr><th scope="row">Ubigi 旅行用eSIM（7日間）</th><td>10GB</td><td>2,300円</td></tr></tbody>
+          </table></div>
+          <p>料金を抑えるなら現地SIM・eSIM、到着後すぐに使いたいなら日本で事前購入できる旅行用eSIMがおすすめです。すでに海外ローミングを利用できる契約がある場合は、追加料金なしで済むこともあります。</p>
+          <h3 class="h4" id="roaming">日本の携帯電話をフィリピンでそのまま使う場合（海外ローミング）</h3>
+          
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">サービス</th><th scope="col">海外高速通信容量</th><th scope="col">追加通信料金</th></tr></thead>
+            <tbody><tr><th scope="row">ahamo</th><td>月40GBまで</td><td>0円</td></tr>
+            <tr><th scope="row">楽天モバイル</th><td>月10GBまで</td><td>0円</td></tr></tbody>
+          </table></div>
+          <p>ahamoはフィリピンが対象国で、国内・海外共通の利用可能容量内で月40GBまで利用できます。海外利用開始から15日を超えると原則として速度制限がかかります。楽天モバイルもフィリピンに対応しており、2026年12月1日から海外高速通信容量が月10GBに増量されました。既存契約の月額料金や通常の通話などの料金は別途必要です。</p>
+          <p><a href="https://ahamo.com/services/roaming-data/" target="_blank" rel="noopener noreferrer">ahamo公式サイト</a> ／ <a href="https://network.mobile.rakuten.co.jp/service/international-roaming/" target="_blank" rel="noopener noreferrer">楽天モバイル公式サイト</a></p>
         </div>
       </section>
 
       <section class="section article-content-section" id="where-to-buy">
         <div class="container container-narrow article-body">
-          <h2 class="h3">6．SIMはどこで買う？</h2>
-          <p>空港でも購入できます。日本で事前に買ってインストールし、到着後すぐデータ通信したい場合は、<a href="#predeparture-esim">項目２の海外旅行向けデータeSIMと申込先</a>をご覧ください。現地通信会社の公式サイトで日本から購入する場合も、販売元は現地通信会社です。</p>
-          <p>GlobeのTraveler SIMは、マニラ・NAIA各ターミナル、Clark国際空港、Mactan-Cebu国際空港、Davao国際空港などの到着エリアで販売されています。</p>
-          <p>Smartなら、<a href="https://smart.com.ph/Pages/esim" target="_blank" rel="noopener">通常Prepaid eSIM</a>を国際空港のSmartブースや公式オンラインストアで購入できます。公式サイトでは外国人旅行者による通常eSIM購入も案内しています。Digital Tourist eSIMをオンライン購入してQRコードをメールで受け取る方法もあります。</p>
-          <p>空港到着後にSIM売り場へ並びたくない場合は、オンラインで購入できるeSIMが便利です。ただし、SmartやGlobeなど現地通信会社が発行するeSIMは、事前購入した場合でも到着後のSIM登録を済ませる必要があります。</p>
-          <p>DITOの通常プリペイドは物理SIM・eSIMの両方で販売され、同じ通常通信プランを利用できます。物理SIMはDITO店舗や正規販売店、eSIMはDITOアプリ・公式eSHOP・DITO Experience Storeなどで購入できます。購入時にSIM本体価格・初期データ特典・外国人旅行者としての登録方法を確認してください。通常eSIMと物理Starter Packは別商品であり、同じ初期費用・特典とは限りません。</p>
+          <h2 class="h3">5．フィリピンでSIM・eSIMを現地購入するには？</h2>
+          
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">購入場所</th><th scope="col">特徴</th></tr></thead>
+            <tbody><tr><th scope="row">空港のSIM販売カウンター</th><td>旅行者向けSIMを購入・登録できる</td></tr>
+            <tr><th scope="row">市内の通信会社の店舗・正規販売店</th><td>通常プリペイドSIMやeSIMも相談できる</td></tr>
+            <tr><th scope="row">各通信会社の公式サイト・アプリ</th><td>eSIMをオンライン購入できる場合がある</td></tr></tbody>
+          </table></div>
+          <p>マニラのニノイ・アキノ国際空港、クラーク国際空港、マクタン・セブ国際空港などでは通信会社の販売窓口が案内されています。GlobeやSmartの空港販売場所は公式案内で確認してください。DITOは公式eShopやDITO Experience Storeなどで購入できます。</p>
+          <p>空港での手軽さを重視するなら旅行者向けSIM、市内で料金を抑えたいなら通常プリペイドSIMも検討しましょう。いずれも現地通信会社のSIM登録が必要です。</p>
         </div>
       </section>
 
-      <section class="section article-content-section" id="not-cheapest">
-        <div class="container container-narrow article-body">
-          <h2 class="h3">7．フィリピンでは「一番安い会社」を選べばいいとは限らない</h2>
-          <div class="price-highlight" aria-label="DITOとSmartの7日料金比較">
-            <div class="price-highlight-grid">
-              <div class="price-highlight-item"><strong>DITO 通常5GB＋対象SNS無制限（7日間）</strong><span>初回約280円（SIM本体39ペソの場合）</span></div>
-              <div class="price-highlight-item"><strong>Smart 通常10GB＋用途別データ（7日間）</strong><span>通常eSIM新規購入で初回約500円</span></div>
-              <div class="price-highlight-item"><strong>初回総額の差</strong><span>約220円（DITOのSIM本体39ペソの場合）</span></div>
-            </div>
-          </div>
-          <p>SIM本体39ペソでDITOを購入できる場合、Smart通常eSIMとの初回総額の差は約220円です。ただし通常データはDITOが5GB、Smartが10GB（いずれも7日間合計）で、用途別データの条件も異なります。</p>
-          <p>通信エリアにも差があるため、<strong>初回価格だけでなく、出張先で接続できるか、通常データ容量が足りるか</strong>を確認しましょう。</p>
-          <p>島や地方へ移動する場合は、SmartやGlobeの方が無難なケースがあります。</p>
+      <section class="section article-content-section" id="passport">
+        <div class="container container-narrow article-body" id="registration">
+          <h2 class="h3">6．外国人がフィリピンでSIMカードを購入する際に必要なもの</h2>
+          <p>フィリピンの現地通信会社のSIM・eSIMを使うには、外国人旅行者も本人確認・登録が必要です。</p>
+          <ul><li>パスポート</li><li>フィリピン国内の滞在先を証明するもの（ホテル予約など）</li><li>帰国便または第三国への出国航空券</li></ul>
+          <p>通常プリペイドSIMでも旅行者専用SIMでも、観光客として登録する場合の必要書類は基本的に同じです。観光客として登録したSIMは原則30日間有効で、継続利用する際は承認されたビザ延長の証明による手続きが必要です。</p>
+          <p><a href="https://ncr.ntc.gov.ph/wp-content/uploads/2023/Info/FAQs/FAQ-SIM-REGISTRATION-03-07-2023.pdf" target="_blank" rel="noopener noreferrer">NTCのSIM登録FAQ</a> ／ <a href="https://www.lawphil.net/statutes/repacts/ra2022/irr_11934_2022.html" target="_blank" rel="noopener noreferrer">SIM登録法施行規則</a></p>
+        </div>
+      </section>
+
+      <section class="section article-content-section" id="capacity">
+        <div class="container container-narrow article-body" id="not-cheapest">
+          <h2 class="h3">7．フィリピンでは「一番安いSIM」を選べばいいとは限らない</h2>
+          <p>フィリピンでは、15日間9GBのeSIMが約250円、30日間20GBのeSIMが約503円など、格安の大容量プランが見つかります。</p>
+          <p>ただし、料金表で大きく表示されるデータ容量には、SNS専用や5G専用のデータが含まれている場合もあります。通常データの容量を確認し、滞在先で使える通信エリア、端末の対応条件、SIM本体込みの初回費用を比較しましょう。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="recommendation">
         <div class="container container-narrow article-body">
-          <h2 class="h3">8．結局、フィリピンではどれを選ぶ？</h2>
-          <p><strong>料金・通信エリア・手軽さのバランスならSmart。</strong></p>
-          <p><strong>地方を含め通信エリアを最優先するならGlobe。</strong></p>
-          <p><strong>DITOのサービスエリア内で、とにかく安く高速通信を使いたいならDITO。</strong></p>
-          <p><strong>最初から通話・SMS付きの通信プランを買いたいならSmart Tourist eSIM。ただし現地でSIM登録が必要です。通常eSIMでも旅行者は購入でき、本人確認・SIM登録の必要書類は基本的に同じです。</strong></p>
-          <p><strong>渡航前にデータ回線を設定し、現地でのSIM登録なしに通信を始めたいなら、<a href="#predeparture-esim">項目２のUbigi・Nomad</a>を比較してください。</strong>購入先の所在地ではなく、現地通信会社から直接購入するSIMか、旅行向けデータeSIMかを区別して紹介しています。</p>
-          <p>フィリピンでは数百円から利用できる通常プリペイドSIMもあります。<strong>SIM本体込みの初回費用、実際に使える通常データ容量、通信エリア</strong>を比べて選びましょう。</p>
-
-          <div class="article-note">
-            <p>※2026年9月25日時点の公式掲載情報を基にしています。日本円は1ペソ＝約2.53円の参考換算（原則10円単位）で、決済時の為替・手数料で変動します。通信プランの料金はSIM本体代を含みません。DITOのSIM本体39ペソは掲載キャンペーンの期限が過ぎており、現在の販売価格・初期特典は購入先で要確認です。料金プラン、通信エリア、SIM登録条件は変更される場合があります。</p>
-          </div>
+          <h2 class="h3">8．結局、フィリピンのSIM・eSIMはどれがおすすめ？</h2>
+          
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">利用目的</th><th scope="col">おすすめ・料金目安</th></tr></thead>
+            <tbody><tr><th scope="row">今の携帯電話をそのまま使いたい</th><td><a href="#roaming">ahamo・楽天モバイル</a><span class="recommend-price">追加料金0円～<small>対象契約の場合</small></span></td></tr>
+            <tr><th scope="row">到着後すぐに使いたい</th><td><a href="#predeparture-esim">旅行用eSIM（Ubigi・Nomadなど）</a><span class="recommend-price">500円～<small>7日間・1GBの例</small></span></td></tr>
+            <tr><th scope="row">料金をできるだけ抑えたい</th><td><a href="#carrier-dito">DITO</a><span class="recommend-price">約250円～<small>15日間・9GBのeSIM</small></span></td></tr>
+            <tr><th scope="row">料金と通信エリアのバランスを重視</th><td><a href="#carrier-smart">Smart</a><span class="recommend-price">約501円<small>7日間・10GBのeSIM</small></span></td></tr>
+            <tr><th scope="row">地方などで通信エリアを重視</th><td><a href="#carrier-globe">Globe</a><span class="recommend-price">約352円<small>7日間・8GBの物理SIM</small></span></td></tr>
+            <tr><th scope="row">通話付きの旅行者向け商品を購入したい</th><td><a href="#carrier-smart">Smart</a>・<a href="#carrier-globe">Globe</a>・<a href="#carrier-dito">DITO</a></td></tr></tbody>
+          </table></div>
+          <p>※料金は7日間の滞在に利用できるプランの目安です。現地SIMはSIM本体込みの初回料金、海外ローミングは既存契約の月額料金を除いた追加料金です。</p>
+          <p><strong>まずは日本で契約している携帯電話の海外ローミング条件を確認し、その上で料金、滞在先の通信エリア、現地のSIM登録手続きなどを比較して選ぶのがおすすめです。</strong></p>
+          <div class="article-note"><p>※料金・サービス内容は2026年12月28日確認時点の掲載情報です。1PHP＝約2.53円、1米ドル＝約162.73円で換算しています。税・SIM発行料・決済時の為替や手数料・キャンペーンにより実際の支払額は異なる場合があります。SIM＝物理SIM、eSIM＝内蔵SIM、SIM/eSIM＝両方の案内あり。追加プラン料金とSIM本体込みの初回購入総額は区別しています。</p></div>
         </div>
       </section>
     </article>
+    <section class="section article-content-section sim-related-guides">
+      <div class="container container-narrow">
+        <nav class="sim-related-nav" aria-label="他の国のSIM・eSIM情報">
+          <p><strong><a href="/contents/overseas-business-trip-sim-esim-roaming.html">ASEAN・中国のSIM・eSIM・海外ローミング料金一覧を見る</a></strong></p>
+          <p><strong>関連する国のSIM・eSIM情報</strong></p>
+          <ul>
+            <li><a href="/contents/overseas-business-trip-sim-esim-indonesia.html">インドネシアのSIM・eSIM</a></li>
+            <li><a href="/contents/overseas-business-trip-sim-esim-brunei.html">ブルネイのSIM・eSIM</a></li>
+            <li><a href="/contents/overseas-business-trip-sim-esim-singapore.html">シンガポールのSIM・eSIM</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
   </main>
   <div data-include="/includes/footer.html" aria-busy="true"></div>
+
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     (function(){
