@@ -104,6 +104,38 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+
+    /* Philippines pilot: fixed product recommendation strip. */
+    #sim-product-promo[hidden],#sim-product-promo-spacer[hidden]{display:none!important;}
+    #sim-product-promo-spacer{height:calc(68px + env(safe-area-inset-bottom,0px));}
+    #sim-product-promo{position:fixed;left:0;right:0;bottom:0;z-index:1030;background:#fff;color:#202830;border-top:1px solid #d9dee3;box-shadow:0 -3px 14px rgba(0,0,0,.09);padding-bottom:env(safe-area-inset-bottom,0px);}
+    .sim-promo-inner{max-width:880px;height:67px;margin:0 auto;display:flex;align-items:stretch;padding:0 10px;gap:6px;}
+    .sim-promo-slides{flex:1;min-width:0;position:relative;}
+    .sim-promo-slide{position:absolute;inset:0;display:flex;align-items:center;gap:12px;padding:4px 5px;color:#202830;text-decoration:none;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .32s ease,visibility .32s;}
+    .sim-promo-slide.is-active{opacity:1;visibility:visible;pointer-events:auto;}
+    .sim-promo-slide:hover,.sim-promo-slide:focus-visible{color:#202830;text-decoration:none;background:#f7f8fa;}
+    .sim-promo-slide img{display:block;width:84px;height:56px;flex:none;object-fit:contain;}
+    .sim-promo-copy{flex:1;min-width:0;line-height:1.35;}
+    .sim-promo-name{display:block;font-size:12px;color:#59616b;font-weight:600;margin-bottom:3px;}
+    .sim-promo-message{display:block;font-size:15px;font-weight:700;overflow-wrap:anywhere;}
+    .sim-promo-cta{display:flex;align-items:center;gap:7px;color:#23517c;font-size:12px;font-weight:700;white-space:nowrap;}
+    .sim-promo-controls{display:flex;align-items:center;gap:2px;flex:none;}
+    .sim-promo-controls button{border:0;background:transparent;color:#59616b;width:36px;height:44px;padding:0;display:grid;place-items:center;font-size:19px;line-height:1;border-radius:5px;cursor:pointer;}
+    .sim-promo-controls button:hover{background:#eef1f4;color:#202830;}
+    .sim-promo-controls button:focus-visible,.sim-promo-slide:focus-visible{outline:2px solid #23517c;outline-offset:-2px;}
+    @media(max-width:767.98px){
+      #sim-product-promo-spacer{height:calc(76px + env(safe-area-inset-bottom,0px));}
+      .sim-promo-inner{height:75px;padding:0 5px;gap:2px;}
+      .sim-promo-slide{gap:7px;padding:4px 2px;}
+      .sim-promo-slide img{width:59px;height:59px;}
+      .sim-promo-name{font-size:10px;margin-bottom:2px;}
+      .sim-promo-message{font-size:13px;line-height:1.35;}
+      .sim-promo-cta{font-size:16px;}
+      .sim-promo-cta-text{display:none;}
+      .sim-promo-controls{flex-direction:column;justify-content:center;gap:0;}
+      .sim-promo-controls button{width:36px;height:36px;font-size:17px;}
+    }
+    @media(prefers-reduced-motion:reduce){.sim-promo-slide{transition:none;}}
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -482,6 +514,81 @@
     </section>
   </main>
   <div data-include="/includes/footer.html" aria-busy="true"></div>
+
+  <!-- Product recommendation strip: Philippines page pilot only. -->
+  <div id="sim-product-promo-spacer" hidden aria-hidden="true"></div>
+  <aside id="sim-product-promo" aria-label="ADDEVAの商品紹介" hidden>
+    <div class="sim-promo-inner">
+      <div class="sim-promo-slides">
+        <a class="sim-promo-slide is-active" href="/product/urbanflex/" data-product="urbanflex" aria-label="UrbanFlex：出張に強い3wayビジネスリュックを作りました。詳しく見る">
+          <img src="/assets/img/items/urbanflex/3REX-40_top_2.jpg" width="84" height="56" alt="" decoding="async" loading="lazy">
+          <span class="sim-promo-copy"><span class="sim-promo-name">UrbanFlex</span><span class="sim-promo-message">出張に強い3wayビジネスリュックを作りました。</span></span>
+          <span class="sim-promo-cta" aria-hidden="true"><span class="sim-promo-cta-text">詳しく見る</span>›</span>
+        </a>
+        <a class="sim-promo-slide" href="/product/bsc20/ss.html" data-product="bsc20_ss" aria-hidden="true" tabindex="-1" aria-label="Beatas BSC-20 SS：海外出張に便利な機内持ち込みキャリーケース。詳しく見る">
+          <img src="/assets/img/items/bsc20/ss/BSC-20%20SS_top.jpg" width="84" height="56" alt="" decoding="async" loading="lazy">
+          <span class="sim-promo-copy"><span class="sim-promo-name">Beatas BSC-20 SS</span><span class="sim-promo-message">海外出張に便利な機内持ち込みキャリーケース。</span></span>
+          <span class="sim-promo-cta" aria-hidden="true"><span class="sim-promo-cta-text">詳しく見る</span>›</span>
+        </a>
+      </div>
+      <div class="sim-promo-controls">
+        <button type="button" id="sim-promo-toggle" aria-label="商品紹介の自動切替を一時停止" title="一時停止">Ⅱ</button>
+        <button type="button" id="sim-promo-close" aria-label="商品紹介を閉じる" title="閉じる">×</button>
+      </div>
+    </div>
+  </aside>
+  <script>
+    (function(){
+      const banner=document.getElementById('sim-product-promo');
+      const spacer=document.getElementById('sim-product-promo-spacer');
+      const slides=[...banner.querySelectorAll('.sim-promo-slide')];
+      const toggle=document.getElementById('sim-promo-toggle');
+      const close=document.getElementById('sim-promo-close');
+      const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+      let current=0,timer=null,paused=motion.matches,hovered=false,focused=false,closed=false;
+      function show(index){
+        current=index;
+        slides.forEach((slide,i)=>{
+          const active=i===current;
+          slide.classList.toggle('is-active',active);
+          slide.setAttribute('aria-hidden',String(!active));
+          slide.tabIndex=active?0:-1;
+        });
+      }
+      function schedule(){
+        clearTimeout(timer);
+        if(!closed&&!paused&&!hovered&&!focused&&!document.hidden){
+          timer=setTimeout(()=>{show((current+1)%slides.length);schedule();},7000);
+        }
+      }
+      function updateToggle(){
+        toggle.textContent=paused?'▶':'Ⅱ';
+        toggle.setAttribute('aria-label',paused?'商品紹介の自動切替を再開':'商品紹介の自動切替を一時停止');
+        toggle.title=paused?'再開':'一時停止';
+      }
+      toggle.addEventListener('click',()=>{
+        paused=!paused;
+        updateToggle();
+        if(!paused){show((current+1)%slides.length);}
+        schedule();
+      });
+      close.addEventListener('click',()=>{
+        closed=true;clearTimeout(timer);banner.hidden=true;spacer.hidden=true;
+      });
+      banner.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hovered=true;schedule();}});
+      banner.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){hovered=false;schedule();}});
+      banner.addEventListener('focusin',e=>{focused=e.target.closest('.sim-promo-slide')!==null;schedule();});
+      banner.addEventListener('focusout',()=>{setTimeout(()=>{focused=!!document.activeElement?.closest('.sim-promo-slide');schedule();},0);});
+      document.addEventListener('visibilitychange',schedule);
+      if(motion.addEventListener){motion.addEventListener('change',e=>{if(e.matches){paused=true;updateToggle();schedule();}});}
+      slides.forEach(slide=>slide.addEventListener('click',()=>{
+        if(/^(www\.)?addeva\.jp$/.test(location.hostname)&&typeof window.gtag==='function'){
+          window.gtag('event','sim_guide_product_banner_click',{product:slide.dataset.product,link_url:slide.href});
+        }
+      }));
+      show(0);updateToggle();banner.hidden=false;spacer.hidden=false;schedule();
+    })();
+  </script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     (function(){
