@@ -66,6 +66,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -143,11 +161,35 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p><strong>現地SIMを買う前に、まず「GoogleやGmail、LINEなどを使う必要があるか」を確認してください。</strong></p>
+          <p>中国国内のSIMやWi-Fiでは、普段日本で使っているサービスの一部にアクセスできないためです。</p>
+          <ul class="intro-jump-links" aria-label="中国での通信手段・選び方">
+            <li><a href="#internet-access">中国でGoogle・Gmail・LINEなどを使う場合 <strong class="intro-price">（通信制限を先に確認）</strong></a></li>
+            <li><a href="#prepaid-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（7日・1GB・700円～）</strong></a></li>
+            <li><a href="#carrier">現地で購入するSIM <strong class="intro-price">（7日間・約1,300～2,100円）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#internet-access">Googleなどを使うか確認</a></li>
+                <li><a href="#prepaid-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#data-usage">現地SIMなら何GBあればいい？</a></li>
+                <li><a href="#carrier">中国の通信会社を比較</a></li>
+                <li><a href="#seven-days">7日出張で選ぶSIM</a></li>
+                <li><a href="#buying">現地SIMはどこで買う？</a></li>
+                <li><a href="#phone-number">中国の電話番号</a></li>
+                <li><a href="#esim">現地通信会社のeSIM</a></li>
+                <li><a href="#wifi">Wi-Fiと通信制限</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>中国では、外国人旅行者向けの現地SIMを購入できます。7日間なら約1,300～2,100円、30日なら約3,400～4,600円が現地SIMの料金目安です。</p>
           <p>一方、日本で事前購入・設定ができる旅行用eSIMもあり、7日間・1GBなら700円から利用できます。ただし、現地SIMとはデータ容量や中国の電話番号の有無が異なります。</p>
           <p>中国本土では、現地SIMの料金だけでなく、使いたいインターネットサービスに接続できるかも確認しましょう。</p>
-          <p><strong>現地SIMを買う前に、まず「GoogleやGmail、LINEなどを使う必要があるか」を確認してください。</strong></p>
-          <p>中国国内のSIMやWi-Fiでは、普段日本で使っているサービスの一部にアクセスできないためです。</p>
         </div>
       </section>
 
