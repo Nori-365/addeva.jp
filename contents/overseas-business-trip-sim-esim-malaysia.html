@@ -21,6 +21,16 @@
     .article-body h4{margin:1.25rem 0 .6rem;}
     .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
     .intro-jump-links a{ text-decoration:underline; text-underline-offset:3px; }
+    .intro-jump-links li{margin-bottom:6px;}
+    .intro-jump-links .intro-price{white-space:nowrap;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:20px 0 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:12px 0 0;padding-left:1.6em;}
+    .article-toc ol>li{padding:4px 0;}
+    .article-toc ul{margin:2px 0 2px;padding-left:1.25em;list-style-type:disc;font-size:.94em;}
+    .article-toc ul li{margin:4px 0;}
+    .article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
     .article-body p{margin-bottom:.8rem;}
     .article-body p:last-child{margin-bottom:0;}
     .article-body strong{font-weight:700;}
@@ -49,6 +59,8 @@
       .article-page .article-content-section{padding:20px 0;}
       .article-body{font-size:1rem;line-height:1.75;}
       .article-body h3{margin-top:1.35rem;}
+      .article-toc{padding:13px 14px;}
+      .article-toc ol{padding-left:1.5em;}
       .quick-answer{padding:14px;}
       .price-highlight-grid{grid-template-columns:1fr;gap:8px;}
       .price-highlight-item{padding:5px 0;}
@@ -100,14 +112,40 @@
         <div class="container container-narrow article-body">
           <p>マレーシアへの海外出張や旅行で携帯電話を使うには、大きく分けて3つの選択肢があります。</p>
           <ul class="intro-jump-links">
-            <li><a href="#predeparture-esim">日本で事前購入・設定するeSIM</a></li>
-            <li><a href="#carrier">マレーシアの現地通信会社で購入するSIM・eSIM</a></li>
-            <li><a href="#roaming">日本で契約している携帯電話の海外ローミング</a></li>
+            <li><a href="#predeparture-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（1,800円～）</strong></a></li>
+            <li><a href="#carrier">マレーシアの現地通信会社で購入するSIM・eSIM <strong class="intro-price">（約586円～）</strong></a></li>
+            <li><a href="#roaming">日本で契約している携帯電話の海外ローミング <strong class="intro-price">（追加料金0円～）</strong></a></li>
           </ul>
+          <p class="intro-price-note">※掲載の7日間プランの基本料金を比較。税・発行料等は別途かかる場合があります。海外ローミングは対象契約の場合です。</p>
           <p>マレーシアは、現地のSIMカードを比較的安く購入できる国です。</p>
           <p>例えば、U Mobileでは<strong>7日間・100GBが約586円</strong>、Tune Talkでは<strong>30日間・250GBが約1,367円</strong>で提供されています。</p>
           <p>一方、2026年に外国人のSIM登録制度が強化され、現地通信会社のeSIMを日本で事前に購入・開通することが難しくなっています。</p>
           <p>今回は、マレーシアで利用できるSIM・eSIMの料金や購入方法を比較し、滞在期間や使い方に応じたおすすめのプランを紹介します。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#predeparture-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">現地通信会社のSIM・eSIM比較</a>
+                  <ul>
+                    <li><a href="#carrier-umobile">U Mobile</a></li>
+                    <li><a href="#carrier-celcomdigi">CelcomDigi</a></li>
+                    <li><a href="#carrier-hotlink">Hotlink（Maxis）</a></li>
+                    <li><a href="#carrier-tunetalk">Tune Talk</a></li>
+                    <li><a href="#coverage">通信エリア・通信品質の違い</a></li>
+                  </ul>
+                </li>
+                <li><a href="#seven-days">7日間の出張におすすめのSIM・eSIM</a>
+                  <ul><li><a href="#roaming">日本の携帯電話の海外ローミング</a></li></ul>
+                </li>
+                <li><a href="#where-to-buy">SIM・eSIMの現地購入方法</a></li>
+                <li><a href="#passport">外国人のSIM購入に必要なもの</a></li>
+                <li><a href="#capacity">マレーシアのSIM料金とデータ容量</a></li>
+                <li><a href="#recommendation">結局、マレーシアのSIM・eSIMはどれがおすすめ？</a></li>
+              </ol>
+            </details>
+          </nav>
         </div>
       </section>
 
@@ -180,7 +218,7 @@
         <div class="container container-narrow article-body">
           <h2 class="h3">3．マレーシアの現地SIM・eSIMはどの通信会社を選ぶ？</h2>
           <p>マレーシアでSIM・eSIMを現地購入する場合、特におすすめしたいのは以下の4社です。</p>
-          <h3 class="h4">U Mobile｜短期滞在なら料金が魅力</h3>
+          <h3 class="h4" id="carrier-umobile">U Mobile｜短期滞在なら料金が魅力</h3>
           <p>U Mobileは、外国人旅行者向けに大容量のデータ通信プラン「ULTRA Tourist」を提供しています。</p>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
           <div class="data-table-wrap"><table class="data-table wide">
@@ -201,7 +239,7 @@
           <p>30日間500GBは追加購入用です。必要残高はRM53（約2,070円）で、初回7日間のチャージに続いて購入する場合の支払い総額は約RM69（約2,695円）が目安です。30日間プランは残高があると自動更新されるため、帰国後の更新にも注意しましょう。10GB追加プランも購入時は税等を含む必要残高を確認してください。</p>
           <p>1週間程度のマレーシア出張で通信費用を抑えたい人におすすめの通信会社です。</p>
           <p><a href="https://www.u.com.my/en/personal/mobile-plans/roam-travel/tourists-plan" target="_blank" rel="noopener noreferrer">U Mobile公式サイト</a> ／ <a href="https://www.u.com.my/en/personal/support/terms-conditions/prepaid/ultra-tourist-plan" target="_blank" rel="noopener noreferrer">料金・利用条件</a> ／ <a href="https://shop.u.com.my/um/offer-detail/ULTRA_Tourist?additional=319823&amp;default_um_plans=travel&amp;productId=6402" target="_blank" rel="noopener noreferrer">公式オンラインショップ</a></p>
-          <h3 class="h4">CelcomDigi｜通信エリアの広さを重視するなら</h3>
+          <h3 class="h4" id="carrier-celcomdigi">CelcomDigi｜通信エリアの広さを重視するなら</h3>
           <p>CelcomDigiは、マレーシア国内の通信エリアの広さに強みを持つ通信会社です。</p>
           <p>クアラルンプールだけでなく、地方都市や郊外の工業団地などへの移動が多い海外出張者にとって、有力な選択肢です。</p>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
@@ -215,7 +253,7 @@
           <p>全プランで国内通話（上限1,000分）、テザリング、ASEAN10カ国でのローミング3GBが付いています。高速通信容量を使い切ると512kbpsに制限されます。有効期間が終了すると旅行者向け回線は終了し、プランは自動更新されません。</p>
           <p>※CelcomDigiにはeSIMもありますが、外国人が各Tourist SIMプランをeSIMで直接新規契約できるかは確認できていません。現地店舗で希望するSIM形態を確認してください。</p>
           <p><a href="https://www.celcomdigi.com/roaming/tourist-sim" target="_blank" rel="noopener noreferrer">CelcomDigi公式サイト</a> ／ <a href="https://help.celcomdigi.com/solutions-plans/70000683465-faq-celcomdigi-tourist-sim-effective-1-july-2026" target="_blank" rel="noopener noreferrer">旅行者向けSIMのFAQ</a></p>
-          <h3 class="h4">Hotlink（Maxis）｜周辺国にも移動するなら</h3>
+          <h3 class="h4" id="carrier-hotlink">Hotlink（Maxis）｜周辺国にも移動するなら</h3>
           <p>Hotlinkの旅行者向けSIMカードは、1枚のSIMで以下の4カ国のデータ通信を利用できるのが特徴です。</p>
           <ul><li>マレーシア</li><li>シンガポール</li><li>タイ</li><li>インドネシア</li></ul>
           <p>国内通話とテザリングにも対応しています。</p>
@@ -240,7 +278,7 @@
           <p>追加プランの料金は新規購入料金とは異なります。20GB・250GBのプランは夜間の5G速度上限解除がありますが、4カ国共通のデータ利用は案内されていません。回線の有効期限内にアプリで購入してください。</p>
           <p>マレーシア出張の後にシンガポールやタイ、インドネシアへ移動する予定がある人におすすめです。</p>
           <p><a href="https://www.hotlink.com.my/en/products/travel-sim/" target="_blank" rel="noopener noreferrer">Hotlink公式サイト</a> ／ <a href="https://www.hotlink.com.my/en/faq/products/travel-sim/" target="_blank" rel="noopener noreferrer">追加プラン・購入店舗のFAQ</a></p>
-          <h3 class="h4">Tune Talk｜2週間～1カ月の滞在なら</h3>
+          <h3 class="h4" id="carrier-tunetalk">Tune Talk｜2週間～1カ月の滞在なら</h3>
           <p>Tune Talkは、15日間・30日間の大容量SIM・eSIM「Malaysia Traveller SIM」を比較的安い料金で提供しています。</p>
           <p class="table-scroll-note">※表は横にスクロールできます。</p>
           <div class="data-table-wrap"><table class="data-table wide">
@@ -260,7 +298,7 @@
           <p>Travel UNLIMITEDには日本やタイなどへの海外ローミング特典も案内されていますが、海外での通信条件は国ごとに異なり、テザリングはマレーシア国内に限定されます。</p>
           <p>マレーシアに2週間以上滞在する人や、大容量のデータ通信を安く利用したい人におすすめです。</p>
           <p><a href="https://www.tunetalk.com/lifestyle/travel/malaysia-traveller-sim/" target="_blank" rel="noopener noreferrer">Tune Talk公式サイト・購入店舗</a> ／ <a href="https://www.tunetalk.com/support/help-centre/frequently-asked-questions-faqs/?faq-child=801&amp;faq-parent=140" target="_blank" rel="noopener noreferrer">eSIMのFAQ</a></p>
-          <h3 class="h4">マレーシアの通信会社の通信エリア・通信品質</h3>
+          <h3 class="h4" id="coverage">マレーシアの通信会社の通信エリア・通信品質</h3>
           <p>2026年7月のOpensignalの調査では、CelcomDigiが通信エリアの評価で8.8点（10点満点）を獲得して首位を維持し、U Mobileはダウンロード速度や通信品質などで高い評価を得ています。</p>
           <p>地方都市や郊外への移動が多い場合はCelcomDigiが有力ですが、U Mobileも新しい5G通信網の展開により、通信品質が向上しています。</p>
           <p>ただし、全国の評価が高くても、特定の工業団地や地方、ボルネオ島での通信を保証するものではありません。訪問先が決まっている場合は各社のカバレッジを事前にご確認ください。</p>
@@ -359,7 +397,7 @@
 
       <section class="section article-content-section" id="recommendation">
         <div class="container container-narrow article-body">
-          <h2 class="h3">8．目的別に選ぶマレーシアのおすすめSIM・eSIM</h2>
+          <h2 class="h3">8．結局、マレーシアのSIM・eSIMはどれがおすすめ？</h2>
           <div class="data-table-wrap"><table class="data-table medium">
             <thead><tr><th scope="col">利用目的</th><th scope="col">おすすめの選択肢</th></tr></thead>
             <tbody><tr><th scope="row">1週間程度・料金重視</th><td>U Mobile（7日100GB）</td></tr>
