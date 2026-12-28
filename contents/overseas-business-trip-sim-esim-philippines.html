@@ -110,9 +110,13 @@
     #sim-product-promo-spacer{height:calc(68px + env(safe-area-inset-bottom,0px));}
     #sim-product-promo{position:fixed;left:0;right:0;bottom:0;z-index:1030;background:#fff;color:#202830;border-top:1px solid #d9dee3;box-shadow:0 -3px 14px rgba(0,0,0,.09);padding-bottom:env(safe-area-inset-bottom,0px);}
     .sim-promo-inner{max-width:880px;height:67px;margin:0 auto;display:flex;align-items:stretch;padding:0 10px;gap:6px;}
-    .sim-promo-slides{flex:1;min-width:0;position:relative;}
-    .sim-promo-slide{position:absolute;inset:0;display:flex;align-items:center;gap:12px;padding:4px 5px;color:#202830;text-decoration:none;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .32s ease,visibility .32s;}
-    .sim-promo-slide.is-active{opacity:1;visibility:visible;pointer-events:auto;}
+    .sim-promo-slides{flex:1;min-width:0;position:relative;overflow:hidden;}
+    .sim-promo-slide{position:absolute;inset:0;display:flex;align-items:center;gap:12px;padding:4px 5px;color:#202830;text-decoration:none;visibility:hidden;pointer-events:none;transform:translateX(100%);}
+    .sim-promo-slide.is-active{visibility:visible;pointer-events:auto;transform:translateX(0);}
+    .sim-promo-slide.is-entering{animation:sim-promo-enter .6s ease-in-out both;}
+    .sim-promo-slide.is-leaving{visibility:visible;pointer-events:none;animation:sim-promo-leave .6s ease-in-out both;}
+    @keyframes sim-promo-enter{from{transform:translateX(100%);}to{transform:translateX(0);}}
+    @keyframes sim-promo-leave{0%{transform:translateX(0);visibility:visible;}99%{visibility:visible;}100%{transform:translateX(-100%);visibility:hidden;}}
     .sim-promo-slide:hover,.sim-promo-slide:focus-visible{color:#202830;text-decoration:none;background:#f7f8fa;}
     .sim-promo-slide img{display:block;width:84px;height:56px;flex:none;object-fit:contain;}
     .sim-promo-slide img.sim-promo-bsc-photo{width:118px;height:47px;object-fit:cover;object-position:left center;border-radius:3px;}
@@ -137,7 +141,7 @@
       .sim-promo-controls{flex-direction:column;justify-content:center;gap:0;}
       .sim-promo-controls button{width:36px;height:36px;font-size:17px;}
     }
-    @media(prefers-reduced-motion:reduce){.sim-promo-slide{transition:none;}}
+    @media(prefers-reduced-motion:reduce){.sim-promo-slide.is-entering,.sim-promo-slide.is-leaving{animation:none;}.sim-promo-slide.is-leaving{visibility:hidden;}}
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -549,10 +553,14 @@
       const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
       let current=0,timer=null,paused=motion.matches,hovered=false,focused=false,closed=false;
       function show(index){
+        const previous=current;
+        const animate=previous!==index&&!motion.matches;
         current=index;
         slides.forEach((slide,i)=>{
           const active=i===current;
           slide.classList.toggle('is-active',active);
+          slide.classList.toggle('is-entering',animate&&active);
+          slide.classList.toggle('is-leaving',animate&&i===previous);
           slide.setAttribute('aria-hidden',String(!active));
           slide.tabIndex=active?0:-1;
         });
