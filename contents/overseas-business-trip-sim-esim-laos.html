@@ -64,6 +64,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -141,6 +159,30 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p>ラオスのSIM・eSIMを、購入方法や利用目的から比較します。</p>
+          <ul class="intro-jump-links" aria-label="ラオスでの通信手段・選び方">
+            <li><a href="#prearrival-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（7日・1GB・約790円～）</strong></a></li>
+            <li><a href="#carrier">現地で購入する旅行者向けSIM <strong class="intro-price">（7日・7GB・約170円、SIM本体込み）</strong></a></li>
+            <li><a href="#esim">現地通信会社のeSIM <strong class="intro-price">（旅行者向け契約条件を確認）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#prearrival-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">旅行者向けSIMと通信会社</a></li>
+                <li><a href="#seven-days">7日出張で確認すること</a></li>
+                <li><a href="#wifi">都市部と地方のWi-Fi</a></li>
+                <li><a href="#buying">現地購入方法</a></li>
+                <li><a href="#registration">パスポートによるSIM購入</a></li>
+                <li><a href="#esim">現地通信会社のeSIM</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>ラオスでは、外国人旅行者向けの現地SIMを低価格で利用できます。例えばLao Telecomの旅行者向け物理SIMは、<strong>3日・5GBで15,000KIP（約100円）、7日・7GBで25,000KIP（約170円）</strong>。いずれも公式サイトに「SIM＋Package」と掲載された、SIM本体込みの料金です。</p>
           <p>日本で事前購入・設定を済ませ、ラオス到着後にデータ通信を始められる旅行用eSIMもあります。物理SIMを使えない端末や、到着後すぐに地図・連絡アプリを使いたい場合は<a href="#prearrival-esim">第2項の事前購入eSIM</a>をご確認ください。</p>
           <p>本記事では、<strong>事前購入できる旅行用eSIM、現地SIMの初回購入料金、取得済みSIMへの追加データ料金</strong>を区別して紹介します。国内向けの追加データ料金は、外国人旅行者がSIMを新規購入する際の総額とは限りません。</p>
