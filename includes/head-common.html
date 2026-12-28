@@ -438,6 +438,25 @@
   }
 </style>
 
+
+<!-- 全コンテンツ共通：固定商品バナー（CSS・HTML・JSの正本は専用ファイル） -->
+<script>
+  (() => {
+    if (!location.pathname.startsWith('/contents/')) return;
+    fetch('/includes/content-product-promo.js', {cache:'no-cache'})
+      .then(response => {
+        if(!response.ok) throw new Error('HTTP '+response.status);
+        return response.text();
+      })
+      .then(source => {
+        const script=document.createElement('script');
+        script.textContent=source;
+        document.head.appendChild(script);
+      })
+      .catch(error => console.error('Content product banner failed:',error));
+  })();
+</script>
+
 <!-- ここから先は“共通化したいタグ”を必要に応じて追加してください -->
 <!-- 例）
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
