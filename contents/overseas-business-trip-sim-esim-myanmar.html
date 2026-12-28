@@ -21,6 +21,16 @@
     .article-body h4{margin:1.25rem 0 .6rem;}
     .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
     .intro-jump-links a{ text-decoration:underline; text-underline-offset:3px; }
+    .intro-jump-links li{margin-bottom:6px;}
+    .intro-jump-links .intro-price{white-space:nowrap;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:20px 0 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:12px 0 0;padding-left:1.6em;}
+    .article-toc ol>li{padding:4px 0;}
+    .article-toc ul{margin:2px 0 2px;padding-left:1.25em;list-style-type:disc;font-size:.94em;}
+    .article-toc ul li{margin:4px 0;}
+    .article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
     .article-body p{margin-bottom:.8rem;}
     .article-body p:last-child{margin-bottom:0;}
     .article-body strong{font-weight:700;}
@@ -49,6 +59,8 @@
       .article-page .article-content-section{padding:20px 0;}
       .article-body{font-size:1rem;line-height:1.75;}
       .article-body h3{margin-top:1.35rem;}
+      .article-toc{padding:13px 14px;}
+      .article-toc ol{padding-left:1.5em;}
       .quick-answer{padding:14px;}
       .price-highlight-grid{grid-template-columns:1fr;gap:8px;}
       .price-highlight-item{padding:5px 0;}
@@ -100,15 +112,41 @@
         <div class="container container-narrow article-body">
           <p>ミャンマーへの海外出張や旅行で携帯電話を使うには、大きく分けて3つの選択肢があります。</p>
           <ul class="intro-jump-links">
-            <li><a href="#predeparture-esim">日本で事前購入・設定するeSIM</a></li>
-            <li><a href="#carrier">ミャンマーの現地通信会社で購入するSIM・eSIM</a></li>
-            <li><a href="#roaming">日本で契約している携帯電話の海外ローミング</a></li>
+            <li><a href="#predeparture-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（7日間・約820円～）</strong></a></li>
+            <li><a href="#carrier">ミャンマーの現地通信会社で購入するSIM・eSIM <strong class="intro-price">（7日間・約1,120円～）</strong></a></li>
+            <li><a href="#roaming">日本で契約している携帯電話の海外ローミング <strong class="intro-price">（7日間・5,280円の例）</strong></a></li>
           </ul>
+          <p class="intro-price-note">※掲載プランで7日間滞在する場合の料金目安です。現地購入の約1,120円はATOM一般SIMの新規購入（開通税込み）の試算で、30日間有効の現地プランも比較対象です。海外ローミングはドコモの掲載料金の例で、通信が利用しづらい場合があります。</p>
           <p>ミャンマーでは、現地のSIMカードを比較的安く購入できます。2026年9月には、ヤンゴン国際空港で<strong>30日間・21.6GBのSIMが、開通税込み約1,540円</strong>で販売されていました。</p>
           <p>一方、日本で事前購入できるeSIMにも、7日間約820円から利用できる商品があります。</p>
           <p>ただし、ミャンマーではインターネットの利用制限や、2026年から導入されたスマートフォンの端末登録制度など、他のASEAN諸国とは異なる注意点があります。</p>
           <p>今回は、それらも踏まえながら、ミャンマーで利用できるSIM・eSIMの料金や購入方法を比較し、滞在期間や使い方に応じたおすすめのプランを紹介します。</p>
           <p>※渡航前には、<a href="https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_018.html" target="_blank" rel="noopener noreferrer">外務省のミャンマー海外安全情報</a>もご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#predeparture-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">現地通信会社のSIM・eSIM比較</a>
+                  <ul>
+                    <li><a href="#carrier-atom">ATOM</a></li>
+                    <li><a href="#carrier-mpt">MPT</a></li>
+                    <li><a href="#carrier-u9-mytel">U9・Mytel</a></li>
+                  </ul>
+                </li>
+                <li><a href="#seven-days">7日間の出張におすすめのSIM・eSIM</a>
+                  <ul><li><a href="#roaming">日本の携帯電話の海外ローミング</a></li></ul>
+                </li>
+                <li><a href="#activation-tax">SIMの開通税</a></li>
+                <li><a href="#buying">SIM・eSIMの現地購入方法</a></li>
+                <li><a href="#registration">外国人のSIM購入に必要なもの</a></li>
+                <li><a href="#ceir">スマートフォンの端末登録制度</a></li>
+                <li><a href="#shutdowns">SIM・eSIMが使えない場合</a></li>
+                <li><a href="#recommendation">結局、ミャンマーのSIM・eSIMはどれがおすすめ？</a></li>
+              </ol>
+            </details>
+          </nav>
         </div>
       </section>
 
@@ -211,7 +249,7 @@
             <li>Mytel</li>
           </ul>
           <p>このうち、外国人旅行者向けの商品を公式に確認できるのが、MPTとATOMです。</p>
-          <h3 class="h4">ATOM｜現地購入で通信費用を抑えたい人に</h3>
+          <h3 class="h4" id="carrier-atom">ATOM｜現地購入で通信費用を抑えたい人に</h3>
           <p>2026年9月20日にヤンゴン国際空港のATOM店舗で撮影された料金表では、以下のプランが販売されていました。</p>
           <div class="data-table-wrap"><table class="data-table">
             <thead><tr><th scope="col">データ容量・内容</th><th scope="col">有効期間</th><th scope="col">販売価格</th></tr></thead>
@@ -262,7 +300,7 @@
             <li><a href="https://www.atom.com.mm/en/personal/offer/shalsuboo" target="_blank" rel="noopener noreferrer">ATOMデータパッケージ</a></li>
             <li><a href="https://www.atom.com.mm/en/personal/eSIM" target="_blank" rel="noopener noreferrer">ATOM eSIM</a></li>
           </ul>
-          <h3 class="h4">MPT｜国内通話も利用できる旅行者向けSIM</h3>
+          <h3 class="h4" id="carrier-mpt">MPT｜国内通話も利用できる旅行者向けSIM</h3>
           <p>MPTでは、外国人旅行者向けに3種類のTourist SIMを提供しています。</p>
           <p>いずれも有効期間は30日間で、データ通信に加えて国内通話やSMSも利用できます。</p>
           <p class="table-scroll-note">※表は横にスクロールできます。</p> 
@@ -293,7 +331,7 @@
           </table></div>
           <p>これらはSIM本体や開通税を含まない、追加データのみの料金です。外国人旅行者が一般向けSIMを新規契約する場合の総額とは区別してください。</p>
           <p><a href="https://mpt.com.mm/en/data-carry-plus/" target="_blank" rel="noopener noreferrer">MPT Data Carry Plus公式サイト</a></p>
-          <h3 class="h4">U9・Mytelについて</h3>
+          <h3 class="h4" id="carrier-u9-mytel">U9・Mytelについて</h3>
           <p>U9とMytelにもSIM・eSIMサービスがあります。</p>
           <p>ただし、外国人旅行者向けの購入条件と料金を十分に確認できなかったため、今回の現地購入プランの料金比較からは除外しています。</p>
           <p>ヤンゴン以外の地域や地方の工業団地へ出張する場合は、現地の取引先に、どの通信会社が安定して利用できるかを確認しておくとよいでしょう。</p>
@@ -419,7 +457,7 @@
 
       <section class="section article-content-section" id="recommendation">
         <div class="container container-narrow article-body">
-          <h2 class="h3">10．目的別に選ぶミャンマーのおすすめSIM・eSIM</h2>
+          <h2 class="h3">10．結局、ミャンマーのSIM・eSIMはどれがおすすめ？</h2>
           <p>ミャンマーで使用するSIM・eSIMは、料金だけでなく、データ容量、購入方法、現地の電話番号が必要かどうかを基準に選ぶとよいでしょう。</p>
           <div class="data-table-wrap"><table class="data-table medium">
             <thead><tr><th scope="col">重視したいこと</th><th scope="col">選択肢</th></tr></thead>
