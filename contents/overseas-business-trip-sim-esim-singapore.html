@@ -52,6 +52,18 @@
       .table-scroll-note{display:block;}
       .article-note{padding:12px 13px;font-size:.84rem;}
     }
+  
+    /* SIM/eSIM記事の階層ナビゲーション */
+    .sim-breadcrumb{font-size:.83rem;line-height:1.55;margin:0 0 12px;color:#59616b;}
+    .sim-breadcrumb ol{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 7px;list-style:none;margin:0;padding:0;}
+    .sim-breadcrumb li{display:inline-flex;align-items:baseline;min-width:0;max-width:100%;overflow-wrap:anywhere;}
+    .sim-breadcrumb li+li::before{content:"\203A";margin-right:7px;color:#747d86;flex:none;}
+    .sim-breadcrumb a,.sim-related-nav a{text-decoration:underline;text-underline-offset:3px;}
+    .sim-breadcrumb a,.sim-breadcrumb [aria-current="page"]{min-width:0;overflow-wrap:anywhere;}
+    .sim-related-nav p{margin:0 0 10px;}
+    .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
+    .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
+    @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -75,6 +87,38 @@
     "publisher":{"@type":"Organization","name":"ADDEVA","url":"https://addeva.jp/","logo":{"@type":"ImageObject","url":"https://addeva.jp/assets/img/addeva_logo.png"}}
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ホーム",
+        "item": "https://addeva.jp/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "読み物",
+        "item": "https://addeva.jp/contents/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "海外出張のSIM・eSIM比較",
+        "item": "https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "シンガポールのSIM・eSIM",
+        "item": "https://addeva.jp/contents/overseas-business-trip-sim-esim-singapore.html"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div data-include="/includes/header.html" aria-busy="true"></div>
@@ -82,6 +126,14 @@
     <article>
       <section class="section article-hero">
         <div class="container container-narrow">
+          <nav class="sim-breadcrumb" aria-label="パンくずリスト">
+            <ol>
+              <li><a href="/">ホーム</a></li>
+              <li><a href="/contents/">読み物</a></li>
+              <li><a href="/contents/overseas-business-trip-sim-esim-roaming.html">海外出張のSIM・eSIM比較</a></li>
+              <li><span aria-current="page">シンガポールのSIM・eSIM</span></li>
+            </ol>
+          </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・シンガポール通信編 ―</div>
           <h1 class="h2 mb-0">シンガポールのSIM・eSIM比較｜日本で事前購入・現地料金を比較</h1>
         </div>
@@ -293,6 +345,21 @@
         </div>
       </section>
     </article>
+    <section class="section article-content-section sim-related-guides">
+      <div class="container container-narrow">
+        <nav class="sim-related-nav" aria-label="他の国のSIM・eSIM情報">
+          <p><strong><a href="/contents/overseas-business-trip-sim-esim-roaming.html">ASEAN・中国のSIM・eSIM・海外ローミング料金一覧を見る</a></strong></p>
+          <p><strong>関連する国のSIM・eSIM情報</strong></p>
+          <ul>
+            <li><a href="/contents/overseas-business-trip-sim-esim-malaysia.html">マレーシアのSIM・eSIM</a></li>
+            <li><a href="/contents/overseas-business-trip-sim-esim-indonesia.html">インドネシアのSIM・eSIM</a></li>
+            <li><a href="/contents/overseas-business-trip-sim-esim-brunei.html">ブルネイのSIM・eSIM</a></li>
+            <li><a href="/contents/overseas-business-trip-sim-esim-timor-leste.html">東ティモールのSIM・eSIM</a></li>
+            <li><a href="/contents/overseas-business-trip-sim-esim-philippines.html">フィリピンのSIM・eSIM</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
   </main>
   <div data-include="/includes/footer.html" aria-busy="true"></div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
