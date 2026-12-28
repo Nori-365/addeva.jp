@@ -18,6 +18,9 @@
     .article-body{font-size:1.05rem;line-height:1.8;}
     .article-body h2{margin:0 0 .85rem;}
     .article-body h3{margin:1.6rem 0 .7rem;}
+    .article-body h4{margin:1.25rem 0 .6rem;}
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links a{ text-decoration:underline; text-underline-offset:3px; }
     .article-body p{margin-bottom:.8rem;}
     .article-body p:last-child{margin-bottom:0;}
     .article-body strong{font-weight:700;}
@@ -95,252 +98,336 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
-          <p>ミャンマーへ出張する際、スマートフォンの通信手段は、日本で準備する旅行用eSIM、現地通信会社のSIM・eSIM、日本の携帯電話の海外ローミングの3つに大きく分けられます。</p>
-          <p>現地SIMはデータ容量に対して比較的安価ですが、新規開通時に20,000MMKの税金がかかります。また、通信の遮断や2026年に始まった端末登録制度も考慮する必要があります。</p>
-          <div class="quick-answer" aria-label="ミャンマー出張でのSIM選びの目安">
-            <p class="quick-answer-title">購入方法別の料金の目安</p>
-            <p><strong>日本で事前購入：</strong> RoamifyのeSIMは7日・1GB 約820円、7日・5GB 約1,940円。</p>
-            <p><strong>現地購入：</strong> ヤンゴン国際空港のATOMでは30日・21.6GB、SIMと開通税込み35,000MMK（約1,540円）の掲示実績があります。</p>
-            <p><strong>大容量の事前購入：</strong> Roamifyは30日・20GB 約3,400円。電話番号付きのByteSIMは登録条件の確認が必要です。</p>
-            <p>いずれも現在の在庫や通信を保証するものではありません。料金は2026年12月28日時点の調査・確認できた現地掲示の実績に基づきます。</p>
-          </div>
-          <p>渡航前には必ず<a href="https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_018.html" target="_blank" rel="noopener noreferrer">外務省のミャンマー危険情報</a>をご確認ください。</p>
+          <p>ミャンマーへの海外出張や旅行では、スマートフォンの通信手段として、大きく分けて3つの選択肢があります。</p>
+          <ul class="intro-jump-links">
+            <li><a href="#predeparture-esim">日本で事前購入・設定するeSIM</a></li>
+            <li><a href="#carrier">ミャンマーの現地通信会社で購入するSIM・eSIM</a></li>
+            <li><a href="#roaming">日本で契約している携帯電話の海外ローミング</a></li>
+          </ul>
+          <p>ミャンマーでは、現地SIMを比較的安く購入できます。2026年9月には、ヤンゴン国際空港で<strong>30日間・21.6GBのSIMが、開通税込み約1,540円</strong>で販売されていました。</p>
+          <p>一方、日本で事前購入できるeSIMにも、7日間約820円から利用できる商品があります。</p>
+          <p>ただし、ミャンマーではインターネットの利用制限や、2026年から導入されたスマートフォンの端末登録制度など、他のASEAN諸国とは異なる注意点があります。</p>
+          <p>今回は、それらも踏まえながら、ミャンマーで利用できるSIM・eSIMの料金や購入方法を比較します。</p>
+          <p>※渡航前には、<a href="https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_018.html" target="_blank" rel="noopener noreferrer">外務省のミャンマー海外安全情報</a>もご確認ください。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="data-usage">
         <div class="container container-narrow article-body">
           <h2 class="h3">1．まず、何GBあればいい？</h2>
-          <p>ヤンゴンのホテルやショッピングモールではWi-Fiが使える場所もあります。7日程度の出張なら、以下を通信容量の目安にしてください。</p>
-          
-<div class="data-table-wrap"><table class="data-table">
-<thead><tr><th scope="col">使い方</th><th scope="col">7日間の目安</th></tr></thead>
-<tbody><tr><th scope="row">メール・メッセージ・地図が中心</th><td>1～3GB</td></tr>
-<tr><th scope="row">Web検索・SNSも利用</th><td>3～5GB</td></tr>
-<tr><th scope="row">動画やビデオ会議も時々利用</th><td>10GB程度</td></tr>
-<tr><th scope="row">PCのテザリング・動画・会議が多い</th><td>20GB以上</td></tr></tbody>
-</table></div>
-          <p>ホテルのWi-Fiを併用できると容量を節約できます。ただし、ミャンマーでは通信回線自体が止まることもあります。データを多く購入したからといって通信遮断に対応できるわけではありません。地図や航空券、ホテル・取引先の情報は事前に保存しておくと安心です。</p>
+          <p>ヤンゴンでは、ホテルやショッピングモールなどでWi-Fiを利用できる場所もあります。</p>
+          <p>ホテルのWi-Fiを併用することを前提とすれば、7日間程度の海外出張では、以下のデータ容量が一つの目安になります。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">主な使い方</th><th scope="col">7日間のデータ容量</th></tr></thead>
+            <tbody><tr><th scope="row">メール・メッセージ・地図</th><td>1～3GB</td></tr>
+            <tr><th scope="row">Web検索・SNS</th><td>3～5GB</td></tr>
+            <tr><th scope="row">動画視聴・ビデオ会議</th><td>10GB程度</td></tr>
+            <tr><th scope="row">PCへのテザリング・頻繁なビデオ会議</th><td>20GB以上</td></tr></tbody>
+          </table></div>
+          <p>ただし、ミャンマーではインターネット接続そのものが遮断されることがあります。そのため、データ容量だけでなく、通信できない場合への備えも必要です。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="predeparture-esim">
         <div class="container container-narrow article-body">
-          <h2 class="h3">2．日本で事前購入・設定を済ませ、現地到着後すぐにデータ通信を利用できるeSIM</h2>
-          <p>eSIM対応・SIMロック解除済みのスマートフォンなら、出発前にオンラインで購入してインストールし、到着後に現地回線へ接続する方法が選べます。空港でSIMを探す時間を省けますが、ミャンマーでの通信や開通を保証するものではありません。</p>
-          <h3 class="h4">日本で購入できるeSIMの料金比較</h3>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">サービス</th><th scope="col">SIM区分</th><th scope="col">利用期間</th><th scope="col">データ容量</th><th scope="col">掲載価格</th><th scope="col">日本円目安</th></tr></thead>
-<tbody><tr><th scope="row">Roamify</th><td>eSIM</td><td>7日</td><td>1GB</td><td>$5.07</td><td class="price-yen">約820円</td></tr>
-<tr><th scope="row">Roamify</th><td>eSIM</td><td>7日</td><td>5GB</td><td>$12.00</td><td class="price-yen">約1,940円</td></tr>
-<tr><th scope="row">Roamify</th><td>eSIM</td><td>15日</td><td>3GB</td><td>$9.00</td><td class="price-yen">約1,460円</td></tr>
-<tr><th scope="row">Roamify</th><td>eSIM</td><td>30日</td><td>10GB</td><td>$18.00</td><td class="price-yen">約2,920円</td></tr>
-<tr><th scope="row">Roamify</th><td>eSIM</td><td>30日</td><td>20GB</td><td>$21.00</td><td class="price-yen">約3,400円</td></tr>
-<tr><th scope="row">Roamify</th><td>eSIM</td><td>30日</td><td>50GB</td><td>$28.00</td><td class="price-yen">約4,540円</td></tr>
-<tr><th scope="row">ByteSIM</th><td>eSIM</td><td>30日</td><td>30GB</td><td>$19.90</td><td class="price-yen">約3,220円</td></tr>
-<tr><th scope="row">Orange Travel</th><td>eSIM</td><td>7日</td><td>1GB</td><td>$10.99</td><td class="price-yen">約1,780円</td></tr>
-<tr><th scope="row">Orange Travel</th><td>eSIM</td><td>7日</td><td>3GB</td><td>$19.99</td><td class="price-yen">約3,240円</td></tr>
-<tr><th scope="row">Orange Travel</th><td>eSIM</td><td>7日</td><td>5GB</td><td>$23.99</td><td class="price-yen">約3,890円</td></tr>
-<tr><th scope="row">Orange Travel</th><td>eSIM</td><td>7日</td><td>10GB</td><td>$34.99</td><td class="price-yen">約5,670円</td></tr>
-<tr><th scope="row">Orange Travel</th><td>eSIM</td><td>30日</td><td>20GB</td><td>$49.99</td><td class="price-yen">約8,100円</td></tr>
-<tr><th scope="row">Holafly</th><td>eSIM</td><td>3日</td><td>無制限（※）</td><td>1,990円</td><td class="price-yen">1,990円</td></tr>
-<tr><th scope="row">Holafly</th><td>eSIM</td><td>5日</td><td>無制限（※）</td><td>3,390円</td><td class="price-yen">3,390円</td></tr>
-<tr><th scope="row">Holafly</th><td>eSIM</td><td>7日</td><td>無制限（※）</td><td>4,790円</td><td class="price-yen">4,790円</td></tr>
-<tr><th scope="row">Holafly</th><td>eSIM</td><td>10日</td><td>無制限（※）</td><td>5,990円</td><td class="price-yen">5,990円</td></tr>
-<tr><th scope="row">Holafly</th><td>eSIM</td><td>15日</td><td>無制限（※）</td><td>8,290円</td><td class="price-yen">8,290円</td></tr>
-<tr><th scope="row">Holafly</th><td>eSIM</td><td>30日</td><td>無制限（※）</td><td>12,090円</td><td class="price-yen">12,090円</td></tr></tbody>
-</table></div>
-          <p>※米ドルは1USD＝162円で概算。Holaflyの無制限は販売元の案内上の条件であり、利用状況による速度制御やテザリング制限に注意してください。同社の料金は過去の公式ページ掲載情報で、購入時に再確認してください。その他も決済時の料金・税・手数料を確認してください。</p>
-          <h3 class="h4">Roamify｜少容量から大容量まで比較的低価格</h3>
-          <p>販売元はMPT、ATOM、Ooredoo（現U9）の回線を利用すると案内しています。7日・1GBから30日・50GBまで選べ、テザリング対応。追加チャージはできないため、使い切った場合は新しいプランが必要です。表はデータ用プランの料金で、通話付きプランは別料金です。</p>
-          <p><a href="https://www.getroamify.com/en/esim/myanmar/" target="_blank" rel="noopener noreferrer">Roamifyの料金・申し込みページ</a></p>
-          <h3 class="h4">ByteSIM｜Mytelの現地電話番号が付くプラン</h3>
-          <p>30GB・30日で19.90米ドル。販売元によると、Mytelの現地回線を直接利用し、ミャンマーの電話番号（+95）、Mytel同士の通話、SMS受信、テザリングに対応します。現地で900へ発信する開通手順が案内されています。</p>
-          <p>ただし、販売元が本人確認不要と説明している一方、ミャンマーでは現地SIMの本人確認・登録が原則です。契約者名義と現地登録条件の整合性は未確認のため、購入前に販売元へ確認してください。</p>
-          <p><a href="https://bytesim.com/products/esim-myanmar" target="_blank" rel="noopener noreferrer">ByteSIMの料金・申し込みページ</a></p>
-          <h3 class="h4">Orange Travel｜MPT・Mytel回線の旅行用eSIM</h3>
-          <p>MPT・Mytelを接続先として案内している旅行用eSIMです。7日・1GBから30日・20GB以上まで選択可能。現地MPT・Mytelの国内SIMを直接契約する商品とは異なります。</p>
-          <p><a href="https://travel.orange.com/en/buy-a-sim/offers/myanmar" target="_blank" rel="noopener noreferrer">Orange Travelの料金・申し込みページ</a></p>
-          <h3 class="h4">Holafly｜データ無制限タイプ</h3>
-          <p>容量を気にせず利用したい方向け。7日4,790円、30日12,090円の公式掲載情報があり、テザリングは1日500MBまでと案内されています。PCのテザリングを多用する場合は、この制限も考慮してください。</p>
-          <p><a href="https://esim.holafly.com/ja/esim-myanmar/" target="_blank" rel="noopener noreferrer">Holaflyの料金・申し込みページ</a></p>
-          <h3 class="h4">出発前の設定と到着後の開通</h3>
-          <ol><li>対応端末・利用期間の開始条件・返金条件を確認して購入する。</li><li>日本で安定したWi-Fiに接続し、販売元の指示に従ってeSIMをインストールする。開始条件によっては早すぎる有効化を避ける。</li><li>到着後にモバイルデータ回線として旅行用eSIMを選択し、必要な場合のみその回線のデータローミングを有効にする。ByteSIMなど個別の開通操作を要求する商品は、その案内に従う。</li></ol>
-          <p>日本の主回線のデータローミングや自動データ切り替えは不要ならオフにしてください。現地の通信規制や端末登録制度については第8・9章を参照してください。</p>
+          <h2 class="h3">2．日本で事前購入・設定し、ミャンマー到着後に使えるeSIM</h2>
+          <p>eSIMに対応したスマートフォンを使用していれば、日本で通信プランを購入・設定してからミャンマーへ出発できます。</p>
+          <p>空港でSIMを購入する必要がなく、到着後の移動や連絡をスムーズに行いたい人に便利な方法です。</p>
+          <h3 class="h4">7日間程度の出張・旅行の場合</h3>
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">データ容量</th><th scope="col">Roamify</th><th scope="col">Orange Travel</th></tr></thead>
+            <tbody><tr><th scope="row">1GB・7日間</th><td>5.07米ドル（約820円）</td><td>10.99米ドル（約1,780円）</td></tr>
+            <tr><th scope="row">3GB</th><td>9.00米ドル（約1,460円）※15日間</td><td>19.99米ドル（約3,240円）※7日間</td></tr>
+            <tr><th scope="row">5GB・7日間</th><td>12.00米ドル（約1,940円）</td><td>23.99米ドル（約3,890円）</td></tr>
+            <tr><th scope="row">10GB</th><td>18.00米ドル（約2,920円）※30日間</td><td>34.99米ドル（約5,670円）※7日間</td></tr></tbody>
+          </table></div>
+          <p>今回比較したデータ容量では、Roamifyの方が安い料金で利用できます。</p>
+          <h3 class="h4">30日間の利用・大容量プランの場合</h3>
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">サービス</th><th scope="col">データ容量</th><th scope="col">料金</th></tr></thead>
+            <tbody><tr><th scope="row">Roamify</th><td>10GB</td><td>18.00米ドル（約2,920円）</td></tr>
+            <tr><th scope="row">Roamify</th><td>20GB</td><td>21.00米ドル（約3,400円）</td></tr>
+            <tr><th scope="row">Roamify</th><td>50GB</td><td>28.00米ドル（約4,540円）</td></tr>
+            <tr><th scope="row">ByteSIM</th><td>30GB</td><td>19.90米ドル（約3,220円）</td></tr>
+            <tr><th scope="row">Orange Travel</th><td>20GB</td><td>49.99米ドル（約8,100円）</td></tr>
+            <tr><th scope="row">Holafly</th><td>無制限</td><td>12,090円</td></tr></tbody>
+          </table></div>
+          <p>※上記はすべてeSIMです。米ドル建て料金は1ドル＝162円で換算しています。</p>
+          <h3 class="h4">Roamify｜少容量から大容量まで比較的安く利用できる</h3>
+          <p>Roamifyは、MPT・ATOM・U9（旧Ooredoo）の回線を利用すると案内されている旅行用eSIMです。</p>
+          <ul>
+            <li>7日間・1GB：約820円</li>
+            <li>7日間・5GB：約1,940円</li>
+            <li>30日間・20GB：約3,400円</li>
+            <li>テザリング対応</li>
+          </ul>
+          <p>短期出張から長期滞在まで、必要なデータ容量に合わせて購入できます。ただし、データを使い切った場合は、新しいプランの購入が必要です。</p>
+          <p><a href="https://www.getroamify.com/en/esim/myanmar/" target="_blank" rel="noopener noreferrer">Roamifyの公式サイト・申し込みはこちら</a></p>
+          <h3 class="h4">ByteSIM｜ミャンマーの電話番号が付くeSIM</h3>
+          <p>ByteSIMでは、Mytelの現地回線を利用する30日間・30GBのeSIMが、約3,220円で販売されています。</p>
+          <p>一般的なデータ通信専用の旅行用eSIMとは異なり、販売元によると、以下のサービスも利用できます。</p>
+          <ul>
+            <li>ミャンマーの電話番号（+95）</li>
+            <li>Mytel同士の通話</li>
+            <li>SMSの受信</li>
+            <li>テザリング</li>
+          </ul>
+          <p>現地の取引先などとの通話が必要な海外出張者にとって、興味深い商品です。</p>
+          <p>ただし、販売元は本人確認不要と説明しており、現地のSIM登録制度との整合性や契約者名義については確認が必要です。</p>
+          <p><a href="https://bytesim.com/products/esim-myanmar" target="_blank" rel="noopener noreferrer">ByteSIMの公式サイト・申し込みはこちら</a></p>
+          <h3 class="h4">Orange Travel｜MPT・Mytel回線が利用できるeSIM</h3>
+          <p>Orange Travelでは、MPT・Mytelを接続先とする旅行用eSIMが販売されています。</p>
+          <p>7日間の1GBから30日間の大容量プランまであり、渡航期間に合わせて選択できます。</p>
+          <p><a href="https://travel.orange.com/en/buy-a-sim/offers/myanmar" target="_blank" rel="noopener noreferrer">Orange Travelの公式サイト・申し込みはこちら</a></p>
+          <h3 class="h4">Holafly｜データ容量無制限のeSIM</h3>
+          <p>Holaflyは、データ容量を気にせず使いたい人向けの旅行用eSIMです。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">利用期間</th><th scope="col">料金</th></tr></thead>
+            <tbody><tr><th scope="row">3日間</th><td>1,990円</td></tr>
+            <tr><th scope="row">5日間</th><td>3,390円</td></tr>
+            <tr><th scope="row">7日間</th><td>4,790円</td></tr>
+            <tr><th scope="row">10日間</th><td>5,990円</td></tr>
+            <tr><th scope="row">15日間</th><td>8,290円</td></tr>
+            <tr><th scope="row">30日間</th><td>12,090円</td></tr></tbody>
+          </table></div>
+          <p>スマートフォンで動画などを多く利用する人には便利ですが、テザリングは1日500MBまでと案内されています。ノートPCでのインターネット利用を考えている人は注意が必要です。</p>
+          <p>※Holaflyの料金は過去の公式掲載価格です。最新の料金と利用条件は購入時にご確認ください。</p>
+          <p><a href="https://esim.holafly.com/ja/esim-myanmar/" target="_blank" rel="noopener noreferrer">Holaflyの公式サイト・申し込みはこちら</a></p>
+          <h3 class="h4">出発前に準備しておきたいこと</h3>
+          <p>eSIMを利用する場合は、スマートフォンがeSIM対応機種であり、SIMロックが解除されている必要があります。</p>
+          <p>日本で購入したeSIMは、販売会社の案内に従って事前にインストールし、到着後に利用を開始しましょう。</p>
+          <p>商品によって利用期間の開始条件や開通手順が異なります。また、日本の携帯電話のデータローミングを誤って使用しないよう、設定にも注意してください。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="carrier">
         <div class="container container-narrow article-body">
           <h2 class="h3">3．どの現地通信会社を選ぶ？</h2>
-          <p>ミャンマーの主な携帯通信会社はMPT、ATOM、U9（旧Ooredoo）、Mytelです。外国人向けの旅行者専用商品を公式サイトで確認できるMPTとATOMを中心に比較します。</p>
-          <h3 class="h4">旅行者向けの現地購入プランを比較</h3>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">通信会社・商品</th><th scope="col">SIM区分</th><th scope="col">期間</th><th scope="col">容量</th><th scope="col">価格・税</th><th scope="col">日本円目安</th></tr></thead>
-<tbody><tr><th scope="row">ATOM 空港掲示</th><td>SIM（eSIM未確認）</td><td>30日</td><td>21.6GB</td><td>35,000 MMK（SIM・税含む）</td><td class="price-yen">約1,540円</td></tr>
-<tr><th scope="row">ATOM 空港掲示</th><td>SIM（eSIM未確認）</td><td>30日</td><td>20GB＋残高5,000 MMK</td><td>35,000 MMK（SIM・税含む）</td><td class="price-yen">約1,540円</td></tr>
-<tr><th scope="row">MPT Light</th><td>SIM（旅行者向けeSIMも掲示あり※）</td><td>30日</td><td>2GB</td><td>29,999 MMK＋税別途の可能性</td><td class="price-yen">約1,320～2,200円</td></tr>
-<tr><th scope="row">MPT Standard</th><td>同上</td><td>30日</td><td>7GB</td><td>49,999 MMK＋税別途の可能性</td><td class="price-yen">約2,200～3,080円</td></tr>
-<tr><th scope="row">MPT Premium</th><td>同上</td><td>30日</td><td>20GB</td><td>99,999 MMK＋税別途の可能性</td><td class="price-yen">約4,400～5,280円</td></tr>
-<tr><th scope="row">ATOM公式 Tourist SIM</th><td>SIM（eSIM未確認）</td><td>30日</td><td>20GB</td><td>公式ページに販売価格の記載なし</td><td>未確認</td></tr></tbody>
-</table></div>
-          <p>※MPTは旅行者向けeSIMの空港看板を確認できましたが、上記の各料金・特典をeSIMで購入できるかは未確認です。ATOMの空港掲示は2026年9月20日の現地写真に基づく価格で、現在の価格・在庫を保証しません。MPTの円換算は開通税込みの場合と別途加算の場合の試算で、SIM本体代などが追加される可能性もあります。</p>
-          <h3 class="h4">ATOM｜空港で購入する大容量プラン</h3>
-          <p>2026年9月20日のヤンゴン国際空港の店舗料金表には、以下のプランが掲載されていました。</p>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">容量・内容</th><th scope="col">期間</th><th scope="col">掲示価格</th><th scope="col">日本円目安</th></tr></thead>
-<tbody><tr><th scope="row">21.6GB（SIM＋税）</th><td>30日</td><td>35,000 MMK</td><td class="price-yen">約1,540円</td></tr>
-<tr><th scope="row">20GB・残高5,000 MMK（SIM＋税）</th><td>30日</td><td>35,000 MMK</td><td class="price-yen">約1,540円</td></tr>
-<tr><th scope="row">Star SIM・34GB・通話100分</th><td>30日</td><td>45,000 MMK</td><td class="price-yen">約1,980円</td></tr>
-<tr><th scope="row">Star SIM・44GB・通話100分</th><td>30日</td><td>55,000 MMK</td><td class="price-yen">約2,420円</td></tr></tbody>
-</table></div>
-          <p>Star SIMの開通税が掲示価格に含まれるかは確認できません。出典：旅行用eSIM販売会社による<a href="https://ejesim.com/blog/myanmar-sim-card-for-tourists/" target="_blank" rel="noopener noreferrer">空港の現地調査記事</a>、<a href="https://ejesim.com/wp-content/uploads/2026/11/atom-sim-price-yangon-airport-16x9-1.webp" target="_blank" rel="noopener noreferrer">料金表写真</a>。</p>
-          <p>一方、ATOMの<a href="https://www.atom.com.mm/en/personal/TouristSIM" target="_blank" rel="noopener noreferrer">公式Tourist SIM</a>は30日・20GB、国内通話250分、国内SMS100通、メイン残高7,500MMK（180日有効）を案内しています。公式サイトに販売価格は掲載されていません。空港の20GBセットとは残高などの内容が異なるため、同じ商品・価格とは断定できません。</p>
-          <h3 class="h4">MPT｜旅行者向けの通話付きプラン</h3>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">プラン</th><th scope="col">期間</th><th scope="col">データ容量</th><th scope="col">MPT間通話</th><th scope="col">公式掲載価格</th><th scope="col">税込みの場合／税別の場合</th></tr></thead>
-<tbody><tr><th scope="row">Light</th><td>30日</td><td>2GB</td><td>30分</td><td>29,999 MMK</td><td class="price-yen">約1,320円／約2,200円</td></tr>
-<tr><th scope="row">Standard</th><td>30日</td><td>7GB</td><td>90分</td><td>49,999 MMK</td><td class="price-yen">約2,200円／約3,080円</td></tr>
-<tr><th scope="row">Premium</th><td>30日</td><td>20GB</td><td>200分</td><td>99,999 MMK</td><td class="price-yen">約4,400円／約5,280円</td></tr></tbody>
-</table></div>
-          <p>公式ページには開通税20,000MMKが別項目として表示されていますが、掲載価格への包含は明示されていません。プランにはSMS・メイン残高も付属します。詳細は<a href="https://mpt.com.mm/en/mpt-tourist-sim/" target="_blank" rel="noopener noreferrer">MPT公式Tourist SIM</a>で確認してください。</p>
-          <h3 class="h4">一般プリペイドSIMを購入してデータを追加する方法</h3>
-          <p>旅行者専用プラン以外に、一般プリペイドSIMにデータパックを追加する方法があります。ATOMの公式購入FAQでは、外国人もパスポートで通常SIMを購入できると明記されています。通常のSIM本体1,500MMKと開通税20,000MMKの合計は21,500MMK（約946円）です。ATOMの<a href="https://www.atom.com.mm/en/personal/eSIM" target="_blank" rel="noopener noreferrer">公式eSIM案内</a>では、外国人もパスポートを提示して店頭で一般eSIMを新規発行できると明記されています。既存の物理SIMからeSIMへの変更料金は5,000MMK（約220円）。新規eSIMの最新の発行総額は店舗に確認してください。</p>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">通信会社・容量</th><th scope="col">SIM区分</th><th scope="col">データパック料金</th><th scope="col">新規購入時の試算総額</th></tr></thead>
-<tbody><tr><th scope="row">ATOM・1,052MB</th><td>SIM/eSIM（※試算は物理SIM）</td><td>3,999 MMK</td><td class="price-yen">25,499 MMK（約1,120円）</td></tr>
-<tr><th scope="row">ATOM・2,155MB</th><td>SIM/eSIM（※試算は物理SIM）</td><td>7,999 MMK</td><td class="price-yen">29,499 MMK（約1,300円）</td></tr>
-<tr><th scope="row">ATOM・2,702MB</th><td>SIM/eSIM（※試算は物理SIM）</td><td>9,999 MMK</td><td class="price-yen">31,499 MMK（約1,390円）</td></tr></tbody>
-</table></div>
-          <p>ATOMの上記料金はデータ通信税15％込みの単発購入パックです。有効期間はパックによって異なります。初回チャージや店舗での精算条件を確認してください。<a href="https://www.atom.com.mm/en/personal/prepaid-sims" target="_blank" rel="noopener noreferrer">ATOM通常SIM購入条件</a>／<a href="https://www.atom.com.mm/en/personal/offer/shalsuboo" target="_blank" rel="noopener noreferrer">Shal Subooデータ料金</a>。</p>
-          <p>MPTの一般プリペイド用Data Carry Plusも、既存の対象回線に追加できます。旅行者が一般向けSIMを新規契約できる条件・総額は未確認のため、以下は追加データのみの参考料金です。</p>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">データ容量</th><th scope="col">SIM区分</th><th scope="col">有効期間</th><th scope="col">料金</th><th scope="col">日本円目安</th></tr></thead>
-<tbody><tr><th scope="row">500MB</th><td>SIM/eSIM（対象回線）</td><td>30日</td><td>1,899 MMK</td><td class="price-yen">約80円</td></tr>
-<tr><th scope="row">1GB</th><td>SIM/eSIM（対象回線）</td><td>30日</td><td>3,889 MMK</td><td class="price-yen">約170円</td></tr>
-<tr><th scope="row">2GB</th><td>SIM/eSIM（対象回線）</td><td>30日</td><td>7,579 MMK</td><td class="price-yen">約330円</td></tr>
-<tr><th scope="row">5GB</th><td>SIM/eSIM（対象回線）</td><td>30日</td><td>18,949 MMK</td><td class="price-yen">約830円</td></tr>
-<tr><th scope="row">10GB</th><td>SIM/eSIM（対象回線）</td><td>30日</td><td>37,889 MMK</td><td class="price-yen">約1,670円</td></tr></tbody>
-</table></div>
-          <p>MPTの表示料金は15％の通信税を含みます。<a href="https://mpt.com.mm/en/data-carry-plus/" target="_blank" rel="noopener noreferrer">MPT Data Carry Plus公式料金</a>。</p>
-          <h3 class="h4">U9・Mytelと通信エリア</h3>
-          <p>U9やMytelにも通常の携帯サービスがありますが、外国人が購入する旅行者向け商品について最新の料金・購入条件を十分に確認できていないため、同じ条件の価格表には含めていません。地方・工業団地などへ出張する場合は、現地の取引先に利用予定地域の回線状況を確認しておくのが確実です。全国平均の速度やカバー率だけでは、個別の地点での利用可否は判断できません。</p>
+          <p>ミャンマーには、主に4つの携帯電話会社があります。</p>
+          <ul>
+            <li>MPT</li>
+            <li>ATOM（旧Telenor）</li>
+            <li>U9（旧Ooredoo）</li>
+            <li>Mytel</li>
+          </ul>
+          <p>このうち、外国人旅行者向けの商品を公式に確認できるのが、MPTとATOMです。</p>
+          <h3 class="h4">ATOM｜現地購入で通信費用を抑えたい人に</h3>
+          <p>2026年9月20日にヤンゴン国際空港のATOM店舗で撮影された料金表では、以下のプランが販売されていました。</p>
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">データ容量・内容</th><th scope="col">有効期間</th><th scope="col">販売価格</th></tr></thead>
+            <tbody><tr><th scope="row">21.6GB</th><td>30日</td><td>35,000MMK（約1,540円）</td></tr>
+            <tr><th scope="row">20GB＋残高5,000MMK</th><td>30日</td><td>35,000MMK（約1,540円）</td></tr>
+            <tr><th scope="row">34GB＋通話100分</th><td>30日</td><td>45,000MMK（約1,980円）</td></tr>
+            <tr><th scope="row">44GB＋通話100分</th><td>30日</td><td>55,000MMK（約2,420円）</td></tr></tbody>
+          </table></div>
+          <p>21.6GBと20GBのセットは、SIM本体代と開通税を含んだ料金です。</p>
+          <p>34GB・44GBのStar SIMについては、開通税が含まれているか確認できていません。</p>
+          <p><a href="https://ejesim.com/wp-content/uploads/2026/11/atom-sim-price-yangon-airport-16x9-1.webp" target="_blank" rel="noopener noreferrer">ヤンゴン国際空港のATOM店舗の料金表写真</a></p>
+          <p>※2026年9月の店舗掲示価格であり、現在の販売価格・在庫は店舗でご確認ください。</p>
+          <h4 class="h5">外国人旅行者専用のATOM Tourist SIM</h4>
+          <p>ATOMの公式サイトでは、別途、外国人旅行者向けのTourist SIMが紹介されています。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+            <tbody><tr><th scope="row">データ容量</th><td>20GB</td></tr>
+            <tr><th scope="row">有効期間</th><td>30日間</td></tr>
+            <tr><th scope="row">国内通話</th><td>250分</td></tr>
+            <tr><th scope="row">SMS</th><td>100通</td></tr>
+            <tr><th scope="row">利用残高</th><td>7,500MMK（約330円相当）</td></tr>
+            <tr><th scope="row">販売価格</th><td>公式サイトに記載なし</td></tr></tbody>
+          </table></div>
+          <p>空港で販売されていた20GBのセットとは付属するサービスが異なるため、同じ価格の商品とは限りません。</p>
+          <p><a href="https://www.atom.com.mm/en/personal/TouristSIM" target="_blank" rel="noopener noreferrer">ATOM Tourist SIM公式サイト</a></p>
+          <h4 class="h5" id="esim">ATOMの一般プリペイドSIM・eSIM</h4>
+          <p>ATOMでは外国人でも、パスポートを提示することで、旅行者専用プランではない一般プリペイドSIMを購入できます。</p>
+          <p>物理SIMの初期費用は以下の通りです。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">項目</th><th scope="col">料金</th></tr></thead>
+            <tbody><tr><th scope="row">SIM本体</th><td>1,500MMK（約66円）</td></tr>
+            <tr><th scope="row">開通税</th><td>20,000MMK（約880円）</td></tr>
+            <tr><th scope="row">合計</th><td><strong>21,500MMK（約946円）</strong></td></tr></tbody>
+          </table></div>
+          <p>ここに、必要なデータパッケージの料金が加わります。</p>
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">データ容量</th><th scope="col">データ料金</th><th scope="col">SIM・開通税込み総額の目安</th></tr></thead>
+            <tbody><tr><th scope="row">1,052MB</th><td>3,999MMK</td><td>25,499MMK（約1,120円）</td></tr>
+            <tr><th scope="row">2,155MB</th><td>7,999MMK</td><td>29,499MMK（約1,300円）</td></tr>
+            <tr><th scope="row">2,702MB</th><td>9,999MMK</td><td>31,499MMK（約1,390円）</td></tr></tbody>
+          </table></div>
+          <p>少量のデータしか使わない人には、一般プリペイドSIMも選択肢になります。</p>
+          <p>しかし、約1,540円で21.6GBの空港販売セットが購入できるのであれば、大容量のセットの方がお得です。</p>
+          <p>また、<strong>ATOMの一般プリペイド回線は、外国人でもパスポートを提示してeSIMを新規契約できます。</strong></p>
+          <p>既存の物理SIMからeSIMへ変更する場合は5,000MMK（約220円）です。新規eSIMの発行総額と旅行者専用プランのeSIM対応については、店舗でご確認ください。</p>
+          <ul>
+            <li><a href="https://www.atom.com.mm/en/personal/prepaid-sims" target="_blank" rel="noopener noreferrer">ATOM一般プリペイドSIM</a></li>
+            <li><a href="https://www.atom.com.mm/en/personal/offer/shalsuboo" target="_blank" rel="noopener noreferrer">ATOMデータパッケージ</a></li>
+            <li><a href="https://www.atom.com.mm/en/personal/eSIM" target="_blank" rel="noopener noreferrer">ATOM eSIM</a></li>
+          </ul>
+          <h3 class="h4">MPT｜国内通話も利用できる旅行者向けSIM</h3>
+          <p>MPTでは、外国人旅行者向けに3種類のTourist SIMを提供しています。</p>
+          <p>いずれも有効期間は30日間で、データ通信に加えて国内通話やSMSも利用できます。</p>
+          <p class="table-scroll-note">※表は横にスクロールできます。</p> 
+          <div class="data-table-wrap"><table class="data-table wide">
+            <thead><tr><th scope="col">プラン</th><th scope="col">データ容量</th><th scope="col">MPT同士の通話</th><th scope="col">公式掲載価格</th></tr></thead>
+            <tbody><tr><th scope="row">Light</th><td>2GB</td><td>30分</td><td>29,999MMK（約1,320円）</td></tr>
+            <tr><th scope="row">Standard</th><td>7GB</td><td>90分</td><td>49,999MMK（約2,200円）</td></tr>
+            <tr><th scope="row">Premium</th><td>20GB</td><td>200分</td><td>99,999MMK（約4,400円）</td></tr></tbody>
+          </table></div>
+          <p>MPTの公式サイトでは、上記の料金とは別の項目に、20,000MMK（約880円）の開通税が記載されています。</p>
+          <p>この税金が掲載価格に含まれているかは明記されていません。</p>
+          <p>開通税を別途支払う場合、Lightは約2,200円、Standardは約3,080円、Premiumは約5,280円になります。</p>
+          <p>購入時に、SIM本体代や税金を含めた最終支払額をご確認ください。</p>
+          <h4 class="h5">MPTのTourist SIMはeSIMでも購入できる？</h4>
+          <p>ヤンゴン国際空港では、2026年9月にMPTのTourist eSIMの看板が確認されています。</p>
+          <p>ただし、上記のTourist SIMと同じ料金・条件でeSIMを購入できるかは確認できていません。</p>
+          <p><a href="https://ejesim.com/wp-content/uploads/2026/11/mpt-tourist-esim-yangon-airport-16x9-1.webp" target="_blank" rel="noopener noreferrer">MPT Tourist eSIMの空港店舗写真</a></p>
+          <p><a href="https://mpt.com.mm/en/mpt-tourist-sim/" target="_blank" rel="noopener noreferrer">MPT Tourist SIM公式サイト</a></p>
+          <h4 class="h5">MPTの追加データ料金</h4>
+          <p>MPTでは、対象となる一般プリペイド回線に、以下のデータパッケージを追加できます。</p>
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">データ容量</th><th scope="col">有効期間</th><th scope="col">料金</th></tr></thead>
+            <tbody><tr><th scope="row">500MB</th><td>30日</td><td>1,899MMK（約80円）</td></tr>
+            <tr><th scope="row">1GB</th><td>30日</td><td>3,889MMK（約170円）</td></tr>
+            <tr><th scope="row">2GB</th><td>30日</td><td>7,579MMK（約330円）</td></tr>
+            <tr><th scope="row">5GB</th><td>30日</td><td>18,949MMK（約830円）</td></tr>
+            <tr><th scope="row">10GB</th><td>30日</td><td>37,889MMK（約1,670円）</td></tr></tbody>
+          </table></div>
+          <p>これらはSIM本体や開通税を含まない、追加データのみの料金です。外国人旅行者が一般向けSIMを新規契約する場合の総額とは区別してください。</p>
+          <p><a href="https://mpt.com.mm/en/data-carry-plus/" target="_blank" rel="noopener noreferrer">MPT Data Carry Plus公式サイト</a></p>
+          <h3 class="h4">U9・Mytelについて</h3>
+          <p>U9とMytelにもSIM・eSIMサービスがあります。</p>
+          <p>ただし、外国人旅行者向けの購入条件と料金を十分に確認できなかったため、今回の現地購入プランの料金比較からは除外しています。</p>
+          <p>ヤンゴン以外の地域や地方の工業団地へ出張する場合は、現地の取引先に、どの通信会社が安定して利用できるかを確認しておくとよいでしょう。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="seven-days">
         <div class="container container-narrow article-body">
-          <h2 class="h3">4．結局、7日出張ならどれを選ぶ？</h2>
-          <p>7日間の出張でも、現地では30日有効のセットが安い場合があります。容量が余っても、支払総額で比較することが大切です。</p>
-          <p class="table-scroll-note">※表は横にスクロールできます。</p>
-<div class="data-table-wrap"><table class="data-table wide">
-<thead><tr><th scope="col">利用量の目安</th><th scope="col">日本で事前購入する場合</th><th scope="col">現地で購入する場合</th></tr></thead>
-<tbody><tr><th scope="row">1GB程度</th><td>Roamify 1GB・7日 約820円</td><td class="price-yen">ATOM一般SIM＋1,052MB 約1,120円（試算）</td></tr>
-<tr><th scope="row">3～5GB</th><td>Roamify 3GB・15日 約1,460円／5GB・7日 約1,940円</td><td class="price-yen">ATOM空港掲示21.6GB・30日 約1,540円</td></tr>
-<tr><th scope="row">10～20GB</th><td>Roamify 10GB・30日 約2,920円／20GB・30日 約3,400円</td><td class="price-yen">ATOM空港掲示21.6GB・30日 約1,540円</td></tr>
-<tr><th scope="row">20GB超</th><td>Roamify 50GB・30日 約4,540円／Holafly 7日無制限 4,790円</td><td class="price-yen">ATOM Star SIM 34GB・30日 約1,980円（税包含未確認）</td></tr></tbody>
-</table></div>
-          <p>価格は例示です。空港の価格は9月の掲示実績で、現在の入手可否は確認が必要です。eSIMのみ対応する機種は、物理SIMを挿入できないことにも注意してください。</p>
-          <h3 class="h4">日本の携帯電話を海外ローミングで使う場合</h3>
-          <p>SIMの入れ替えが不要ですが、ミャンマーでは海外ローミングの利用が不安定なため、主な通信手段として依存することはおすすめできません。</p>
-          <p>NTTドコモは<a href="https://www.docomo.ne.jp/service/world/roaming/area/view.html?country=4140000&amp;terminal_id=10749&amp;terminal_series_id=10026" target="_blank" rel="noopener noreferrer">ミャンマー向け料金案内</a>で、ローミング全般が利用しづらい状況であると告知しています。「世界そのままギガ」の国・地域限定割7日間は5,280円ですが、契約・機種別の利用条件を確認してください。</p>
-          <p>auの<a href="https://www.au.com/mobile/service/global/au-world-service/kaigai-hodai/" target="_blank" rel="noopener noreferrer">海外放題</a>はミャンマーを現在利用できない地域と案内しています。ソフトバンク・楽天モバイルなどを利用する場合も、<a href="https://www.softbank.jp/mobile/service/global/overseas/carrier-list/" target="_blank" rel="noopener noreferrer">ソフトバンクの対象国一覧</a>・<a href="https://network.mobile.rakuten.co.jp/support/international-roaming/area/" target="_blank" rel="noopener noreferrer">楽天モバイルの対応エリア</a>で契約中のプラン・機種の対応を確認してください。</p>
+          <h2 class="h3">4．結局、7日間の出張ならどれを選ぶ？</h2>
+          <p>ミャンマーでは、7日間程度の滞在でも、現地で販売されている30日間有効のSIMを購入する方が安く済む場合があります。</p>
+          <p>日本で事前購入するeSIMと、現地で購入するATOMのSIMを比較してみましょう。</p>
+          <div class="data-table-wrap"><table class="data-table">
+            <thead><tr><th scope="col">必要なデータ容量</th><th scope="col">日本で事前購入</th><th scope="col">現地購入</th></tr></thead>
+            <tbody><tr><th scope="row">1GB程度</th><td>Roamify 約820円</td><td>ATOM 約1,120円</td></tr>
+            <tr><th scope="row">3GB程度</th><td>Roamify 約1,460円</td><td>ATOM 約1,540円</td></tr>
+            <tr><th scope="row">5GB程度</th><td>Roamify 約1,940円</td><td>ATOM 約1,540円</td></tr>
+            <tr><th scope="row">10GB程度</th><td>Roamify 約2,920円</td><td>ATOM 約1,540円</td></tr>
+            <tr><th scope="row">20GB程度</th><td>Roamify 約3,400円</td><td>ATOM 約1,540円</td></tr></tbody>
+          </table></div>
+          <p>※ATOMの大容量プランは、21.6GB・30日間の空港掲示価格を使用しています。少容量プランは一般SIMを新規購入する場合の試算です。</p>
+          <p>あまりデータを使用しないのであれば、日本でeSIMを事前購入する方法でも、十分に通信費用を抑えられます。</p>
+          <p>一方、5GB以上使用する予定であれば、空港で現地SIMを購入する方が安くなる可能性があります。</p>
+          <h3 class="h4" id="roaming">日本の携帯電話をそのまま使う場合</h3>
+          <p>日本の携帯電話会社が提供する海外ローミングも、一つの選択肢です。</p>
+          <p>しかし、ミャンマーでは海外ローミングが不安定なため、注意が必要です。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">通信会社</th><th scope="col">ミャンマーでの利用状況</th></tr></thead>
+            <tbody><tr><th scope="row"><a href="https://www.docomo.ne.jp/service/world/roaming/area/view.html?country=4140000&amp;terminal_id=10749&amp;terminal_series_id=10026" target="_blank" rel="noopener noreferrer">NTTドコモ</a></th><td>世界そのままギガ・7日間5,280円。ローミング全般が利用しづらい状況と告知</td></tr>
+            <tr><th scope="row"><a href="https://www.au.com/mobile/service/global/au-world-service/kaigai-hodai/" target="_blank" rel="noopener noreferrer">au</a></th><td>海外放題は現在利用不可</td></tr>
+            <tr><th scope="row"><a href="https://www.softbank.jp/mobile/service/global/overseas/carrier-list/" target="_blank" rel="noopener noreferrer">ソフトバンク</a></th><td>契約プラン・対応機種別に確認が必要</td></tr>
+            <tr><th scope="row"><a href="https://network.mobile.rakuten.co.jp/support/international-roaming/area/" target="_blank" rel="noopener noreferrer">楽天モバイル</a></th><td>対応エリア・機種別に確認が必要</td></tr></tbody>
+          </table></div>
+          <p>ミャンマーでは、日本の携帯電話の海外ローミングだけに頼ることはおすすめできません。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="activation-tax">
         <div class="container container-narrow article-body">
-          <h2 class="h3">5．現地で新しいSIMを購入すると20,000MMKの税金がかかる</h2>
-          <p>ミャンマーでは新規SIMを取得・開通する際に一度だけ20,000MMKの商業税が課されます。2026年度の税制資料でも継続が確認されています。</p>
-          <div class="price-highlight"><div class="price-highlight-grid"><div class="price-highlight-item"><strong>20,000 MMK</strong><span>新規SIM開通税</span></div><div class="price-highlight-item"><strong>約880円</strong><span>日本円目安</span></div></div></div>
-          <p>データパックには別に15％の通信税がありますが、ATOM・MPTの上記一般向けデータパックは税込み価格です。現地新規SIMの税額を店頭セットの価格に重ねて加算しないよう、SIM本体、データパック、税を含む総額を確認してください。日本で購入する旅行用eSIMの掲示価格にも、この税を機械的に追加する必要はありません。</p>
-          <p>出典：<a href="https://vdb-loi.com/wp-content/uploads/2026/05/Myanmar-Tax-Booklet_2026-2027-2.pdf" target="_blank" rel="noopener noreferrer">2026–2027年度ミャンマー税制資料（VDB Loi）</a>、<a href="https://www.atom.com.mm/en/personal/prepaid-sims" target="_blank" rel="noopener noreferrer">ATOMのプリペイドSIM料金・FAQ</a>。</p>
+          <h2 class="h3">5．ミャンマーではSIMの開通時に約880円の税金がかかる</h2>
+          <p>ミャンマーでSIMを新規契約する際には、20,000MMK（約880円）の開通税がかかります。</p>
+          <p>これは最初の開通時にかかる税金で、データパッケージを追加購入するたびに支払うものではありません。</p>
+          <p>データ通信サービスには別途15％の商業税が課されますが、この記事で紹介したATOM・MPTの一般向けデータパッケージは、その税金を含んだ料金です。</p>
+          <p>SIMの料金を比較するときは、データ料金だけでなく、<strong>SIM本体代・開通税を含めた支払総額</strong>で判断しましょう。</p>
+          <p>店舗で販売されているセット商品には、開通税が含まれている場合もあります。</p>
+          <p>参考：<a href="https://vdb-loi.com/wp-content/uploads/2026/05/Myanmar-Tax-Booklet_2026-2027-2.pdf" target="_blank" rel="noopener noreferrer">2026–2027年度ミャンマー税制資料（VDB Loi）</a></p>
         </div>
       </section>
 
       <section class="section article-content-section" id="buying">
         <div class="container container-narrow article-body">
           <h2 class="h3">6．SIM・eSIMはどこで買う？</h2>
-          <h3 class="h4">日本で事前購入する場合</h3>
-          <p>第2章の各販売ページから購入し、出発前にeSIMをインストールします。端末のSIMロック、開始日、購入時の返金条件を確認してください。</p>
-          <h3 class="h4">ヤンゴン国際空港で購入する場合</h3>
-          <p>到着後の空港にMPT・ATOMの販売店舗が確認されています。パスポートとビザを用意し、最終支払額、データ容量、有効期間、電話番号、SIMかeSIMかを確認してください。登録・開通と実際に通信できることを店員と確認してから店舗を離れましょう。深夜到着などの場合は営業時間・在庫を事前に確認してください。</p>
-          <h3 class="h4">市内で購入する場合</h3>
-          <p>MPT・ATOMなどの公式ショップや正規取扱店で購入できます。すでに他人の名義で登録されたSIMは避け、本人名義で契約してください。既存SIMへのチャージは通信会社のアプリ、正規店舗などを利用できます。</p>
+          <h3 class="h4">ヤンゴン国際空港</h3>
+          <p>ヤンゴン国際空港には、MPTやATOMのSIM販売店舗があります。</p>
+          <p>空港で購入するメリットは、ホテルへ移動する前に通信環境を確保できることです。</p>
+          <p>購入時に、次の項目を確認しておきましょう。</p>
+          <ul>
+            <li>データ容量と利用期間</li>
+            <li>SIM本体・開通税を含んだ支払総額</li>
+            <li>SIM・eSIMの対応</li>
+            <li>電話番号の有無</li>
+          </ul>
+          <p>その場でSIMの登録と開通を行い、実際にインターネットへ接続できることを確認してから店舗を離れると安心です。</p>
+          <h3 class="h4">市内の通信会社の店舗</h3>
+          <p>MPTやATOMの公式店舗でも、SIM・eSIMを購入できます。</p>
+          <p>空港で購入できなかった場合や、一般プリペイドSIMを契約したい場合は、市内の公式店舗を利用するとよいでしょう。</p>
+          <p>データ容量が不足した場合は、通信会社のアプリや店舗などで追加購入することもできます。</p>
         </div>
       </section>
 
       <section class="section article-content-section" id="registration">
         <div class="container container-narrow article-body">
-          <h2 class="h3">7．外国人旅行者が現地SIMを購入する際の必要書類</h2>
-          <p>現地通信会社の回線を契約するときは、本人確認・SIM登録が必要です。これは物理SIMに限らず、現地通信会社のeSIMも該当します。</p>
-          
-<div class="data-table-wrap"><table class="data-table">
-<thead><tr><th scope="col">通信会社・商品</th><th scope="col">確認できた必要書類・条件</th></tr></thead>
-<tbody><tr><th scope="row">ATOM Tourist SIM</th><td>外国のパスポート、有効なビザ。</td></tr>
-<tr><th scope="row">ATOM 一般プリペイドSIM・eSIM</th><td>外国人はパスポート。公式店舗で登録・購入。</td></tr>
-<tr><th scope="row">MPT Tourist SIM</th><td><a href="https://mpt.com.mm/en/sim-register/" target="_blank" rel="noopener noreferrer">MPT一般登録</a>では外国人のパスポートが認められる。商品固有の追加書類・ビザ条件は店舗で確認。</td></tr></tbody>
-</table></div>
-          <p>ATOMは公式利用案内で、パスポートで登録後に初回発信して利用開始する手順を案内しています。<a href="https://www.atom.com.mm/en/personal/help/faq-details/1" target="_blank" rel="noopener noreferrer">ATOM旅行者向けFAQ</a>、<a href="https://www.atom.com.mm/en/personal/simregistration" target="_blank" rel="noopener noreferrer">ATOM SIM登録条件</a>。</p>
-          <p>現地契約の本人登録と海外旅行用eSIMの購入条件は異なります。旅行用eSIMを購入する場合は販売元の条件を確認し、現地電話番号を含む商品では契約者名義も確認してください。</p>
+          <h2 class="h3">7．外国人が現地SIMを購入する際に必要なもの</h2>
+          <p>現地通信会社のSIM・eSIMを契約する場合は、本人確認が必要です。</p>
+          <p>ATOMの外国人旅行者向けTourist SIMでは、パスポートと有効なビザが必要と案内されています。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">通信会社・商品</th><th scope="col">必要書類</th></tr></thead>
+            <tbody><tr><th scope="row">ATOM Tourist SIM</th><td>パスポート・有効なビザ</td></tr>
+            <tr><th scope="row">ATOM 一般SIM・eSIM</th><td>パスポート</td></tr>
+            <tr><th scope="row">MPT Tourist SIM</th><td>パスポート。追加書類の要否は店舗で確認</td></tr></tbody>
+          </table></div>
+          <p>外国人旅行者向けの商品であっても、他人の名義で登録されたSIMではなく、本人名義で契約しましょう。</p>
+          <p>参考：<a href="https://www.atom.com.mm/en/personal/help/faq-details/1" target="_blank" rel="noopener noreferrer">ATOM公式FAQ</a>／<a href="https://mpt.com.mm/en/sim-register/" target="_blank" rel="noopener noreferrer">MPT SIM登録案内</a></p>
         </div>
       </section>
 
       <section class="section article-content-section" id="ceir">
         <div class="container container-narrow article-body">
-          <h2 class="h3">8．海外から持ち込んだスマホの端末登録（CEIR）と30日ルール</h2>
-          <p>2026年3月から導入された携帯端末をIMEIで管理するCEIR制度では、4月1日から未登録端末の利用に以下の条件が適用されています。許可リスト未登録の端末は、現地の携帯ネットワークへの初回接続から30日間の一時利用が認められると公表されました。継続利用には登録・必要な納税等が必要です。</p>
-          <p>さらに2026年7月14日の公式通知では、ヤンゴン、ネーピードー、マンダレーの国際空港へ到着する旅客がCEIR未登録の携帯電話を持ち込む場合、税関でPassenger Declaration Form（PD Form）にIMEIを記入して申告するよう求めています。対象は使用中の携帯を含め、旅客1人につき最大2台までとされています。</p>
-          <p>通知では、CEIR登録申請書、パスポートの写し（顔写真・入国印のページ）、搭乗券等を用意し、CEIRの窓口で手続きを行うことが示されています。7月の通知に基づく登録・納税期限はPD Formの提出から30日以内です。初回接続の猶予とは起算点が異なるため、短期滞在でも申告が不要とは判断しないでください。</p>
-          <p>短期の外国人旅行者への具体的な納税の扱い、再訪時の猶予のリセット、海外ローミング型eSIMの適用範囲は確認できていません。出発前に端末のIMEIと登録状況を確認し、空港税関やCEIR窓口に相談してください。端末関連の費用はこの記事のSIM料金には含めていません。</p>
-          <p>出典：<a href="https://www.moi.gov.mm/moi%3Aeng/news/20444" target="_blank" rel="noopener noreferrer">ミャンマー政府のCEIR導入通知</a>、<a href="https://www.moi.gov.mm/nlm/14-july-2026" target="_blank" rel="noopener noreferrer">2026年7月14日付の政府公表資料</a>、<a href="https://mm.china-embassy.gov.cn/eng/lsfw/zytz/202607/t20260721_11988732.htm" target="_blank" rel="noopener noreferrer">7月21日付の在ミャンマー中国大使館の注意喚起</a>。登録状況確認：<a href="https://www.ceir.gov.mm/" target="_blank" rel="noopener noreferrer">CEIR公式ポータル</a>。</p>
+          <h2 class="h3">8．2026年から始まったスマートフォンの端末登録制度</h2>
+          <p>ミャンマーでは2026年から、CEIRと呼ばれる携帯電話端末の登録制度が導入されています。</p>
+          <p>この制度では、スマートフォン固有の識別番号（IMEI）を登録します。</p>
+          <p>2026年4月からは、未登録のスマートフォンを現地の携帯電話回線に接続した場合、初回接続から30日間の一時利用期間が認められています。</p>
+          <h3 class="h4">短期出張でも注意が必要</h3>
+          <p>2026年7月には、さらに国際空港での申告に関する新しい通知が出されました。</p>
+          <p>ヤンゴン、ネーピードー、マンダレーの国際空港から入国する際、CEIRに登録されていないスマートフォンについて、税関での申告が求められています。</p>
+          <p>申告後30日以内に登録・必要な納税を行うことが通知されているため、30日以内の短期出張なら手続きが一切不要とは判断できません。</p>
+          <p>外国人短期滞在者への具体的な納税の扱いや、海外ローミング型eSIMの適用範囲については、渡航前にCEIRまたは空港税関に確認することをおすすめします。</p>
+          <ul>
+            <li><a href="https://www.ceir.gov.mm/" target="_blank" rel="noopener noreferrer">CEIR公式サイト・端末登録状況の確認</a></li>
+            <li><a href="https://www.moi.gov.mm/moi%3Aeng/news/20444" target="_blank" rel="noopener noreferrer">ミャンマー政府のCEIR導入通知</a></li>
+            <li><a href="https://www.moi.gov.mm/nlm/14-july-2026" target="_blank" rel="noopener noreferrer">2026年7月14日付の政府公表資料</a></li>
+          </ul>
         </div>
       </section>
 
       <section class="section article-content-section" id="shutdowns">
         <div class="container container-narrow article-body">
-          <h2 class="h3">9．インターネットが突然使えなくなる可能性もある</h2>
-          <p>英国政府の渡航情報では、都市部では携帯通信・Wi-Fiが利用できる一方、当局によるインターネットの遮断やFacebook・WhatsAppなどのアクセス制限、外国SIMカードの接続不安定が指摘されています。</p>
-          <p>旅行用eSIMでも現地ネットワークを利用するため、通信遮断を回避できるとは限りません。出張では取引先の連絡先、宿泊先の住所、地図、航空券をオフラインで保存し、通信不能時の連絡・集合方法も事前に決めておきましょう。</p>
-          <p>出典：<a href="https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security" target="_blank" rel="noopener noreferrer">英国政府のミャンマー渡航情報（Mobile phones and internet）</a>。</p>
-        </div>
-      </section>
-
-      <section class="section article-content-section" id="esim">
-        <div class="container container-narrow article-body">
-          <h2 class="h3">10．MPT・ATOMのTourist SIMはeSIMでも契約できる？</h2>
-          <p>通常の携帯電話サービスではMPT・ATOMともeSIMを提供しています。旅行者専用の商品は、通常のeSIMとは契約条件が異なる可能性があります。</p>
-          
-<div class="data-table-wrap"><table class="data-table">
-<thead><tr><th scope="col">通信会社</th><th scope="col">旅行者向けの確認状況</th></tr></thead>
-<tbody><tr><th scope="row">MPT</th><td>物理SIMを確認。2026年9月20日のヤンゴン国際空港でTourist eSIMの看板も確認。同一プランの料金・容量は未確認。</td></tr>
-<tr><th scope="row">ATOM</th><td>物理SIMを確認。一般eSIMは外国人もパスポートで新規契約可能と公式に案内。空港プラン・公式Tourist SIMと同じ条件のeSIM新規契約は未確認。</td></tr></tbody>
-</table></div>
-          <p>MPTの<a href="https://mpt.com.mm/en/e-sim-en/" target="_blank" rel="noopener noreferrer">通常eSIM案内</a>、<a href="https://ejesim.com/blog/myanmar-sim-card-for-tourists/" target="_blank" rel="noopener noreferrer">空港の現地調査記事</a>（<a href="https://ejesim.com/wp-content/uploads/2026/11/mpt-tourist-esim-yangon-airport-16x9-1.webp" target="_blank" rel="noopener noreferrer">MPT Tourist eSIM看板の写真</a>）を参照してください。</p>
-          <p>eSIM専用のスマートフォンの場合、現地購入ならATOMの一般eSIMが候補になります。データプランの条件や店頭での総額を確認してください。事前購入を希望する場合は、第2章の旅行用eSIMを比較してください。</p>
+          <h2 class="h3">9．ミャンマーではインターネットが使えなくなることもある</h2>
+          <p>ミャンマーでは、都市部で通常のモバイル通信やWi-Fiを利用できても、一時的にインターネット接続が遮断されることがあります。</p>
+          <p>また、FacebookやWhatsAppなど、一部のサービスへのアクセスも制限されています。</p>
+          <p>日本で購入した旅行用eSIMを使用する場合も、接続先は現地の通信ネットワークです。そのため、旅行用eSIMを使えば通信規制を必ず回避できるというわけではありません。</p>
+          <p>海外出張では、取引先の連絡先、ホテルの住所、地図、航空券などを、インターネットに接続しなくても確認できる状態にしておくと安心です。</p>
+          <p><a href="https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security" target="_blank" rel="noopener noreferrer">英国政府のミャンマー渡航情報</a></p>
         </div>
       </section>
 
       <section class="section article-content-section" id="recommendation">
         <div class="container container-narrow article-body">
-          <h2 class="h3">11．結局、ミャンマーではどれを選ぶ？</h2>
-          
-<div class="data-table-wrap"><table class="data-table">
-<thead><tr><th scope="col">目的</th><th scope="col">比較したい候補</th></tr></thead>
-<tbody><tr><th scope="row">短期間・少容量で、日本で準備</th><td class="price-yen">Roamify 1GB・7日 約820円／3GB・15日 約1,460円</td></tr>
-<tr><th scope="row">現地購入で大容量を安く利用</th><td class="price-yen">ATOM 空港掲示21.6GB・30日 約1,540円（過去の掲示実績）</td></tr>
-<tr><th scope="row">日本で大容量を事前購入</th><td class="price-yen">Roamify 20GB・30日 約3,400円／50GB・30日 約4,540円</td></tr>
-<tr><th scope="row">現地電話番号が必要</th><td>MPT・ATOMの現地SIM。ByteSIMは本人登録・名義条件を確認したうえで検討</td></tr>
-<tr><th scope="row">データ容量を気にしたくない</th><td>Holaflyの無制限プラン（テザリング・通信条件に注意）</td></tr></tbody>
-</table></div>
-          <p>価格だけで選ぶなら、ATOMの空港セットは有力な候補です。一方、日本での事前購入ならRoamifyの掲載価格が比較的安く、空港での購入時間を減らせます。現地での接続は保証されないため、端末対応、本人確認、CEIRの申告・登録、通信規制を含めて判断してください。</p>
-          <div class="article-note"><p>調査日：2026年12月28日。空港掲示は2026年9月20日撮影の第三者資料、オンライン料金は各販売元の掲載情報を使用しています。Holaflyの料金は過去の公式掲載情報です。購入・現地接続の実地試験は行っていません。</p><p>日本円換算は<a href="https://forex.cbm.gov.mm/index.php/fxrate" target="_blank" rel="noopener noreferrer">ミャンマー中央銀行の2026年12月10日公表市場取引レート</a>（100円＝2,272.73 MMK）をもとに1 MMK＝0.044円、米ドルは比較用に1 USD＝162円としています。公式基準レートや実際の現金両替・決済レートとは異なります。料金、税制、端末登録制度、回線の状況は変更される場合があります。</p></div>
+          <h2 class="h3">10．結局、ミャンマーではどれを選ぶ？</h2>
+          <p>ミャンマーで使用するSIM・eSIMは、データ容量と購入方法を基準に選ぶとよいでしょう。</p>
+          <div class="data-table-wrap"><table class="data-table medium">
+            <thead><tr><th scope="col">重視したいこと</th><th scope="col">選択肢</th></tr></thead>
+            <tbody><tr><th scope="row">日本で準備を済ませたい</th><td>Roamifyなどの旅行用eSIM</td></tr>
+            <tr><th scope="row">現地で安く大容量を利用したい</th><td>ATOMの空港販売プラン</td></tr>
+            <tr><th scope="row">現地の電話番号が欲しい</th><td>ATOM・MPTの現地SIM</td></tr>
+            <tr><th scope="row">eSIMを現地で購入したい</th><td>ATOMの一般eSIM</td></tr>
+            <tr><th scope="row">データ容量を気にせず使いたい</th><td>Holaflyの無制限eSIM</td></tr></tbody>
+          </table></div>
+          <p>価格面では、ATOMの空港販売プランが魅力的です。一方、現地での購入手続きやSIMの入れ替えを省きたい場合には、日本で事前購入できるeSIMも十分に検討する価値があります。</p>
+          <p>ただし、ミャンマーでは通信規制や端末登録制度があるため、渡航前に最新の状況を確認しておきましょう。</p>
+          <div class="article-note">
+          <p>※料金・サービス情報は2026年12月28日時点の調査を基にしています。一部に過去の店舗掲示価格・公式掲載価格を含み、実際の購入・接続試験は行っていません。</p>
+          <p>日本円換算は、ミャンマー中央銀行の市場取引レートを参考に1MMK＝0.044円、米ドルは1ドル＝162円で計算しています。実際の両替・決済時の金額とは異なる場合があります。</p>
+          <p><a href="https://forex.cbm.gov.mm/index.php/fxrate" target="_blank" rel="noopener noreferrer">ミャンマー中央銀行・為替情報</a></p>
+          </div>
         </div>
       </section>
 
