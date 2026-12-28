@@ -64,6 +64,24 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+  
+    /* 記事冒頭の案内と目次 */
+    .article-page [id]{scroll-margin-top:calc(var(--addeva-header-height, 80px) + 16px);}
+    .intro-jump-links{margin:0 0 12px;padding-left:1.35em;}
+    .intro-jump-links li{margin:0 0 8px;}
+    .intro-jump-links a,.article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .intro-jump-links .intro-price{display:inline;font-weight:700;}
+    .intro-price-note{font-size:.84rem;color:#68717a;line-height:1.6;}
+    .article-toc{margin:18px 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:10px 0 0;padding-left:1.5em;}
+    .article-toc li{padding:3px 0;}
+    .article-body .quick-answer p{line-height:1.65;}
+    @media (max-width:767.98px){
+      .article-toc{padding:13px 14px;}
+      .intro-jump-links li{margin-bottom:7px;}
+      .intro-jump-links .intro-price{display:block;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -141,6 +159,33 @@
 
       <section class="section article-intro">
         <div class="container container-narrow article-body">
+          <p>東ティモールのSIM・eSIMを、購入方法や利用目的から比較します。</p>
+          <ul class="intro-jump-links" aria-label="東ティモールでの通信手段・選び方">
+            <li><a href="#prearrival-esim">日本で事前購入・設定するeSIM <strong class="intro-price">（7日・1GB・約1,110円の掲載例）</strong></a></li>
+            <li><a href="#timor-telecom">現地通信会社のSIM・eSIM <strong class="intro-price">（7日・5GB・プラン料金約160円／発行費・旅行者の契約条件は別途確認）</strong></a></li>
+            <li><a href="#telemor">地方への移動・無制限プラン <strong class="intro-price">（通信エリアと利用条件を確認）</strong></a></li>
+          </ul>
+          <p class="intro-price-note">※料金は記事内の掲載時点の目安です。購入条件や初回総額は各項目でご確認ください。</p>
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#data-usage">まず、何GBあればいい？</a></li>
+                <li><a href="#prearrival-esim">日本で事前購入できるeSIM</a></li>
+                <li><a href="#carrier">通信会社・サービスを比較</a></li>
+                <li><a href="#timor-telecom">Timor Telecom：7日・30日プラン</a></li>
+                <li><a href="#telemor">Telemor：地方・無制限プラン</a></li>
+                <li><a href="#telkomcel">Telkomcel</a></li>
+                <li><a href="#seven-days">7日出張で選ぶSIM</a></li>
+                <li><a href="#wifi">Wi-Fi：ディリと地方</a></li>
+                <li><a href="#buying">現地購入方法</a></li>
+                <li><a href="#registration">パスポートによるSIM契約</a></li>
+                <li><a href="#currency">米ドルでの支払い</a></li>
+                <li><a href="#recommendation">結局、どれを選ぶ？</a></li>
+              </ol>
+            </details>
+          </nav>
+
           <p>東ティモールで使うSIM・eSIMには、日本で購入・設定して到着後すぐ使える旅行用eSIMと、現地通信会社の店舗で直接契約するSIM・eSIMがあります。購入方法と契約条件が異なるため、両者を分けて比較します。</p>
           <p>Timor Telecomの<strong>7日・5GBはプラン料金US$1（約160円）</strong>、30日・20GBは<strong>プラン料金US$4（約630円）</strong>です。新規契約時にはSIM・eSIM発行費が別途必要になる場合があります。eSIMの公式発行費はUS$1のため、プランとの単純合計はそれぞれUS$2／US$5ですが、旅行者が同じ条件で新規契約できるかは未確認です。</p>
           <p>旅行用eSIMは現地店舗に立ち寄らずに準備できますが、現地通信会社との直接契約より割高な場合があります。比較する際は、到着時に使えるかどうかと、データ容量・初回総額を分けて確認しましょう。</p>
