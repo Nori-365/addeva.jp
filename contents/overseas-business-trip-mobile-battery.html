@@ -26,12 +26,31 @@
       .article-float-group::after{content:"";display:block;clear:both;}
     }
     @media(max-width:991.98px){
-      .article-intro .article-float-group{display:flex;flex-direction:column;}
-      .article-intro .article-float-figure{order:99;margin:.25rem 0 0;}
+      .article-basic .article-float-group{display:flex;flex-direction:column;}
+      .article-basic .article-float-figure{order:99;margin:.25rem 0 0;}
     }
     .battery-rule-list{margin:1rem 0 0;padding-left:1.35rem;}
     .battery-rule-list li{margin-bottom:.45rem;}
     .battery-rule-list li:last-child{margin-bottom:0;}
+    .battery-quick-table-wrap{margin:.9rem 0 .65rem;border:1px solid var(--line,#d9dee3);border-radius:10px;overflow:hidden;}
+    .battery-quick-table{width:100%;border-collapse:collapse;font-size:.97rem;line-height:1.55;}
+    .battery-quick-table th,.battery-quick-table td{padding:10px 12px;text-align:left;vertical-align:middle;}
+    .battery-quick-table thead th{background:#f1f3f5;color:#4e5862;}
+    .battery-quick-table tbody th{width:37%;background:#fafbfc;}
+    .battery-quick-table tr+tr>* {border-top:1px solid var(--line,#d9dee3);}
+    .battery-quick-table tbody tr:first-child>*{border-top:1px solid var(--line,#d9dee3);}
+    .battery-quick-table tr>*+*{border-left:1px solid var(--line,#d9dee3);}
+    .article-body .battery-intro-heading{margin:1.25rem 0 .55rem;}
+    .battery-quick-note{font-size:.88rem;line-height:1.55;color:#555e67;}
+    .battery-quick-list{margin:.5rem 0 .8rem;}
+    .battery-quick-list li{margin-bottom:.25rem;}
+    .article-toc{margin:20px 0 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:12px 0 0;padding-left:1.6em;}
+    .article-toc ol>li{padding:4px 0;}
+    .article-toc ul{margin:2px 0 2px;padding-left:1.25em;list-style-type:disc;font-size:.94em;}
+    .article-toc ul li{margin:4px 0;}
+    .article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
     .battery-note{margin:1rem 0 0;padding:14px 16px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;color:#555e67;font-size:.9rem;line-height:1.65;}
     .country-jump-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .45rem;margin:.55rem 0 .9rem;font-size:.95rem;line-height:1.7;}
     .country-jump-nav a{text-underline-offset:3px;white-space:nowrap;}
@@ -63,6 +82,11 @@
       .article-page .article-intro{padding:16px 0;}
       .article-page .article-content-section{padding:20px 0 28px;}
       .article-body{font-size:1rem;line-height:1.75;}
+      .battery-quick-table{font-size:.88rem;}
+      .battery-quick-table th,.battery-quick-table td{padding:8px 9px;}
+      .battery-quick-table tbody th{width:39%;overflow-wrap:anywhere;}
+      .article-toc{padding:13px 14px;}
+      .article-toc ol{padding-left:1.5em;}
       .country-jump-nav{font-size:.9rem;gap:.1rem .4rem;}
       .battery-table-wrap{overflow-x:visible;}
       .battery-table{font-size:.76rem;min-width:0;width:100%;table-layout:fixed;line-height:1.4;}
@@ -106,20 +130,69 @@
       </section>
 
       <section class="section article-intro">
-        <div class="container container-narrow article-body article-float-group">
-          <p>こんにちは。ADDEVAのNです。</p>
-          <figure class="article-float-figure float-right">
-            <img src="/assets/img/contents/overseas-business-trip-mobile-battery/1.jpg" alt="海外出張前にモバイルバッテリーを確認しながら荷造りするイメージ" class="img-fluid w-100 rounded-3 border" loading="eager">
-          </figure>
-          <p>今日は、飛行機にモバイルバッテリーを持ち込む際のルールについて調べてみました。国内線・国際線の基本ルールに加えて、渡航先の国や航空会社によって異なる点があります。</p>
-          <p>そこで今回は、日本の国内線・国際線で押さえておきたい基本ルールを確認したうえで、中国とASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）のモバイルバッテリー持ち込み規定を国別・航空会社別に比較します。</p>
-          <p>なお、目的は「シンプルに理解する」ことです。従いまして、各国で規定されている法律などが異なり、それらの詳細なご説明は省かせていただきます。</p>
+        <div class="container container-narrow article-body">
+          <p>飛行機にモバイルバッテリーを持ち込む場合は、<strong>容量・個数・保管方法</strong>の確認が必要です。まずは、お手持ちのモバイルバッテリーの容量を確認してください。</p>
+          <div class="battery-quick-table-wrap">
+            <table class="battery-quick-table" aria-label="モバイルバッテリーの容量別・機内持ち込みの目安">
+              <thead>
+                <tr><th scope="col">容量</th><th scope="col">機内持ち込みの目安</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">100Wh以下</th><td><strong class="status-ok">一般的に持ち込み可能</strong></td></tr>
+                <tr><th scope="row">100Wh超～160Wh以下</th><td><strong class="status-check">航空会社の規定を要確認</strong><br>承認が必要、または持ち込み不可の場合があります。</td></tr>
+                <tr><th scope="row">160Wh超</th><td><strong class="status-ng">持ち込み不可</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="battery-quick-note">※定格電圧3.7Vの場合、10,000mAhは約37Wh、20,000mAhは約74Whです。実際の容量は本体のWh表示を確認してください。100Wh以下でも、国・航空会社独自の制限（容量・個数・認証マークなど）があります。</p>
+
+          <h2 class="h4 battery-intro-heading">日本の国内線・国際線の基本ルール</h2>
+          <ul class="battery-rule-list battery-quick-list">
+            <li><strong>機内持ち込みのみ</strong>（預け荷物は不可）</li>
+            <li><strong>160Wh以下を1人2個まで</strong>（航空会社の規定も確認）</li>
+            <li><strong>機内での充電・給電は不可</strong></li>
+            <li>頭上の収納棚ではなく、手元に保管</li>
+            <li>ショート防止のため1個ずつ保護</li>
+          </ul>
+          <p class="battery-quick-note">出典：<a href="https://www.mlit.go.jp/report/press/content/001995959.pdf#page=2" target="_blank" rel="noopener noreferrer">国土交通省・モバイルバッテリーの持込みについて</a>（2026年4月24日適用）。</p>
+
+          <h2 class="h4 battery-intro-heading">国別・航空会社別の持ち込みルールを確認</h2>
+          <p>中国・ASEAN諸国の12カ国で、航空会社ごとの容量上限や承認・申告方法を比較しています。渡航先の国や利用する航空会社の規定をご確認ください。</p>
+          <nav class="country-jump-nav" aria-label="渡航先の国別ジャンプリンク">
+            <a href="#country-china">中国</a><span class="sep">/</span>
+            <a href="#country-vietnam">ベトナム</a><span class="sep">/</span>
+            <a href="#country-thailand">タイ</a><span class="sep">/</span>
+            <a href="#country-singapore">シンガポール</a><span class="sep">/</span>
+            <a href="#country-malaysia">マレーシア</a><span class="sep">/</span>
+            <a href="#country-philippines">フィリピン</a><span class="sep">/</span>
+            <a href="#country-brunei">ブルネイ</a><span class="sep">/</span>
+            <a href="#country-indonesia">インドネシア</a><span class="sep">/</span>
+            <a href="#country-cambodia">カンボジア</a><span class="sep">/</span>
+            <a href="#country-laos">ラオス</a><span class="sep">/</span>
+            <a href="#country-myanmar">ミャンマー</a><span class="sep">/</span>
+            <a href="#country-timor-leste">東ティモール</a>
+          </nav>
+          <p class="battery-quick-note">※各国・航空会社の掲載規定は2026年9月時点の調査結果です。搭乗前に利用する航空会社の最新規定もご確認ください。</p>
+
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#basic-rules">国内線・国際線の基本ルール</a></li>
+                <li><a href="#country-airline-rules">国別・航空会社別の持ち込み規定</a></li>
+                <li><a href="#summary">調査で分かった規制の違い</a></li>
+              </ol>
+            </details>
+          </nav>
         </div>
       </section>
 
-      <section class="section article-content-section" aria-labelledby="basic-rules">
-        <div class="container container-narrow article-body">
+      <section class="section article-content-section article-basic" aria-labelledby="basic-rules">
+        <div class="container container-narrow article-body article-float-group">
           <h2 class="h3" id="basic-rules">1．国内線・国際線で押さえておきたいモバイルバッテリーの基本ルール</h2>
+          <figure class="article-float-figure float-right">
+            <img src="/assets/img/contents/overseas-business-trip-mobile-battery/1.jpg" alt="海外出張前にモバイルバッテリーを確認しながら荷造りするイメージ" class="img-fluid w-100 rounded-3 border" loading="lazy">
+          </figure>
           <p>さて、日本では2026年4月24日から、国内線および日本を発着する国際線で、モバイルバッテリーの機内持ち込みルールが変更されました。<br>本記事では、そこからおさらいします。</p>
           <p>日本では、次のルールになっています。</p>
           <ul class="battery-rule-list">
