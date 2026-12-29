@@ -4,6 +4,10 @@
     footer.site-footer a.link-light{color:#eee!important}
     footer.site-footer a.link-light:hover,footer.site-footer a.link-light:focus{color:#fff!important;text-decoration:underline!important}
     footer.site-footer .text-white-50{color:#bbb!important}
+    /* Amazonリンクがあるページに限り参加表明を表示。非対応ブラウザでは規約表示を優先。 */
+    @supports selector(body:has(a)) {
+      body:not(:has(a[href^="https://www.amazon.co.jp/"], a[href^="https://amazon.co.jp/"], a[href^="https://amzn.to/"], a[href^="https://amzn.asia/"])) footer.site-footer .amazon-associate-disclosure{display:none}
+    }
     footer.site-footer a:focus-visible{outline:2px solid #fff;outline-offset:2px}
   </style>
   <div class="container container-narrow py-4">
@@ -17,7 +21,7 @@
         ｜ <a href="/quality-support.html" class="link-light text-decoration-none">品質・保証について</a> ｜
       </p>
       <p class="mb-0 small text-white-50">ご購入はAmazonにて承っております。</p>
-      <p class="mt-2 mb-0 small text-white-50">Amazonのアソシエイトとして、ADDEVAは適格販売により収入を得ています。</p>
+      <p class="mt-2 mb-0 small text-white-50 amazon-associate-disclosure">Amazonのアソシエイトとして、ADDEVAは適格販売により収入を得ています。</p>
     </nav>
 
     <p class="mt-2 text-center" style="color:#ddd">© <span id="y"></span> ADDEVA®</p>
