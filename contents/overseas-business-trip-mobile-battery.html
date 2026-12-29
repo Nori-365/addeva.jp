@@ -4,8 +4,8 @@
   <script>(async(d,u)=>{try{const r=await fetch(u,{cache:'no-cache'}),h=await r.text(),tpl=d.createElement('template');tpl.innerHTML=h;[...tpl.content.childNodes].forEach(n=>{if(n.tagName==='SCRIPT'){const s=d.createElement('script');[...n.attributes].forEach(a=>s.setAttribute(a.name,a.value));s.textContent=n.textContent;d.head.appendChild(s);}else{d.head.appendChild(n);}});}catch(e){console.error('head include failed:',u,e);}})(document,'/includes/head-common.html');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>飛行機のモバイルバッテリー持ち込み【2026年】国内線・国際線と中国・ASEAN諸国｜ADDEVA ベトナム駐在生活</title>
-  <meta name="description" content="飛行機のモバイルバッテリー持ち込み規定を中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）で比較。国内線・国際線のルールと、航空会社別の100Wh超～160Wh以下の可否、事前承認・申告方法を2026年9月時点で紹介。">
+  <title>飛行機のモバイルバッテリー持ち込み【2027年】国内線・国際線・航空会社別ルール｜ADDEVA</title>
+  <meta name="description" content="飛行機のモバイルバッテリー持ち込みは2027年1月からIATA新基準100Wh以下・2個まで。国内線・国際線の預け荷物・機内充電、10000mAh・20000mAhの容量換算、中国・ベトナム・タイなど12カ国の航空会社別規定を比較。">
   <link rel="canonical" href="https://addeva.jp/contents/overseas-business-trip-mobile-battery.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -26,73 +26,105 @@
       .article-float-group::after{content:"";display:block;clear:both;}
     }
     @media(max-width:991.98px){
-      .article-intro .article-float-group{display:flex;flex-direction:column;}
-      .article-intro .article-float-figure{order:99;margin:.25rem 0 0;}
+      .article-basic .article-float-group{display:flex;flex-direction:column;}
+      .article-basic .article-float-figure{order:99;margin:.25rem 0 0;}
     }
     .battery-rule-list{margin:1rem 0 0;padding-left:1.35rem;}
     .battery-rule-list li{margin-bottom:.45rem;}
     .battery-rule-list li:last-child{margin-bottom:0;}
+    .battery-quick-table-wrap{margin:.9rem 0 .65rem;border:1px solid var(--line,#d9dee3);border-radius:10px;overflow:hidden;}
+    .battery-quick-table{width:100%;border-collapse:collapse;font-size:.97rem;line-height:1.55;}
+    .battery-quick-table th,.battery-quick-table td{padding:10px 12px;text-align:left;vertical-align:middle;}
+    .battery-quick-table thead th{background:#f1f3f5;color:#4e5862;}
+    .battery-quick-table tbody th{width:37%;background:#fafbfc;}
+    .battery-quick-table tr+tr>* {border-top:1px solid var(--line,#d9dee3);}
+    .battery-quick-table tbody tr:first-child>*{border-top:1px solid var(--line,#d9dee3);}
+    .battery-quick-table tr>*+*{border-left:1px solid var(--line,#d9dee3);}
+    .article-body .battery-intro-heading{margin:1.25rem 0 .55rem;}
+    .battery-quick-note{font-size:.88rem;line-height:1.55;color:#555e67;}
+    .battery-quick-list{margin:.5rem 0 .8rem;}
+    .battery-quick-list li{margin-bottom:.25rem;}
+    .battery-basic-detail{clear:both;padding-top:.75rem;}
+    .battery-basic-detail h3{margin:1rem 0 .6rem;}
+    #japan-airlines,#battery-capacity{scroll-margin-top:calc(var(--addeva-header-height,64px) + env(safe-area-inset-top,0px) + 16px);}
+    .article-toc{margin:20px 0 0;padding:16px 18px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;}
+    .article-toc summary{font-weight:700;cursor:pointer;}
+    .article-toc ol{margin:12px 0 0;padding-left:1.6em;}
+    .article-toc ol>li{padding:4px 0;}
+    .article-toc ul{margin:2px 0 2px;padding-left:1.25em;list-style-type:disc;font-size:.94em;}
+    .article-toc ul li{margin:4px 0;}
+    .article-toc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
     .battery-note{margin:1rem 0 0;padding:14px 16px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:10px;color:#555e67;font-size:.9rem;line-height:1.65;}
     .country-jump-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .45rem;margin:.55rem 0 .9rem;font-size:.95rem;line-height:1.7;}
     .country-jump-nav a{text-underline-offset:3px;white-space:nowrap;}
     .country-jump-nav .sep{color:#8a929a;}
-    .battery-table-wrap{margin:1.25rem 0;overflow-x:auto;border:1px solid var(--line,#d9dee3);border-radius:10px;-webkit-overflow-scrolling:touch;}
-    .battery-table{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;font-size:.9rem;line-height:1.5;}
-    .battery-table .col-country{width:12%;}
-    .battery-table .col-airline{width:30%;}
-    .battery-table .col-status{width:14%;}
-    .battery-table .col-action{width:44%;}
-    .battery-table th,.battery-table td{padding:11px 10px;border-bottom:1px solid #e3e7eb;border-right:1px solid #e3e7eb;vertical-align:top;}
+    .battery-table-wrap{margin:1rem 0 1.25rem;overflow-x:auto;border:1px solid var(--line,#d9dee3);border-radius:10px;-webkit-overflow-scrolling:touch;}
+    .battery-table{width:100%;min-width:660px;border-collapse:separate;border-spacing:0;font-size:.94rem;line-height:1.6;}
+    .battery-table .col-airline{width:29%;}
+    .battery-table .col-status{width:16%;}
+    .battery-table .col-action{width:55%;}
+    .battery-table th,.battery-table td{padding:11px 12px;border-bottom:1px solid #e3e7eb;border-right:1px solid #e3e7eb;vertical-align:top;}
     .battery-table th:last-child,.battery-table td:last-child{border-right:0;}
-    .battery-table thead th{background:#f1f3f5;color:#4e5862;text-align:center;vertical-align:middle;white-space:nowrap;}
-    .battery-table .country{background:#f4f6f8;font-weight:700;vertical-align:middle;white-space:normal;}
-    .battery-table .country-rule{background:#fafbfc;font-weight:500;}
-    .battery-table .country-spacer{background:#fcfcfd;}
-    .battery-table .status{text-align:center;font-weight:700;white-space:nowrap;}
-    .battery-table .country-rule-row:not(:first-child)>*{border-top:2px solid #d7dce1;}
-    .battery-table tbody tr:last-child>*{border-bottom:0;}
-    .table-jump-cell{text-align:center;vertical-align:middle!important;}
-    .table-jump-cell a{display:inline-block;font-size:.78rem;line-height:1.25;white-space:nowrap;text-underline-offset:2px;}
+    .battery-table thead th{background:#f1f3f5;color:#4e5862;text-align:center;vertical-align:middle;white-space:normal;}
+    .battery-table .country-rule{text-align:left;background:#f1f3f5;font-weight:400;padding:16px 14px 12px;}
+    .battery-table tbody:not(:first-of-type) .country-rule{border-top:2px solid #ced4da;}
+    .battery-table .battery-country-title{font-size:1.12rem;line-height:1.45;margin:0 0 .45rem;font-weight:700;}
+    .battery-country-note{font-size:.93rem;line-height:1.65;overflow-wrap:anywhere;}
+    .country-table-nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px;margin:.55rem 0 0;font-size:.82rem;line-height:1.6;}
+    .country-table-nav a{text-underline-offset:3px;}
+    .battery-table .airline{font-weight:600;text-align:left;overflow-wrap:anywhere;}
+    .airline-ja,.airline-en{display:block;}
+    .airline-en{font-size:.86em;font-weight:400;color:#555e67;}
+    .battery-table .status{text-align:center;font-weight:700;white-space:normal;overflow-wrap:anywhere;}
+    .battery-table .action{overflow-wrap:anywhere;}
+    .battery-table tbody:last-child tr:last-child>*{border-bottom:0;}
+    .battery-table-key{margin:.65rem 0 1rem;}
+    .battery-table-key ul{margin:.4rem 0;padding-left:1.25em;}
+    .battery-table-key li{margin:.2rem 0;}
     .status-ok{color:#176b35;}
     .status-ng{color:#a12828;}
     .status-check{color:#775d00;}
     .status-info{color:#5b6470;}
-    #article-top,.article-content-section h2[id],.country-rule-row[id],#battery-table-top,#battery-table-end{scroll-margin-top:calc(var(--addeva-header-height, 64px) + env(safe-area-inset-top, 0px) + 16px);}
+    #article-top,.article-content-section h2[id],.battery-country-title[id],#battery-table-top,#battery-table-end{scroll-margin-top:calc(var(--addeva-header-height, 64px) + env(safe-area-inset-top, 0px) + 16px);}
     @media(max-width:767.98px){
       .article-page .article-hero{padding:28px 0 20px;}
       .article-page .article-intro{padding:16px 0;}
       .article-page .article-content-section{padding:20px 0 28px;}
       .article-body{font-size:1rem;line-height:1.75;}
+      .battery-quick-table{font-size:.88rem;}
+      .battery-quick-table th,.battery-quick-table td{padding:8px 9px;}
+      .battery-quick-table tbody th{width:39%;overflow-wrap:anywhere;}
+      .article-toc{padding:13px 14px;}
+      .article-toc ol{padding-left:1.5em;}
       .country-jump-nav{font-size:.9rem;gap:.1rem .4rem;}
-      .battery-table-wrap{overflow-x:visible;}
-      .battery-table{font-size:.76rem;min-width:0;width:100%;table-layout:fixed;line-height:1.4;}
-      .battery-table .col-country{width:15%;}
-      .battery-table .col-airline{width:31%;}
-      .battery-table .col-status{width:17%;}
-      .battery-table .col-action{width:37%;}
-      .battery-table th,.battery-table td{padding:8px 5px;overflow-wrap:anywhere;word-break:normal;}
-      .battery-table thead th{white-space:normal;}
-      .battery-table .status{white-space:normal;}
-      .table-jump-cell a{font-size:.68rem;}
-    }
-    @media(max-width:420px){
-      .battery-table{font-size:.72rem;}
-      .battery-table .col-country{width:14%;}
-      .battery-table .col-airline{width:31%;}
-      .battery-table .col-status{width:17%;}
-      .battery-table .col-action{width:38%;}
-      .battery-table th,.battery-table td{padding:7px 4px;}
+      .battery-table-wrap{overflow:visible;}
+      .battery-table,.battery-table tbody{display:block;width:100%;min-width:0;}
+      .battery-table{font-size:.94rem;line-height:1.55;}
+      .battery-table colgroup{display:none;}
+      .battery-table thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+      .battery-table tbody .battery-airline-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(88px,auto);align-items:start;border-bottom:1px solid #e3e7eb;}
+      .battery-table .country-rule-row{display:block;}
+      .battery-table tbody th,.battery-table tbody td{display:block;min-width:0;border-right:0;border-bottom:0;padding:10px 12px;overflow-wrap:anywhere;}
+      .battery-table .country-rule{padding:14px 12px 12px;}
+      .battery-table .battery-country-title{font-size:1.06rem;}
+      .battery-country-note{font-size:.94rem;}
+      .battery-table .airline{padding-bottom:4px;}
+      .battery-table .status{justify-self:end;padding-bottom:4px;text-align:right;white-space:nowrap;font-size:.88rem;}
+      .battery-table .action{grid-column:1/-1;padding-top:4px;font-size:.92rem;line-height:1.65;}
+      .country-table-nav{gap:8px 16px;font-size:.86rem;}
+      .country-table-nav a{padding:4px 0;}
+      .battery-table tbody:last-child .battery-airline-row:last-child{border-bottom:0;}
     }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://addeva.jp/contents/overseas-business-trip-mobile-battery.html">
-  <meta property="og:title" content="飛行機のモバイルバッテリー持ち込み【2026年】｜国内線・国際線・中国・ASEAN">
-  <meta property="og:description" content="飛行機のモバイルバッテリー持ち込み規定を中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）で比較。国内線・国際線のルールと、航空会社別の100Wh超～160Wh以下の可否、事前承認・申告方法を2026年9月時点で紹介。">
+  <meta property="og:title" content="飛行機のモバイルバッテリー持ち込み【2027年】国内線・国際線・航空会社別ルール">
+  <meta property="og:description" content="飛行機のモバイルバッテリー持ち込みは2027年1月からIATA新基準100Wh以下・2個まで。国内線・国際線の預け荷物・機内充電、10000mAh・20000mAhの容量換算、中国・ベトナム・タイなど12カ国の航空会社別規定を比較。">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="飛行機のモバイルバッテリー持ち込み【2026年】｜国内線・国際線・中国・ASEAN">
-  <meta name="twitter:description" content="飛行機のモバイルバッテリー持ち込み規定を中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）で比較。国内線・国際線のルールと、航空会社別の100Wh超～160Wh以下の可否、事前承認・申告方法を2026年9月時点で紹介。">
+  <meta name="twitter:title" content="飛行機のモバイルバッテリー持ち込み【2027年】国内線・国際線・航空会社別ルール">
+  <meta name="twitter:description" content="飛行機のモバイルバッテリー持ち込みは2027年1月からIATA新基準100Wh以下・2個まで。国内線・国際線の預け荷物・機内充電、10000mAh・20000mAhの容量換算、中国・ベトナム・タイなど12カ国の航空会社別規定を比較。">
 </head>
 <body>
   <div data-include="/includes/header.html" aria-busy="true"></div>
@@ -101,50 +133,112 @@
       <section class="section article-hero" id="article-top">
         <div class="container container-narrow">
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・機内持ち込み編 ―</div>
-          <h1 class="h2 mb-0">飛行機のモバイルバッテリー持ち込みルール｜国内線・国際線の基本と中国・ベトナムなどの航空会社別比較</h1>
+          <h1 class="h2 mb-0">飛行機のモバイルバッテリー持ち込み【2027年】国内線・国際線・航空会社別ルール比較</h1>
         </div>
       </section>
 
       <section class="section article-intro">
-        <div class="container container-narrow article-body article-float-group">
-          <p>こんにちは。ADDEVAのNです。</p>
-          <figure class="article-float-figure float-right">
-            <img src="/assets/img/contents/overseas-business-trip-mobile-battery/1.jpg" alt="海外出張前にモバイルバッテリーを確認しながら荷造りするイメージ" class="img-fluid w-100 rounded-3 border" loading="eager">
-          </figure>
-          <p>今日は、飛行機にモバイルバッテリーを持ち込む際のルールについて調べてみました。国内線・国際線の基本ルールに加えて、渡航先の国や航空会社によって異なる点があります。</p>
-          <p>そこで今回は、日本の国内線・国際線で押さえておきたい基本ルールを確認したうえで、中国とASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）のモバイルバッテリー持ち込み規定を国別・航空会社別に比較します。</p>
-          <p>なお、目的は「シンプルに理解する」ことです。従いまして、各国で規定されている法律などが異なり、それらの詳細なご説明は省かせていただきます。</p>
+        <div class="container container-narrow article-body">
+          <p><strong>2027年1月1日から、IATA新基準では飛行機へのモバイルバッテリー持ち込みは100Wh以下・1人2個まで。</strong> 日本の定期航空協会加盟各社も国内線・国際線でこのルールを適用します。</p>
+          <div class="battery-quick-table-wrap">
+            <table class="battery-quick-table" aria-label="モバイルバッテリーの容量別・機内持ち込みの目安">
+              <thead>
+                <tr><th scope="col">容量</th><th scope="col">2027年1月1日から（新基準）</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">100Wh以下</th><td><strong class="status-ok">持ち込み可能（1人2個まで）</strong></td></tr>
+                <tr><th scope="row">100Wh超</th><td><strong class="status-ng">持ち込み不可</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="battery-quick-note"><strong>10,000mAh＝約37Wh、20,000mAh＝約74Wh</strong>（定格電圧3.7Vの場合）。どちらも100Whの範囲内です。本体表示と各航空会社の条件を確認してください。<a href="#battery-capacity">容量別の早見表</a></p>
+
+          <h2 class="h4 battery-intro-heading">日本の国内線・国際線：預け荷物と機内充電</h2>
+          <ul class="battery-rule-list battery-quick-list">
+            <li><strong>預け荷物は不可。機内持ち込みのみ</strong></li>
+            <li><strong>機内での充電・スマホへの給電は不可</strong>（日本の加盟各社）</li>
+            <li>頭上の収納棚に入れず、1個ずつ保護して手元で保管</li>
+          </ul>
+          <p class="battery-quick-note"><strong>年末年始は要注意。</strong>2026年12月31日までの便に持ち込めた100Wh超の製品も、2027年1月1日以降の復路では持ち込めない場合があります。</p>
+
+          <h2 class="h4 battery-intro-heading">渡航先の国・航空会社から確認する</h2>
+          <p>中国・ASEAN諸国の12カ国、63航空会社・航空会社グループの持ち込み規定を比較しています。</p>
+          <nav class="country-jump-nav" aria-label="渡航先の国別ジャンプリンク">
+            <a href="#country-china">中国</a><span class="sep">/</span>
+            <a href="#country-vietnam">ベトナム</a><span class="sep">/</span>
+            <a href="#country-thailand">タイ</a><span class="sep">/</span>
+            <a href="#country-singapore">シンガポール</a><span class="sep">/</span>
+            <a href="#country-malaysia">マレーシア</a><span class="sep">/</span>
+            <a href="#country-philippines">フィリピン</a><span class="sep">/</span>
+            <a href="#country-brunei">ブルネイ</a><span class="sep">/</span>
+            <a href="#country-indonesia">インドネシア</a><span class="sep">/</span>
+            <a href="#country-cambodia">カンボジア</a><span class="sep">/</span>
+            <a href="#country-laos">ラオス</a><span class="sep">/</span>
+            <a href="#country-myanmar">ミャンマー</a><span class="sep">/</span>
+            <a href="#country-timor-leste">東ティモール</a>
+          </nav>
+          <p class="battery-quick-note">情報確認日：2026年12月29日。未確認の2027年個別規定は従来の調査情報と区別しています。<br>出典：<a href="https://www.iata.org/dgr-updates" target="_blank" rel="noopener noreferrer">IATA・2027年版</a> ／ <a href="https://teikokyo.gr.jp/information/1916/" target="_blank" rel="noopener noreferrer">定期航空協会（2026年12月22日発表）</a></p>
+
+          <nav class="article-toc" aria-label="目次">
+            <details open>
+              <summary>目次</summary>
+              <ol>
+                <li><a href="#basic-rules">国内線・国際線の基本ルール</a><ul><li><a href="#japan-airlines">日本の主要航空会社の2027年新規定</a></li><li><a href="#battery-capacity">10,000mAh・20,000mAhなどのWh換算</a></li></ul></li>
+                <li><a href="#country-airline-rules">国別・航空会社別の持ち込み規定</a></li>
+                <li><a href="#summary">調査で分かった規制の違い</a></li>
+              </ol>
+            </details>
+          </nav>
         </div>
       </section>
 
-      <section class="section article-content-section" aria-labelledby="basic-rules">
-        <div class="container container-narrow article-body">
+      <section class="section article-content-section article-basic" aria-labelledby="basic-rules">
+        <div class="container container-narrow article-body article-float-group">
           <h2 class="h3" id="basic-rules">1．国内線・国際線で押さえておきたいモバイルバッテリーの基本ルール</h2>
-          <p>さて、日本では2026年4月24日から、国内線および日本を発着する国際線で、モバイルバッテリーの機内持ち込みルールが変更されました。<br>本記事では、そこからおさらいします。</p>
-          <p>日本では、次のルールになっています。</p>
+          <figure class="article-float-figure float-right">
+            <img src="/assets/img/contents/overseas-business-trip-mobile-battery/1.jpg" alt="海外出張前にモバイルバッテリーを確認しながら荷造りするイメージ" class="img-fluid w-100 rounded-3 border" loading="lazy">
+          </figure>
+          <p>2026年4月24日に、国内線および日本を発着する国際線で、モバイルバッテリーの機内持ち込み個数や充電に関するルールが変更されました。さらに2027年1月1日から、IATAの危険物規則第68版で、100Wh超のモバイルバッテリーの旅客・乗務員の個人用途での持ち込みが禁止になります。</p>
+          <p>日本の定期航空協会加盟各社では、2027年1月1日の搭乗分から国内線・国際線共通で次のルールを適用します。</p>
           <ul class="battery-rule-list">
             <li>モバイルバッテリーは<strong>預け荷物に入れず、機内に持ち込む</strong>。</li>
-            <li><strong>160Wh以下を1人2個まで。</strong></li>
+            <li><strong>1個100Wh以下を1人2個まで。</strong> 2026年12月31日までは160Wh以下（航空会社の個別規定による）。</li>
             <li>端子をテープで覆うか、1個ずつ袋に入れる（<strong>ショート防止</strong>）。</li>
-            <li><strong>頭上の収納棚には入れず、手元（座席前ポケット）で保管する</strong>。</li>
-            <li><strong>機内では、モバイルバッテリーの充電と使用（スマホなどへ給電）をしない</strong>。</li>
+            <li><strong>頭上の収納棚には入れず、座席前ポケットなど手元で保管する</strong>。</li>
+            <li><strong>機内ではモバイルバッテリー自体の充電を行わず、スマートフォンなどへの給電もしない</strong>。</li>
           </ul>
-          <p>モバイルバッテリー本体には、Whではなく「10,000mAh」「20,000mAh」などの容量が大きく表示されていることもあります。航空会社によってはmAhでも上限を案内しているため、今回の調査では公式にmAhの記載がある場合には併記しています。</p>
-          <p class="mt-3">まずは、この日本のルールを押さえてください。</p>
-          <p>そのうえで、次の渡航先の航空会社欄の注意点をご確認ください。</p>
+          <p class="mt-3 battery-quick-note">出典：<a href="https://www.mlit.go.jp/report/press/content/001995959.pdf#page=2" target="_blank" rel="noopener noreferrer">国土交通省（2026年4月24日適用）</a> ／ <a href="https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf" target="_blank" rel="noopener noreferrer">IATA第68版の主要改定事項</a> ／ <a href="https://teikokyo.gr.jp/information/1916/" target="_blank" rel="noopener noreferrer">定期航空協会（2026年12月22日発表）</a>。</p>
+          <div class="battery-basic-detail">
+            <h3 class="h4" id="japan-airlines">日本の主要航空会社の2027年新規定</h3>
+            <p>以下の各社は2027年1月1日から、モバイルバッテリーの容量上限を100Whへ変更することを公式に案内しています。</p>
+            <p><a href="https://www.jal.co.jp/jp/ja/info/2026/other/260330/" target="_blank" rel="noopener noreferrer">JAL</a> ／ <a href="https://www.ana.co.jp/ja/jp/guide/boarding-procedures/baggage/international/" target="_blank" rel="noopener noreferrer">ANA</a> ／ <a href="https://www.flypeach.com/news/20261208" target="_blank" rel="noopener noreferrer">Peach</a> ／ <a href="https://www.airdo.jp/news/2026/news-10748.html" target="_blank" rel="noopener noreferrer">AIRDO</a> ／ <a href="https://www.starflyer.jp/int_jp/news/2026/news_20261210_info.html" target="_blank" rel="noopener noreferrer">スターフライヤー</a> ／ <a href="https://jp.ch.com/help/News/f99baed0068c4c9e8ff2f24fdc8d37fd.Html" target="_blank" rel="noopener noreferrer">SPRING JAPAN</a></p>
+            <h3 class="h4" id="battery-capacity">10,000mAh・20,000mAhのモバイルバッテリーは飛行機に持ち込める？</h3>
+            <p>本体表示がmAhのみの場合、<strong>Wh＝mAh×定格電圧（V）÷1,000</strong>で換算できます。以下は定格電圧3.7Vの製品の目安です。</p>
+            <div class="battery-quick-table-wrap">
+              <table class="battery-quick-table" aria-label="モバイルバッテリー容量の換算と2027年の100Wh上限">
+                <thead><tr><th scope="col">表示容量</th><th scope="col">Wh換算</th><th scope="col">100Wh上限</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">5,000mAh</th><td>18.5Wh</td><td class="status-ok">範囲内</td></tr>
+                <tr><th scope="row">10,000mAh</th><td>37Wh</td><td class="status-ok">範囲内</td></tr>
+                <tr><th scope="row">20,000mAh</th><td>74Wh</td><td class="status-ok">範囲内</td></tr>
+                <tr><th scope="row">25,000mAh</th><td>92.5Wh</td><td class="status-ok">範囲内</td></tr>
+                <tr><th scope="row">30,000mAh</th><td>111Wh</td><td class="status-ng">上限超過</td></tr>
+                <tr><th scope="row">40,000mAh</th><td>148Wh</td><td class="status-ng">上限超過</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="battery-quick-note">※製品の定格電圧によってWhは変わります。本体のWh表示を優先し、航空会社がmAhの独自上限や認証条件を示している場合も確認してください。表示が消えている製品や、膨張・破損・リコール対象の製品は持参しないでください。</p>
+            <p>モバイルバッテリーと、カメラなどの機器から取り外した専用の予備リチウムイオン電池は別の区分です。100Wh超のモバイルバッテリーに、予備電池の承認ルールをそのまま当てはめないでください。</p>
+          </div>
         </div>
       </section>
 
       <section class="section article-content-section" aria-labelledby="country-airline-rules">
         <div class="container container-narrow article-body">
-          <h2 class="h3" id="country-airline-rules">2．中国・ベトナムなどのモバイルバッテリー規制｜国別・航空会社別に比較</h2>
-          <p>国別・航空会社別のモバイルバッテリー持ち込みルールを調査してみると、一見、<strong>モバイルバッテリーの容量上限</strong>が最も重要なように見えます。</p>
-          <p>しかし、一般的な10,000mAh前後のモバイルバッテリーは100Whを大きく下回るため、多くの方にとっては、まず<strong>国ごとの注意事項と持ち込み可能な個数</strong>を確認していただければ大丈夫です。</p>
-          <p>一方、100Whを超える大容量のモバイルバッテリーを持って行く場合は注意が必要です。</p>
-          <p>日本では160Wh以下まで機内持ち込み可能ですが、渡航先や航空会社によっては、<strong>100Whを超えるモバイルバッテリーは航空会社の事前承認が必要な場合や、持ち込み不可となる場合があります。</strong></p>
-          <p>そのため、100Whを超えるモバイルバッテリーを使用される方は、国ごとの注意点に加えて、利用する航空会社の規定もご確認ください。</p>
-          <p>なお、以下に掲載した各国・航空会社の規定は、<strong>2026年9月時点の最新情報</strong>を調査しています。モバイルバッテリーの規定は、今後変更されることが予想されますので、以下は考え方の目安とし、使用される航空会社が決まってから、ご自身で最新情報を確認されることをおすすめします。</p>
-          <p>表が大きいため、各国の情報へすぐに移動できるジャンプリンクを用意しました。</p>
+          <h2 class="h3" id="country-airline-rules">2．中国・ベトナム・タイなど12カ国のモバイルバッテリー持ち込み規定｜航空会社別比較</h2>
+          <p>2027年1月1日からのIATA新基準では<strong>100Wh超のモバイルバッテリーは持ち込み不可</strong>です。一方、各国の規定や各航空会社の公式情報には、100Wh超～160Wh以下を承認制とする従来の案内が残っている場合があります。</p>
+          <p><strong>国の規定と航空会社の規定が異なる場合は、適用される厳しい方の条件に従ってください。</strong> 100Wh以下でも中国の3C認証、個数、表示、保護・保管方法などに注意が必要です。</p>
+          <p>100Wh超の製品は持参せず、搭乗前に利用する航空会社の規定を確認することをおすすめします。以下は2026年12月29日の確認結果です。</p>
           <span id="battery-table-top" aria-hidden="true"></span>
           <nav class="country-jump-nav" aria-label="国別ジャンプリンク">
             <a href="#country-china">中国</a><span class="sep">/</span>
@@ -160,113 +254,216 @@
             <a href="#country-myanmar">ミャンマー</a><span class="sep">/</span>
             <a href="#country-timor-leste">東ティモール</a>
           </nav>
-          <div class="battery-table-wrap" role="region" aria-label="中国・ASEAN諸国のモバイルバッテリー持ち込みルール比較" tabindex="0">
-            <table class="battery-table">
+          <div class="battery-note battery-table-key">
+            <strong>100Wh超の扱い（表の見方）</strong>
+            <ul>
+              <li><strong class="status-ng">2027年不可：</strong>2027年1月1日からの禁止を公式発表で確認。</li>
+              <li><strong class="status-ng">現行不可：</strong>今回の調査で現行公式規定の禁止を確認。</li>
+              <li><strong class="status-check">従来不可：</strong>2026年9月掲載時に禁止、2027年の個別規定は未確認。</li>
+              <li><strong class="status-check">要確認：</strong>新規定の個別発表未確認、または公式案内に相違あり。</li>
+              <li><strong class="status-info">情報不足：</strong>具体的な公開規定を確認できず。</li>
+            </ul>
+            いずれの場合も100Wh超の持ち込みを保証するものではありません。
+          </div>
+          <div class="battery-table-wrap" role="region" aria-label="中国・ASEAN諸国のモバイルバッテリー持ち込みルール比較（2027年新基準への対応状況）" tabindex="0">
+            <table class="battery-table" role="table" aria-label="航空会社別のモバイルバッテリー持ち込み規定">
               <colgroup>
-                <col class="col-country">
                 <col class="col-airline">
                 <col class="col-status">
                 <col class="col-action">
               </colgroup>
-              <thead>
-                <tr>
-                  <th scope="col">国名</th>
-                  <th scope="col">航空会社</th>
-                  <th scope="col">100Wh超</th>
-                  <th scope="col">承認・申告／補足</th>
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th scope="col" role="columnheader" id="battery-col-airline">航空会社</th>
+                  <th scope="col" role="columnheader" id="battery-col-status">100Wh超<br>の扱い</th>
+                  <th scope="col" role="columnheader" id="battery-col-action">容量・個数／2027年対応・補足</th>
                 </tr>
               </thead>
-              <tbody>
-                <tr class="country-rule-row" id="country-china"><th class="country" scope="row">中国</th><td class="country-rule" colspan="3"><strong>中国国内線はCCC（3C）マーク必須。</strong> マークなし・不鮮明・リコール対象品は不可。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Air China</td><td class="status status-ok">可</td><td class="action">承認必要。一般便の申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">China Eastern</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">China Southern</td><td class="status status-ok">可</td><td class="action"><strong>チェックイン時に申告・承認</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Hainan Airlines</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Shenzhen Airlines</td><td class="status status-ok">可</td><td class="action"><strong>チェックイン時に申告・検査・承認</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Sichuan Airlines</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Spring Airlines</td><td class="status status-ok">可</td><td class="action"><strong>事前承認</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Juneyao Air</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Shandong Airlines</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">9 Air</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Beijing Capital Airlines</td><td class="status status-ok">可</td><td class="action">申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">XiamenAir</td><td class="status status-ok">可</td><td class="action">100～160Whは最大2個・運航者承認。申請方法・時期は明記なし</td></tr>
+                <tbody role="rowgroup" aria-labelledby="country-china">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-china">中国のモバイルバッテリー持ち込み・3C認証</h3>
+                    <div class="battery-country-note"><strong>中国国内線はCCC（3C）マーク必須。</strong> マークなし・不鮮明・リコール対象品は不可。<a href="https://www.caac.gov.cn/XWZX/MHYW/202506/t20250626_227805.html" target="_blank" rel="noopener noreferrer">中国民航局</a>。<br><strong>2026年12月11日公表の規制案：</strong>中国国内で購入した認証対象製品について、中国発の国際線・地域線にもCCC要件を広げる案が公表されました。容量表示のない製品や安全上の欠陥がある製品も禁止対象とし、2027年中の新国家規格（GB 47372-2026）適用も提案されています。12月24日に意見募集終了。<strong>正式な施行日は未確定</strong>です。<a href="https://app.caac.gov.cn/HDJL/YJZJ/202612/t20261211_232202.html" target="_blank" rel="noopener noreferrer">規制案の公表ページ</a> ／ <a href="https://www.caac.gov.cn/HDJL/YJZJ/202612/P020261211592297363556.pdf" target="_blank" rel="noopener noreferrer">規制案全文</a>。従来の中国当局案内は100Wh超～160Wh以下を承認制としていますが、IATA新基準を踏まえ運航会社の最新規定を確認してください。</div>
+                    <nav class="country-table-nav" aria-label="中国・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-1" headers="battery-col-airline"><span class="airline-ja">中国国際航空</span><span class="airline-en">Air China</span></th><td class="status status-check" role="cell" headers="battery-airline-1 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-1 battery-col-action">2026年8月4日の公式案内では100Wh超～160Wh以下は承認対象、表示不明・破損・リコール品不可、機内充電・給電・頭上収納は禁止。2027年の個別発表は未確認。<a href="https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-2" headers="battery-col-airline"><span class="airline-ja">中国東方航空</span><span class="airline-en">China Eastern</span></th><td class="status status-check" role="cell" headers="battery-airline-2 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-2 battery-col-action">現行公式案内に100Wh超～160Wh以下の承認制の記載あり。機内充電・給電は禁止。2027年の個別発表は未確認。<a href="https://globalgt.ceair.com/global/static/Announcement/ScheduledGuidelines/boardingCheckin/safetyRules/" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-3" headers="battery-col-airline"><span class="airline-ja">中国南方航空</span><span class="airline-en">China Southern</span></th><td class="status status-check" role="cell" headers="battery-airline-3 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-3 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。<strong>チェックイン時に申告・承認</strong>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-4" headers="battery-col-airline"><span class="airline-ja">海南航空</span><span class="airline-en">Hainan Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-4 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-4 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。申請時期は明記なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-5" headers="battery-col-airline"><span class="airline-ja">深圳航空</span><span class="airline-en">Shenzhen Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-5 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-5 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。<strong>チェックイン時に申告・検査・承認</strong>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-6" headers="battery-col-airline"><span class="airline-ja">四川航空</span><span class="airline-en">Sichuan Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-6 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-6 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。申請時期は明記なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-7" headers="battery-col-airline"><span class="airline-ja">春秋航空</span><span class="airline-en">Spring Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-7 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-7 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。<strong>事前承認</strong>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-8" headers="battery-col-airline"><span class="airline-ja">吉祥航空</span><span class="airline-en">Juneyao Air</span></th><td class="status status-check" role="cell" headers="battery-airline-8 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-8 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。申請時期は明記なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-9" headers="battery-col-airline"><span class="airline-ja">山東航空</span><span class="airline-en">Shandong Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-9 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-9 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。申請時期は明記なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-10" headers="battery-col-airline"><span class="airline-ja">九元航空</span><span class="airline-en">9 Air</span></th><td class="status status-check" role="cell" headers="battery-airline-10 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-10 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。申請時期は明記なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-11" headers="battery-col-airline"><span class="airline-ja">北京首都航空</span><span class="airline-en">Beijing Capital Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-11 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-11 battery-col-action">2026年9月の公式手荷物規定では100Wh超～160Wh以下は承認対象。2027年の個別発表は未確認。<a href="https://www.jdair.net/fecms.pub.bucket.jd/JD20260930-1.pdf" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-12" headers="battery-col-airline"><span class="airline-ja">厦門航空</span><span class="airline-en">XiamenAir</span></th><td class="status status-check" role="cell" headers="battery-airline-12 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-12 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。100～160Whは最大2個・運航者承認。申請方法・時期は明記なし。</td></tr>
 
-                <tr class="country-rule-row" id="country-vietnam"><th class="country" scope="row">ベトナム</th><td class="country-rule" colspan="3"><strong>機内ではバッグから取り出し、見える場所で保管する。</strong> ※Vietnam Airlines とVietravel Airlines は、異なる航空会社です。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Vietnam Airlines</td><td class="status status-ok">可</td><td class="action"><strong>100～160Wh（公式目安：約27,000～43,000mAh）は最大2個。事前承認が必要。加えて、Power Bankはチェックインカウンターで申告</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Pacific Airlines</td><td class="status status-check">要確認</td><td class="action">チェックイン時申告。国規定では100～160Whは承認対象だが、Pacific Airlinesの現行独自規定は要確認</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">VASCO</td><td class="status status-check">要確認</td><td class="action">チェックイン時申告。100～160Whの承認可否・具体的手続きは公開情報なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Vietjet Air</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Bamboo Airways</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Sun PhuQuoc Airways</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Vietravel Airlines</td><td class="status status-check">要確認</td><td class="action">国規定では100～160Whは事前承認対象。同社の現行Power Bank容量規定は確認できず</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-vietnam">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-vietnam">ベトナムのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note"><strong>2026年7月1日から1人2個まで、機内持ち込みのみ。機内ではバッグから取り出し、見える場所で保管し、充電・給電は不可。</strong> 当局の従来規定では100Wh超～160Wh以下は事前承認対象。2027年の航空会社個別規定を要確認。<a href="https://caa.gov.vn/hoat-dong-nganh/tu-ngay-01-7-2026-sac-du-phong-phai-duoc-van-chuyen-trong-hanh-ly-xach-tay-20260624135011119.htm" target="_blank" rel="noopener noreferrer">ベトナム民間航空局</a>。※Vietnam AirlinesとVietravel Airlinesは異なる航空会社です。</div>
+                    <nav class="country-table-nav" aria-label="ベトナム・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-13" headers="battery-col-airline"><span class="airline-ja">ベトナム航空</span><span class="airline-en">Vietnam Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-13 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-13 battery-col-action">公式の容量別表は100Wh以下のPower Bankを最大2個、100Wh超～160Wh以下は機器専用の予備電池のみと案内。一方、別の公式ページには従来の100Wh超Power Bankの許可記載が残っており、2027年の適用を確認できません。100Wh超は持参せず、搭乗前に確認。<a href="https://www.vietnamairlines.com/jp/ja/travel-information/baggage/restricted-baggage/pin-lithium" target="_blank" rel="noopener noreferrer">容量別規定</a> ／ <a href="https://www.vietnamairlines.com/jp/ja/travel-information/baggage/restricted-baggage/portable-electronic-devices" target="_blank" rel="noopener noreferrer">電子機器の規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-14" headers="battery-col-airline">Pacific Airlines</th><td class="status status-check" role="cell" headers="battery-airline-14 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-14 battery-col-action">2026年9月：チェックイン時申告。国規定では100～160Whは承認対象だが、Pacific Airlinesの現行独自規定は要確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-15" headers="battery-col-airline">VASCO</th><td class="status status-check" role="cell" headers="battery-airline-15 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-15 battery-col-action">2026年9月：チェックイン時申告。100～160Whの承認可否・具体的手続きは公開情報なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-16" headers="battery-col-airline"><span class="airline-ja">ベトジェットエア</span><span class="airline-en">Vietjet Air</span></th><td class="status status-ng" role="cell" headers="battery-airline-16 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-16 battery-col-action">100Wh以下・最大2個。機内充電・給電は禁止。<a href="https://seo.vietjetair.com/en/pages/safety-regulations-regarding-power-banks-on-vietjet-flights-1784606492074" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-17" headers="battery-col-airline"><span class="airline-ja">バンブーエアウェイズ</span><span class="airline-en">Bamboo Airways</span></th><td class="status status-ng" role="cell" headers="battery-airline-17 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-17 battery-col-action">100Wh超～160WhのPower Bankは持ち込み不可。バッグから取り出して見える場所に保管し、機内充電・給電は禁止。<a href="https://www.bambooairways.com/gl/en/travel-info/baggage-info/conditional-carriage-of-baggage" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-18" headers="battery-col-airline">Sun PhuQuoc Airways</th><td class="status status-check" role="cell" headers="battery-airline-18 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-18 battery-col-action">2026年9月：100Wh超不可。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-19" headers="battery-col-airline">Vietravel Airlines</th><td class="status status-check" role="cell" headers="battery-airline-19 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-19 battery-col-action">2026年9月：国規定では100～160Whは事前承認対象。同社の現行Power Bank容量規定は確認できず。</td></tr>
 
-                <tr class="country-rule-row" id="country-thailand"><th class="country" scope="row">タイ</th><td class="country-rule" colspan="3">100Wh超～160Wh以下は国の規定上、航空会社の承認対象。ただし各社がより厳しい規定を設定。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Thai Airways</td><td class="status status-ng">NG</td><td class="action">最新のPower Bank専用規定では<strong>100Wh以下・2個まで</strong>。100Wh超は不可。一般の予備電池規定とは別扱いです。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Bangkok Airways</td><td class="status status-ng">NG</td><td class="action">Power Bankは<strong>100Wh以下（5V換算20,000mAh以下）のみ</strong>。100～160Whの予備電池は承認制ですが、Power Bankは100Wh超不可。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Thai AirAsia</td><td class="status status-ng">NG</td><td class="action">Power Bankは<strong>100Wh以下・2個まで</strong>。100Wh超は禁止。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Thai AirAsia X</td><td class="status status-ng">NG</td><td class="action">同じくPower Bankは100Wh以下。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Thai Lion Air</td><td class="status status-ng">NG</td><td class="action">Power Bankは<strong>100Wh以下・1個20,000mAh以下、最大2個</strong>。100Wh超は禁止。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Thai Vietjet</td><td class="status status-ok">可</td><td class="action">100～160Wh（公式表記20,000～32,000mAh）は最大2個・航空会社承認。32,000mAh超は不可</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Nok Air</td><td class="status status-check">要確認</td><td class="action">最新Power Bank専用規定を確認できず</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-thailand">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-thailand">タイのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">タイ民間航空局の2026年6月の規定は原則100Wh（または20,000mAh）以下・2個まで、100Wh超～160Wh以下は承認対象。機内充電・給電、頭上収納は禁止。表示不明品も不可。各社がより厳しい規定を設定しています。<a href="https://www.caat.or.th/caat-media/203652/" target="_blank" rel="noopener noreferrer">タイ民間航空局</a>。</div>
+                    <nav class="country-table-nav" aria-label="タイ・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-20" headers="battery-col-airline"><span class="airline-ja">タイ国際航空</span><span class="airline-en">Thai Airways</span></th><td class="status status-ng" role="cell" headers="battery-airline-20 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-20 battery-col-action">100Wh以下・2個まで。100Wh超の予備電池とPower Bankは別区分。<a href="https://www.thaiairways.com/ja-jp/content/baggage/dangerous-goods/" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-21" headers="battery-col-airline"><span class="airline-ja">バンコクエアウェイズ</span><span class="airline-en">Bangkok Airways</span></th><td class="status status-ng" role="cell" headers="battery-airline-21 battery-col-status">2027年不可</td><td class="action" role="cell" headers="battery-airline-21 battery-col-action">2027年1月1日から100Wh以下・最大2個。機内充電・給電・頭上収納は不可。<a href="https://www.bangkokair.com/eng/announcement/view/power-banks-and-spare-batteries-on-board-2026" target="_blank" rel="noopener noreferrer">2026年12月24日発表</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-22" headers="battery-col-airline"><span class="airline-ja">タイ・エアアジア</span><span class="airline-en">Thai AirAsia</span></th><td class="status status-ng" role="cell" headers="battery-airline-22 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-22 battery-col-action">100Wh以下・2個まで。<a href="https://www.airasia.com/aa/pdf/baggage/fd-dangerous-goods.pdf" target="_blank" rel="noopener noreferrer">Thai AirAsia公式規定</a> ／ <a href="https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB" target="_blank" rel="noopener noreferrer">AirAsia公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-23" headers="battery-col-airline"><span class="airline-ja">タイ・エアアジアX</span><span class="airline-en">Thai AirAsia X</span></th><td class="status status-ng" role="cell" headers="battery-airline-23 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-23 battery-col-action">グループの公式案内は100Wh以下・最大2個。機内充電・給電および頭上収納は禁止。<a href="https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB" target="_blank" rel="noopener noreferrer">AirAsia公式規定</a>。運航会社・現地の個別規定も確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-24" headers="battery-col-airline"><span class="airline-ja">タイ・ライオンエア</span><span class="airline-en">Thai Lion Air</span></th><td class="status status-check" role="cell" headers="battery-airline-24 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-24 battery-col-action">2026年9月：100Wh超不可。Power Bankは<strong>100Wh以下・1個20,000mAh以下、最大2個</strong>。100Wh超は禁止。。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-25" headers="battery-col-airline"><span class="airline-ja">タイ・ベトジェット</span><span class="airline-en">Thai Vietjet</span></th><td class="status status-check" role="cell" headers="battery-airline-25 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-25 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。100～160Wh（公式表記20,000～32,000mAh）は最大2個・航空会社承認。32,000mAh超は不可。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-26" headers="battery-col-airline"><span class="airline-ja">ノックエア</span><span class="airline-en">Nok Air</span></th><td class="status status-ng" role="cell" headers="battery-airline-26 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-26 battery-col-action">100Whまたは20,000mAh以下（Wh表示を優先）、明瞭な容量表示が必要、最大2個。機内充電・給電・頭上収納は禁止。<a href="https://www.nokair.com/en/travel-info/baggage/hand-baggage-allowance" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
 
-                <tr class="country-rule-row" id="country-singapore"><th class="country" scope="row">シンガポール</th><td class="country-rule" colspan="3"><strong>100Wh超～160Wh以下は、空港到着前に航空会社の承認を取る必要がある。</strong></td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Singapore Airlines</td><td class="status status-ok">可</td><td class="action"><strong>事前承認。専用フォームで申請し、Wh・電圧表示が確認できる写真とUN38.3試験要件の証明書を提出</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Scoot</td><td class="status status-ok">可</td><td class="action"><strong>事前承認。カスタマーサービス経由で確認。申請期限の公式明記なし</strong></td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-singapore">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-singapore">シンガポールのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note"><strong>2026年4月15日からシンガポール発便は2個まで。</strong> 従来は100Wh超～160Wh以下は空港到着前承認の対象。Singapore AirlinesとScootは2027年1月1日から100Wh超のモバイルバッテリーを禁止。<a href="https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-power-bank-safety-restrictions-to-be-implemented-on-flights-departing-singapore/" target="_blank" rel="noopener noreferrer">シンガポール民間航空庁</a>。</div>
+                    <nav class="country-table-nav" aria-label="シンガポール・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-27" headers="battery-col-airline"><span class="airline-ja">シンガポール航空</span><span class="airline-en">Singapore Airlines</span></th><td class="status status-ng" role="cell" headers="battery-airline-27 battery-col-status">2027年不可</td><td class="action" role="cell" headers="battery-airline-27 battery-col-action">2027年1月1日から100Wh以下・最大2個。100Wh超は禁止。機内充電・給電・頭上収納は禁止。<a href="https://www.singaporeair.com/en_UK/ch/corporate/newsroom/newsalert-listing/advisory-on-the-carriage-of-power-banks-on-board-sia-flights-/" target="_blank" rel="noopener noreferrer">SIA・Scoot共同案内</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-28" headers="battery-col-airline"><span class="airline-ja">スクート</span><span class="airline-en">Scoot</span></th><td class="status status-ng" role="cell" headers="battery-airline-28 battery-col-status">2027年不可</td><td class="action" role="cell" headers="battery-airline-28 battery-col-action">2027年1月1日から100Wh以下・最大2個。機内充電・給電・頭上収納は禁止。<a href="https://www.singaporeair.com/en_UK/ch/corporate/newsroom/newsalert-listing/advisory-on-the-carriage-of-power-banks-on-board-sia-flights-/" target="_blank" rel="noopener noreferrer">SIA・Scoot共同案内</a>。</td></tr>
 
-                <tr class="country-rule-row" id="country-malaysia"><th class="country" scope="row">マレーシア</th><td class="country-rule" colspan="3"><strong>2026年4月30日から、Power Bankは1人2個まで。</strong> 機内での充電・給電は禁止。頭上収納を避けて手元で管理し、短絡防止を行う。100Wh超の扱いは航空会社によって異なる。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Malaysia Airlines</td><td class="status status-ok">可</td><td class="action"><strong>航空会社承認必要。申請方法・時期は明記なし</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">AirAsia Malaysia</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">AirAsia X</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Firefly</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Batik Air Malaysia</td><td class="status status-ng">NG</td><td class="action">Power Bankは100Whまたは20,000mAh以下</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">AirBorneo</td><td class="status status-check">要確認</td><td class="action">国規定では100～160Whは承認対象だが、AirBorneoの現行容量別規定・承認方法は公開情報なし</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-malaysia">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-malaysia">マレーシアのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note"><strong>2026年4月30日からPower Bankは1人2個まで。</strong> 機内での充電・給電は禁止。短絡防止を行い、頭上収納を避けて手元で管理。100Wh超の扱いは各社の2027年対応を確認。<a href="https://www.caam.gov.my/wp-content/uploads/2026/04/SD-01_2026-Safety-Measures-for-The-Carriage-of-Lithium-Ion-Battery-Power-Bank-for-Passenger-and-Crew.pdf" target="_blank" rel="noopener noreferrer">マレーシア民間航空局</a>。</div>
+                    <nav class="country-table-nav" aria-label="マレーシア・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-29" headers="battery-col-airline"><span class="airline-ja">マレーシア航空</span><span class="airline-en">Malaysia Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-29 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-29 battery-col-action">現行公式ページでは最大2個・100Wh超～160Wh以下は承認制。機内充電・給電・頭上収納は禁止。2027年の個別発表は未確認。<a href="https://www.malaysiaairlines.com/us/en/travel-info/baggage/additional-restrictions.html" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-30" headers="battery-col-airline"><span class="airline-ja">エアアジア（マレーシア）</span><span class="airline-en">AirAsia Malaysia</span></th><td class="status status-ng" role="cell" headers="battery-airline-30 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-30 battery-col-action">グループの公式案内は100Wh以下・最大2個。機内充電・給電および頭上収納は禁止。<a href="https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB" target="_blank" rel="noopener noreferrer">AirAsia公式規定</a>。運航会社・現地の個別規定も確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-31" headers="battery-col-airline"><span class="airline-ja">エアアジアX</span><span class="airline-en">AirAsia X</span></th><td class="status status-ng" role="cell" headers="battery-airline-31 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-31 battery-col-action">グループの公式案内は100Wh以下・最大2個。機内充電・給電および頭上収納は禁止。<a href="https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB" target="_blank" rel="noopener noreferrer">AirAsia公式規定</a>。運航会社・現地の個別規定も確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-32" headers="battery-col-airline">Firefly</th><td class="status status-ng" role="cell" headers="battery-airline-32 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-32 battery-col-action">100Wh以下。Power Bankは機内持ち込みのみ。<a href="https://www.fireflyz.com.my/my/en/terms-and-conditions.html" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-33" headers="battery-col-airline">Batik Air Malaysia</th><td class="status status-check" role="cell" headers="battery-airline-33 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-33 battery-col-action">2026年9月：100Wh超不可。Power Bankは100Whまたは20,000mAh以下。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-34" headers="battery-col-airline">AirBorneo</th><td class="status status-check" role="cell" headers="battery-airline-34 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-34 battery-col-action">2026年9月：国規定では100～160Whは承認対象だが、AirBorneoの現行容量別規定・承認方法は公開情報なし。</td></tr>
 
-                <tr class="country-rule-row" id="country-philippines"><th class="country" scope="row">フィリピン</th><td class="country-rule" colspan="3">CAAPの規定では100Wh超～160Wh以下は航空会社の事前承認で持ち込み可能。ただし、主要航空会社ではPower Bankを100Wh以下に制限している。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Philippine Airlines</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">PAL Express</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Cebu Pacific</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Cebgo</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">AirAsia Philippines</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Sunlight Air</td><td class="status status-ng">NG</td><td class="action">Power Bankは<strong>100Wh以下・最大2個</strong>。100Wh超は不可。</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-philippines">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-philippines">フィリピンのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">CAAPの2026年規定は1人2個まで、100Wh超～160Wh以下は承認対象、機内充電禁止。主要航空会社では現行のPower Bank上限を100Wh以下に制限している場合があります。<a href="https://caap.gov.ph/wp-content/uploads/2026/04/MC025-2026_Implementation-of-Limitations-and-Safety-Measures-for-Lithium-Battery-Powerbanks-and-Portable-Electronic-Devices-PEDs.pdf" target="_blank" rel="noopener noreferrer">フィリピン民間航空局</a>。</div>
+                    <nav class="country-table-nav" aria-label="フィリピン・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-35" headers="battery-col-airline"><span class="airline-ja">フィリピン航空</span><span class="airline-en">Philippine Airlines</span></th><td class="status status-ng" role="cell" headers="battery-airline-35 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-35 battery-col-action">公式規定ではPower Bankは100Wh未満との表記・最大2個。100Whの境界は航空会社へ確認。<a href="https://www.philippineairlines.com/ph/en/before-you-fly/baggage-information/restricted-items.html" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-36" headers="battery-col-airline">PAL Express</th><td class="status status-check" role="cell" headers="battery-airline-36 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-36 battery-col-action">2026年9月：100Wh超不可。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-37" headers="battery-col-airline"><span class="airline-ja">セブパシフィック航空</span><span class="airline-en">Cebu Pacific</span></th><td class="status status-check" role="cell" headers="battery-airline-37 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-37 battery-col-action">2026年9月：100Wh超不可。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-38" headers="battery-col-airline">Cebgo</th><td class="status status-check" role="cell" headers="battery-airline-38 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-38 battery-col-action">2026年9月：100Wh超不可。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-39" headers="battery-col-airline">AirAsia Philippines</th><td class="status status-ng" role="cell" headers="battery-airline-39 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-39 battery-col-action">100Wh以下・最大2個。100Wh超の予備電池とPower Bankは別区分。<a href="https://newsroom.airasia.com/stories/2026/4/30/airasia-philippines-updates-guidelines-on-portable-electronic-devices-and-power-banks" target="_blank" rel="noopener noreferrer">2026年4月30日公式案内</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-40" headers="battery-col-airline">Sunlight Air</th><td class="status status-check" role="cell" headers="battery-airline-40 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-40 battery-col-action">2026年9月：100Wh超不可。Power Bankは<strong>100Wh以下・最大2個</strong>。100Wh超は不可。。</td></tr>
 
-                <tr class="country-rule-row" id="country-brunei"><th class="country" scope="row">ブルネイ</th><td class="country-rule" colspan="3"><strong>Power Bankはバッグから取り出し、袋などで保護して座席前ポケットで保管。</strong> 容量表示のないものは不可。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Royal Brunei Airlines</td><td class="status status-ok">可</td><td class="action"><strong>事前承認が必要。申請方法・期限は明記なし</strong></td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-brunei">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-brunei">ブルネイのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note"><strong>Power Bankはバッグから取り出し、袋などで保護して座席前ポケットで保管。</strong> 容量表示のないものは不可。Royal Bruneiの2027年対応を確認してください。</div>
+                    <nav class="country-table-nav" aria-label="ブルネイ・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-41" headers="battery-col-airline"><span class="airline-ja">ロイヤルブルネイ航空</span><span class="airline-en">Royal Brunei Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-41 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-41 battery-col-action">現行公式ページではPower Bank最大2個の記載と、100Wh超～160Wh以下は事前承認制という従来記載が併存。2027年の個別発表は未確認。機内充電・給電・頭上収納は禁止。<a href="https://www.flyroyalbrunei.com/brunei/en/information/baggage-prohibition-restriction/" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
 
-                <tr class="country-rule-row" id="country-indonesia"><th class="country" scope="row">インドネシア</th><td class="country-rule" colspan="3">国の規定では100Wh超～160Wh以下は航空会社の承認で持ち込み可能。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Garuda Indonesia</td><td class="status status-ng">NG</td><td class="action">Power Bankは100Wh以下（0～20,000mAh）のみ。101～160Wh（20,001～32,000mAh）は不可。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Citilink</td><td class="status status-ok">可</td><td class="action">100～160Wh（20,001～32,000mAh、5V想定）は最大2個・承認必要。申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Lion Air</td><td class="status status-ok">可</td><td class="action">承認必要。申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Batik Air Indonesia</td><td class="status status-ok">可</td><td class="action">承認必要。申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Indonesia AirAsia</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Pelita Air</td><td class="status status-ok">可</td><td class="action">100Wh以下は20,000mAh以下。100～160Whは最大2個・承認必要。申請時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Wings Air</td><td class="status status-ok">可</td><td class="action">100～160Wh（公式目安：約20,000～32,000mAh）は最大2個・航空会社承認必要。具体的申請方法は要確認</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Super Air Jet</td><td class="status status-ok">可</td><td class="action">100～160Wh（公式目安：約20,000～32,000mAh）は最大2個・航空会社承認必要。具体的申請方法は要確認</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">TransNusa</td><td class="status status-check">要確認</td><td class="action">国規定では100～160Whは航空会社承認で可。ただしTransNusa自身の承認可否・方法は公開情報なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Sriwijaya Air / NAM Air</td><td class="status status-check">要確認</td><td class="action">国規定では100～160Whは航空会社承認対象。ただし両社の現行容量別規定を確認できず</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-indonesia">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-indonesia">インドネシアのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">運輸当局の従来規定では100Wh超～160Wh以下は航空会社の承認対象。各社独自の容量上限や新基準に注意。<a href="https://hubud.kemenhub.go.id/faq" target="_blank" rel="noopener noreferrer">インドネシア航空当局FAQ</a>。</div>
+                    <nav class="country-table-nav" aria-label="インドネシア・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-42" headers="battery-col-airline"><span class="airline-ja">ガルーダ・インドネシア航空</span><span class="airline-en">Garuda Indonesia</span></th><td class="status status-check" role="cell" headers="battery-airline-42 battery-col-status">従来不可</td><td class="action" role="cell" headers="battery-airline-42 battery-col-action">2026年9月：100Wh超不可。Power Bankは100Wh以下（0～20,000mAh）のみ。101～160Wh（20,001～32,000mAh）は不可。。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-43" headers="battery-col-airline">Citilink</th><td class="status status-check" role="cell" headers="battery-airline-43 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-43 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。100～160Wh（20,001～32,000mAh、5V想定）は最大2個・承認必要。申請時期は明記なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-44" headers="battery-col-airline">Lion Air</th><td class="status status-check" role="cell" headers="battery-airline-44 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-44 battery-col-action">現行公式情報（2025年発表）には100Wh超～160Wh以下を承認制とする記載が残っています。2027年の個別発表は未確認。<a href="https://www.lionair.co.id/en/about-us/newsroom/2025/04/08/must-know%21-rules-for-carrying-power-banks-in-aircraft-cabins-for-flight-safety" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-45" headers="battery-col-airline">Batik Air Indonesia</th><td class="status status-check" role="cell" headers="battery-airline-45 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-45 battery-col-action">2024年の公式案内は100～160Whを承認制としていますが、2027年のPower Bank専用規定は未確認。<a href="https://help.batikair.com/article/things-to-pay-attention-to-for-checked-baggage/755" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-46" headers="battery-col-airline">Indonesia AirAsia</th><td class="status status-ng" role="cell" headers="battery-airline-46 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-46 battery-col-action">グループの公式案内は100Wh以下・最大2個。機内充電・給電および頭上収納は禁止。<a href="https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB" target="_blank" rel="noopener noreferrer">AirAsia公式規定</a>。運航会社・現地の個別規定も確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-47" headers="battery-col-airline">Pelita Air</th><td class="status status-ng" role="cell" headers="battery-airline-47 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-47 battery-col-action">公式の手荷物案内では100Wh超～160WhのPower Bankは持ち込み不可。100Whの境界表記に揺れがあるため、上限付近は航空会社に確認。<a href="https://www.pelita-air.com/content_travel/detail/ketentuan-bagasi-pelita-air" target="_blank" rel="noopener noreferrer">公式規定</a> ／ <a href="https://www.pelita-air.com/content_travel/detail/aturan-telepon-genggam-dan-elektronik-saat-terbang" target="_blank" rel="noopener noreferrer">機内電子機器案内</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-48" headers="battery-col-airline">Wings Air</th><td class="status status-check" role="cell" headers="battery-airline-48 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-48 battery-col-action">2026年9月：100Wh超～160Wh以下は条件付きで可。100～160Wh（公式目安：約20,000～32,000mAh）は最大2個・航空会社承認必要。具体的申請方法は要確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-49" headers="battery-col-airline">Super Air Jet</th><td class="status status-check" role="cell" headers="battery-airline-49 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-49 battery-col-action">2025年の公式案内では100～160Whの承認制の記載あり。2027年の個別発表は未確認。<a href="https://help.superairjet.com/article/jangan-pernah-bercanda-mengenai-bom/648" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-50" headers="battery-col-airline">TransNusa</th><td class="status status-check" role="cell" headers="battery-airline-50 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-50 battery-col-action">2026年9月：国規定では100～160Whは航空会社承認で可。ただしTransNusa自身の承認可否・方法は公開情報なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-51" headers="battery-col-airline">Sriwijaya Air / NAM Air</th><td class="status status-check" role="cell" headers="battery-airline-51 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-51 battery-col-action">2026年9月：国規定では100～160Whは航空会社承認対象。ただし両社の現行容量別規定を確認できず。</td></tr>
 
-                <tr class="country-rule-row" id="country-cambodia"><th class="country" scope="row">カンボジア</th><td class="country-rule" colspan="3">航空会社によって異なる。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Air Cambodia</td><td class="status status-ok">可</td><td class="action">100～160Whは最大2個。公式公開情報では承認・申告方法の明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">AirAsia Cambodia</td><td class="status status-ng">NG</td><td class="action">―</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Sky Angkor Airlines</td><td class="status status-ok">可</td><td class="action">100～160Wh（公式表記27,000～43,000mAh）は最大2個・航空会社承認必要。申請場所・時期は明記なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Cambodia Airways</td><td class="status status-info">情報不足</td><td class="action">要確認</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-cambodia">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-cambodia">カンボジアのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">航空会社によって異なる。2027年の個別規定が確認できない場合は、100Wh以下を選び、利用航空会社に確認。</div>
+                    <nav class="country-table-nav" aria-label="カンボジア・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-52" headers="battery-col-airline">Air Cambodia</th><td class="status status-check" role="cell" headers="battery-airline-52 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-52 battery-col-action">現行公式ページに100Wh超～160Wh以下は最大2個との記載が残っていますが、2027年の個別発表は未確認。<a href="https://www.aircambodia.com/vi/baggage" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-53" headers="battery-col-airline">AirAsia Cambodia</th><td class="status status-ng" role="cell" headers="battery-airline-53 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-53 battery-col-action">グループの公式案内は100Wh以下・最大2個。機内充電・給電および頭上収納は禁止。<a href="https://support.airasia.com/s/article/What-items-are-prohibited-en?language=en_GB" target="_blank" rel="noopener noreferrer">AirAsia公式規定</a>。運航会社・現地の個別規定も確認。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-54" headers="battery-col-airline">Sky Angkor Airlines</th><td class="status status-check" role="cell" headers="battery-airline-54 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-54 battery-col-action">2026年10月5日の公式告知でリコール対象のPower Bankの持ち込み禁止を案内。100Wh超の2027年個別規定は未確認。<a href="https://www.skyangkorair.com/en/airport/notice.php?act=view&amp;encData=aWR4PTE2NSZzdGFydD0m" target="_blank" rel="noopener noreferrer">リコール品の公式告知</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-55" headers="battery-col-airline">Cambodia Airways</th><td class="status status-info" role="cell" headers="battery-airline-55 battery-col-status">情報不足</td><td class="action" role="cell" headers="battery-airline-55 battery-col-action">2026年9月：要確認。</td></tr>
 
-                <tr class="country-rule-row" id="country-laos"><th class="country" scope="row">ラオス</th><td class="country-rule" colspan="3"><strong>2026年のICAO新規定に沿い、100Wh超～160Wh以下は航空会社承認の対象。</strong> 少なくともボケオ国際空港では2026年6月1日から明文化。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Lao Airlines</td><td class="status status-check">要確認</td><td class="action">ICAO・IATA規定に従う。100～160Whの承認可否・申請方法は公開情報なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Lao Skyway</td><td class="status status-check">要確認</td><td class="action">航空会社へ直接確認。100～160Whの具体的な公開規定なし</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-laos">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-laos">ラオスのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">2026年のICAO新規定に沿い、従来は100Wh超～160Wh以下は航空会社承認の対象（2026年9月時点の調査）。2027年のPower Bank専用規定は運航会社へ確認。</div>
+                    <nav class="country-table-nav" aria-label="ラオス・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-56" headers="battery-col-airline"><span class="airline-ja">ラオス航空</span><span class="airline-en">Lao Airlines</span></th><td class="status status-check" role="cell" headers="battery-airline-56 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-56 battery-col-action">公式危険物案内ではPower Bankを100Wh以下の予備電池区分に掲載。100～160Whは別の予備電池区分で、2027年のPower Bank専用規定は未確認。<a href="https://www.laoairlines.com/dangerous-goods/" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-57" headers="battery-col-airline">Lao Skyway</th><td class="status status-check" role="cell" headers="battery-airline-57 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-57 battery-col-action">2026年9月：航空会社へ直接確認。100～160Whの具体的な公開規定なし。</td></tr>
 
-                <tr class="country-rule-row" id="country-myanmar"><th class="country" scope="row">ミャンマー</th><td class="country-rule" colspan="3">航空会社によって異なる。100Wh超を禁止する航空会社と、承認制で認める航空会社がある。</td></tr>
-                <tr><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Myanmar National Airlines</td><td class="status status-ng">NG</td><td class="action">Power Bankは<strong>100Wh未満（20,000mAh未満）のみ・最大2個</strong>。100Wh超は禁止。</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Myanmar Airways International</td><td class="status status-ok">可</td><td class="action"><strong>航空会社承認必要。Cargo Departmentまたは各地のMAIオフィスへ申請</strong></td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Mingalar Aviation</td><td class="status status-check">要確認</td><td class="action">MAI発券・Mingalar運航便では100～160Wh持込可を確認。ただしMingalar独自の公開承認方法なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Mann Yadanarpon Airlines</td><td class="status status-check">要確認</td><td class="action">Power Bankは機内持込と案内しているが、100～160Whの公開規定なし</td></tr>
-                <tr><td class="country-spacer"></td><td class="airline">Air Thanlwin</td><td class="status status-check">要確認</td><td class="action">100～160WhのPower Bankについて具体的な公開規定なし</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-myanmar">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-myanmar">ミャンマーのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">航空会社によって異なる。Myanmar National Airlinesは国際線向けに100Wh未満・2個までと案内。2027年の個別規定を確認。</div>
+                    <nav class="country-table-nav" aria-label="ミャンマー・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-58" headers="battery-col-airline"><span class="airline-ja">ミャンマー・ナショナル航空</span><span class="airline-en">Myanmar National Airlines</span></th><td class="status status-ng" role="cell" headers="battery-airline-58 battery-col-status">現行不可</td><td class="action" role="cell" headers="battery-airline-58 battery-col-action">国際線向け公式案内は100Wh未満（20,000mAh未満）・最大2個、100Wh超は禁止。充電・給電禁止。<a href="https://secure.flymna.com/travel-info" target="_blank" rel="noopener noreferrer">公式規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-59" headers="battery-col-airline"><span class="airline-ja">ミャンマー国際航空</span><span class="airline-en">Myanmar Airways International</span></th><td class="status status-check" role="cell" headers="battery-airline-59 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-59 battery-col-action">2027年のPower Bank専用規定は未確認。<a href="https://www.maiair.com/plan-your-journey/before-you-fly/dangerous-goods-policy" target="_blank" rel="noopener noreferrer">危険物規定</a>。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-60" headers="battery-col-airline">Mingalar Aviation</th><td class="status status-check" role="cell" headers="battery-airline-60 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-60 battery-col-action">2026年9月：MAI発券・Mingalar運航便では100～160Wh持込可を確認。ただしMingalar独自の公開承認方法なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-61" headers="battery-col-airline">Mann Yadanarpon Airlines</th><td class="status status-check" role="cell" headers="battery-airline-61 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-61 battery-col-action">2026年9月：Power Bankは機内持込と案内しているが、100～160Whの公開規定なし。</td></tr>
+                <tr class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-62" headers="battery-col-airline">Air Thanlwin</th><td class="status status-check" role="cell" headers="battery-airline-62 battery-col-status">要確認</td><td class="action" role="cell" headers="battery-airline-62 battery-col-action">2026年9月：100～160WhのPower Bankについて具体的な公開規定なし。</td></tr>
 
-                <tr class="country-rule-row" id="country-timor-leste"><th class="country" scope="row">東ティモール</th><td class="country-rule" colspan="3"><strong>具体的な旅客向け公開規定を確認できず。</strong> ICAO基準への適合を掲げているが、100～160Whについては航空会社へ確認。</td></tr>
-                <tr id="battery-table-end"><td class="country-spacer table-jump-cell"><a href="#battery-table-top">表のTopへ</a><br><a href="#battery-table-end">表の最後へ</a></td><td class="airline">Aero Dili</td><td class="status status-info">情報不足</td><td class="action">100～160Whの公式公開規定なし。利用前に航空会社へ確認</td></tr>
+                </tbody>
+              <tbody role="rowgroup" aria-labelledby="country-timor-leste">
+                <tr class="country-rule-row" role="row">
+                  <th class="country-rule" colspan="3" scope="rowgroup" role="rowheader">
+                    <h3 class="h5 battery-country-title" id="country-timor-leste">東ティモールのモバイルバッテリー持ち込み規定</h3>
+                    <div class="battery-country-note">具体的な旅客向け容量規定は引き続き確認できず。100Wh以下を選び、搭乗前に航空会社へ直接確認。</div>
+                    <nav class="country-table-nav" aria-label="東ティモール・比較表の移動"><a href="#battery-table-top">表のTopへ</a><a href="#battery-table-end">表の最後へ</a></nav>
+                  </th>
+                </tr>
+                <tr id="battery-table-end" class="battery-airline-row" role="row"><th class="airline" scope="row" role="rowheader" id="battery-airline-63" headers="battery-col-airline">Aero Dili</th><td class="status status-info" role="cell" headers="battery-airline-63 battery-col-status">情報不足</td><td class="action" role="cell" headers="battery-airline-63 battery-col-action">公式手荷物案内を確認しましたが、Power Bankの容量・個数の具体的規定は確認できません。<a href="https://www.aerodili.com/baggage/" target="_blank" rel="noopener noreferrer">手荷物案内</a>。</td></tr>
               </tbody>
             </table>
           </div>
-          <div class="battery-note">「可」は、航空会社の承認などを条件に持ち込み可能。「NG」は持ち込み不可。「要確認」は公開情報だけでは条件を確定できなかったもの。「情報不足」は公開情報から100～160Whの扱いそのものを判定できなかったものです。mAhは航空会社自身が公式に数値を示している場合だけ併記しています。mAhからWhへの換算は電圧によって変わるため、最終的な判定は各社のWh基準を優先してください。</div>
+
         </div>
       </section>
 
@@ -276,13 +473,11 @@
           <figure class="article-float-figure float-right">
             <img src="/assets/img/contents/overseas-business-trip-mobile-battery/2.jpg" alt="空港のチェックインカウンターでモバイルバッテリーを確認してもらうイメージ" class="img-fluid w-100 rounded-3 border" loading="lazy">
           </figure>
-          <p>今回、各国の国際線についてモバイルバッテリーの機内持ち込みルールを調べてみて、思っていた以上に国や航空会社によって違いがあることが分かりました。</p>
-          <p>特に注意したいのは、国のルールだけを見ても判断できない場合があることです。国としては100Wh超～160Wh以下を承認制としていても、実際にはPower Bankを100Wh以下に制限している航空会社もあります。</p>
-          <p>なお、今回の調査の過程で、2027年以降、モバイルバッテリーは100Wh以下に制限される方向で国際ルールの見直しが進んでいることも分かりました。</p>
-          <p>現時点では、日本での具体的な運用はまだ確定していませんが、これからモバイルバッテリーを新しく購入される方は、100Wh以下の製品を選んでおいた方が安心だと思います。</p>
-          <p>また、調査していて少し分かりにくかったのが、<strong>「予備リチウムイオン電池」と「Power Bank（モバイルバッテリー）」が別々に規定されている場合がある</strong>ことです。予備電池では100Wh超～160Wh以下を認めていても、Power Bankは不可という航空会社もありました。</p>
-          <p>ご自身で確認される際には、「リチウム電池」「予備電池」の規定だけでなく、<strong>Power Bank／Portable Charger／モバイルバッテリーについての規定が別にないかも確認することをおすすめします。</strong></p>
-          <p>重ねてになりますが、この記事は、モバイルバッテリー規制への「気づき」や、航空会社ごとのバッテリー規制の傾向を知るための参考としてご活用ください。<br>実際に渡航される際には、利用する航空会社が決まってから、ご自身で最新情報をご確認いただくことをおすすめします。</p>
+          <p>今回の調査では、<strong>2027年1月1日からIATAの新基準で100Wh超のモバイルバッテリーが禁止</strong>されること、日本の定期航空協会加盟各社、Singapore Airlines、Scoot、Bangkok Airwaysなどが新基準の適用を案内していることを確認しました。</p>
+          <p>一方、国・航空会社の公式情報には、100Wh超～160Wh以下を承認制とする従来の記載が残っています。国の規定だけで判断せず、往路・復路・乗継便を実際に運航する航空会社の最新規定を確認してください。</p>
+          <p>また、<strong>「予備リチウムイオン電池」と「Power Bank（モバイルバッテリー）」は別々の区分</strong>です。機器専用の予備電池は100Wh超～160Wh以下が承認制となる場合がありますが、2027年のIATA規則ではモバイルバッテリーにこの例外は適用されません。航空会社の案内を見る際はPower Bank／Portable Chargerの項目を確認してください。</p>
+          <p>新しく購入する場合は100Wh以下の製品を選び、本体の容量が読み取れること、認証など渡航先独自の条件を満たすこと、破損・膨張やリコール対象ではないことをご確認ください。個数は2個以内を目安とし、預け荷物には入れず、機内で充電・給電をしないでください。</p>
+          <p>本記事は2026年12月29日に情報を更新しました。今後も各国・航空会社の発表により運用が変わる可能性があります。旅行・出張前には公式情報を確認し、特に年末年始や乗り継ぎのある旅程はすべての便の規定をご確認ください。</p>
         </div>
       </section>
 
