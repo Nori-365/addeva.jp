@@ -4,8 +4,8 @@
   <script>(async(d,u)=>{try{const r=await fetch(u,{cache:'no-cache'}),h=await r.text(),tpl=d.createElement('template');tpl.innerHTML=h;[...tpl.content.childNodes].forEach(n=>{if(n.tagName==='SCRIPT'){const s=d.createElement('script');[...n.attributes].forEach(a=>s.setAttribute(a.name,a.value));s.textContent=n.textContent;d.head.appendChild(s);}else{d.head.appendChild(n);}});}catch(e){console.error('head include failed:',u,e);}})(document,'/includes/head-common.html');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>海外出張のSIM・eSIM・海外ローミング比較：中国・ASEAN諸国の7日・30日通信費｜ADDEVA ベトナム駐在生活</title>
-  <meta name="description" content="中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の海外出張向けSIM・eSIM・海外ローミングを比較。事前購入・設定できるeSIM、現地購入・開通するSIM・eSIM、ahamoなどの7日・30日の通信費と店舗・ホテルWi-Fiを国別に紹介します。">
+  <title>海外出張のSIM・eSIM・海外ローミング比較｜中国・ASEANの7日・30日通信費｜ADDEVA</title>
+  <meta name="description" content="海外出張のスマホ通信は、現地SIM・旅行用eSIM・海外ローミングのどれがおすすめ？中国・ASEANの12カ国の7日間・30日間の料金を比較。ahamo・楽天モバイルの追加料金、SIMカードの現地購入方法、店舗・ホテルのWi-Fi事情も紹介します。">
   <link rel="canonical" href="https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -102,28 +102,53 @@
     .sim-related-nav ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;padding:0;margin:0;}
     .sim-related-nav li{min-width:0;overflow-wrap:anywhere;}
     @media (max-width:767.98px){.sim-breadcrumb{font-size:.78rem;}.sim-related-nav ul{gap:7px 16px;}}
+
+    /* SIM総合比較：要点・目次・料金表 */
+    .sim-summary{display:grid;gap:10px;margin:12px 0;}
+    .sim-summary-option{padding:12px 14px;border:1px solid #d5e6fc;border-radius:10px;background:#f3f8ff;}
+    .sim-summary-option strong,.sim-summary-price{display:block;}
+    .sim-summary-price{font-weight:700;color:#2f6f44;font-size:1.08rem;margin:2px 0 4px;}
+    .sim-summary-option p{font-size:.93rem;line-height:1.65;margin:0;}
+    .sim-summary-note{font-size:.86rem;color:#555e67;line-height:1.65;}
+    .sim-toc{margin:0 0 24px;padding:14px 16px;border:1px solid var(--line,#d9dee3);border-radius:10px;background:#f7f8fa;}
+    .sim-toc ol{padding-left:1.35rem;margin:6px 0 0;}
+    .sim-toc li{margin:.2rem 0;}
+    .sim-toc a,.comparison-table tbody th a{font-weight:700;text-decoration:underline;text-underline-offset:3px;}
+    .article-body h2[id]{scroll-margin-top:100px;}
+    .comparison-table.sim-main-table,.comparison-table.sim-reference-table{min-width:650px;}
+    .comparison-table.sim-main-table thead th,.comparison-table.sim-reference-table thead th{min-width:110px;}
+    .comparison-table.sim-main-table tbody td,.comparison-table.sim-reference-table tbody td{white-space:normal;}
+    .sim-plan-details summary{font-weight:700;cursor:pointer;}
+    .sim-plan-details[open] summary{margin-bottom:10px;}
+    @media (max-width:767.98px){
+      .comparison-table.sim-main-table,.comparison-table.sim-reference-table{min-width:610px;}
+      .comparison-table.sim-main-table thead th,.comparison-table.sim-reference-table thead th{min-width:100px;}
+      .comparison-table.sim-main-table thead th:first-child,.comparison-table.sim-reference-table thead th:first-child{min-width:86px;}
+      .sim-summary-option{padding:11px 12px;}
+      .sim-summary-note{font-size:.82rem;}
+    }
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming.html">
-  <meta property="og:title" content="海外出張のSIM・eSIM・海外ローミング比較｜7日・30日の通信費を国別比較">
-  <meta property="og:description" content="中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の海外出張向けSIM・eSIM・海外ローミングを比較。事前購入・設定できるeSIM、現地購入・開通するSIM・eSIM、ahamoなどの7日・30日の通信費と店舗・ホテルWi-Fiを国別に紹介します。">
+  <meta property="og:title" content="海外出張のSIM・eSIM・海外ローミングはどれが安い？12カ国の通信費を比較">
+  <meta property="og:description" content="海外出張のスマホ通信は、現地SIM・旅行用eSIM・海外ローミングのどれがおすすめ？中国・ASEANの12カ国の7日間・30日間の料金を比較。ahamo・楽天モバイルの追加料金、SIMカードの現地購入方法、店舗・ホテルのWi-Fi事情も紹介します。">
   <meta property="og:image" content="https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming/sim.jpg">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="海外出張のSIM・eSIM・海外ローミング比較｜7日・30日の通信費を国別比較">
-  <meta name="twitter:description" content="中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の海外出張向けSIM・eSIM・海外ローミングを比較。事前購入・設定できるeSIM、現地購入・開通するSIM・eSIM、ahamoなどの7日・30日の通信費と店舗・ホテルWi-Fiを国別に紹介します。">
+  <meta name="twitter:title" content="海外出張のSIM・eSIM・海外ローミングはどれが安い？12カ国の通信費を比較">
+  <meta name="twitter:description" content="海外出張のスマホ通信は、現地SIM・旅行用eSIM・海外ローミングのどれがおすすめ？中国・ASEANの12カ国の7日間・30日間の料金を比較。ahamo・楽天モバイルの追加料金、SIMカードの現地購入方法、店舗・ホテルのWi-Fi事情も紹介します。">
   <meta name="twitter:image" content="https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming/sim.jpg">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"Article",
-    "headline":"海外出張のSIM・eSIM・海外ローミング比較｜7日・30日の通信費を国別比較",
-    "description":"中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の海外出張向けSIM・eSIM・海外ローミングを比較。事前購入・設定できるeSIM、現地購入・開通するSIM・eSIM、ahamoなどの7日・30日の通信費と店舗・ホテルWi-Fiを国別に紹介します。",
+    "headline":"海外出張のSIM・eSIM・海外ローミングはどれが安い？12カ国の通信費を比較",
+    "description":"海外出張のスマホ通信は、現地SIM・旅行用eSIM・海外ローミングのどれがおすすめ？中国・ASEANの12カ国の7日間・30日間の料金を比較。ahamo・楽天モバイルの追加料金、SIMカードの現地購入方法、店舗・ホテルのWi-Fi事情も紹介します。",
     "image":"https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming/sim.jpg",
     "mainEntityOfPage":"https://addeva.jp/contents/overseas-business-trip-sim-esim-roaming.html",
     "datePublished":"2026-09-11",
-    "dateModified":"2026-09-25",
+    "dateModified":"2027-01-01",
     "author":{"@type":"Organization","name":"ADDEVA","url":"https://addeva.jp/"},
     "publisher":{"@type":"Organization","name":"ADDEVA","url":"https://addeva.jp/","logo":{"@type":"ImageObject","url":"https://addeva.jp/assets/img/addeva_logo.png"}}
   }
@@ -169,62 +194,148 @@
             </ol>
           </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・通信編 ―</div>
-          <h1 class="h2 mb-0">海外出張のSIM・eSIM・海外ローミング比較｜7日・30日の通信費を国別比較</h1>
+          <h1 class="h2 mb-0">海外出張のSIM・eSIM・海外ローミングはどれが安い？12カ国の通信費を比較</h1>
         </div>
       </section>
       <section class="section article-intro">
         <div class="container container-narrow article-body article-float-group">
-          <p>こんにちは。ADDEVAのNです。</p>
           <figure class="article-float-figure float-right">
             <img src="/contents/overseas-business-trip-sim-esim-roaming/sim.jpg" alt="海外出張でSIM・eSIM・海外ローミングなどのスマホ通信手段を利用するイメージ" class="img-fluid w-100 rounded-3 border" loading="eager">
           </figure>
-          <p>海外出張で使うスマートフォンの通信手段には、さまざまな選択肢があります。大きく分けると、①<strong>日本で事前購入・設定を済ませ、現地到着後すぐに使えるeSIM</strong>、②<strong>現地で購入・本人確認・開通手続きを行うSIM・eSIM</strong>、③<strong>日本で契約している携帯電話をそのまま使う海外ローミング</strong>の3種類です。</p>
-          <p>また、日本で事前購入・設定できるeSIMには、<strong>日本の販売代理店などから購入する旅行用eSIMと、現地の通信会社の公式サイトやアプリから直接申し込むeSIM</strong>があります。購入先によって料金やデータ容量、現地電話番号の有無、本人確認や利用開始の条件が異なるため、この記事では準備方法と購入条件を分けて比較します。</p>
-          <p>このほか、レンタルWi-Fiという選択肢もあります。レンタルWi-Fi自体には電話番号が付かず、通常の携帯電話回線による発着信はできませんが、インターネットを利用した通話などには対応できます。</p>
-          <p>では、海外出張ではどの通信手段を選ぶと、実際にどのくらいの費用がかかるのでしょうか。</p>
-          <p>今回は、中国とASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）について、<strong>7日間利用した場合と30日間利用した場合</strong>の料金を比較してみました。あわせて、出張中に使う機会の多い店舗・ホテルWi-Fiの実用度も国別に掲載しています。料金は比較しやすいように、すべて日本円で表示しています。</p>
-          <p>また、例えば中国では、現地SIMや現地Wi-Fiを利用すると、Google、Gmail、LINEなど日本で普段使っているサービスを原則利用できません。一方、日本の携帯会社の国際ローミングや、中国国外を経由する一部の旅行用eSIMでは利用できる場合があります。</p>
-          <p>料金だけでなく、各国の詳細情報まで、お読みいただいてから、どのサービスにするかをお決めいただくことを強くお勧めします。各国の詳細記事では、事前準備できるeSIMの料金・申し込み先と、現地で購入するSIM・eSIMの契約条件を分けて紹介します。下の国別リンクからご覧ください。</p>
+          <p>海外出張や旅行でスマホを使うなら、SIMカードやeSIMを購入する方法と、日本の携帯電話をそのまま使う海外ローミングがあります。中国・ASEANの12カ国について、次の3つの通信手段を7日間・30日間の料金で比較します。料金は日本円で表示しています。</p>
+          <div class="sim-summary" aria-label="海外出張の3つの通信手段">
+            <div class="sim-summary-option"><strong>① 日本で事前購入・設定するeSIM</strong><span class="sim-summary-price">7日間の利用で約440円の例</span><p>インドネシアのIM3 eSIMは15日間・15GBで約440円。到着後すぐに通信したい方におすすめです。</p></div>
+            <div class="sim-summary-option"><strong>② 現地で購入するSIM・eSIM</strong><span class="sim-summary-price">7日間・約180円の例</span><p>ラオスのLao TelecomのSIMカードは7日間・7GBで約180円。現地の電話番号や大容量データが必要な方は、現地SIMの料金と購入条件を確認しましょう。</p></div>
+            <div class="sim-summary-option"><strong>③ 日本の携帯電話をそのまま使う海外ローミング</strong><span class="sim-summary-price">追加料金0円の例</span><p>ahamoや楽天モバイルの対象国・契約条件内なら、SIMを買わずにスマホを使えます。</p></div>
+          </div>
+          <p class="sim-summary-note">※掲載料金の例です。利用期間・データ容量・SIM発行費・本人確認・利用開始条件は国や商品によって異なります。追加料金0円は対象契約の範囲内で、基本の月額料金や通話料は別途必要です。ラオスの店頭販売状況は未確認です。</p>
         </div>
       </section>
       <section class="section article-content-section">
         <div class="container container-narrow article-body">
-          <div class="sim-choice-guide"><p><strong>① 日本で事前購入・設定できるeSIM：</strong>販売元が現地通信会社でも、出発前に購入・必要な本人確認・端末設定まで完了できる商品を含めます。到着後の回線切り替え操作は必要な場合があります。データ専用eSIMには現地電話番号・通常の音声通話・SMSが付かない場合があります。</p><p><strong>② 現地で購入するSIM・eSIM：</strong>現地で購入・本人確認・開通する商品です。物理SIMとeSIMの対応状況、旅行者の契約資格、初回発行費は国別記事のSIM区分と注記をご確認ください。比較表では①と同じ商品を重複計上しないようにします。</p><p><strong>③ 海外ローミング・レンタルWi-Fi：</strong>ahamo・楽天モバイル・docomo・au・SoftBank・WiFiBOXの従来の料金例も比較します。</p></div>
-
+          <nav class="sim-toc" aria-label="目次">
+            <strong>目次</strong>
+            <ol>
+              <li><a href="#choose-connection">海外出張の通信手段の選び方</a></li>
+              <li><a href="#compare-7days">海外SIM・eSIMの7日間料金比較</a></li>
+              <li><a href="#compare-30days">海外SIM・eSIMの30日間料金比較</a></li>
+              <li><a href="#roaming-wifi">海外ローミングとレンタルWi-Fiの料金・利用条件</a></li>
+              <li><a href="#country-sim-wifi">国別のSIM・eSIM購入方法とWi-Fi事情</a></li>
+            </ol>
+          </nav>
           <div class="comparison-block">
-            <h2 class="h3" id="compare-7days">7日間の通信費｜事前準備できるeSIMと現地SIM・eSIM</h2>
-            <p class="comparison-lead">①事前準備できるeSIMと②現地で購入・開通するSIM・eSIMを先頭に並べています。原則として7日間をカバーする5GB以上の商品例で、7日より有効期間の長い商品も含みます。例外はカンボジア①の1GBとブルネイ②の4GBです。各セルの商品名・容量・有効期間をご確認ください。プラン料金だけでなく初回のSIM発行費・税、本人確認や通話機能も商品によって異なります。</p>
-            <div class="country-detail-jump">料金だけでなく、旅行者が契約できるSIM・eSIMの種類や購入方法、現地のWi-Fi事情も国別に確認できます。<br><a href="#country-sim-wifi">国別のSIM・eSIM詳細情報を見る ↓</a></div>
+            <h2 class="h3" id="choose-connection">1. 海外出張の通信手段の選び方</h2>
+            <p>事前購入できるeSIMには、旅行用eSIMの販売会社から購入する商品と、現地通信会社から直接申し込む商品があります。データ専用eSIMでは通常の音声通話やSMSが使えない場合があります。</p>
+            <p>現地購入のSIM・eSIMは、到着後に購入・本人確認・開通を行う商品です。海外ローミングは対応国や高速データ容量を確認してください。レンタルWi-Fiも選択肢ですが、通常の携帯電話回線での発着信はできません。</p>
+            <p><strong>中国では一般的な現地SIMやWi-FiでGoogle・LINE・Gmailなどの利用が制限されます。</strong>海外ローミングや中国国外を経由する一部の旅行用eSIMを検討してください。</p>
+          </div>
+          <div class="comparison-block">
+            <h2 class="h3" id="compare-7days">2. 海外SIM・eSIMの7日間料金比較</h2>
+            <p class="comparison-lead">7日間の海外出張にかかる通信費を、5GB以上のプランで比較します。7日より長いプランも含みます。商品ごとの容量・有効期間、初回発行費や購入条件は表と注記をご確認ください。</p>
+            <p class="comparison-lead">ahamo・楽天モバイルは既存契約者の対象容量内での追加料金です。<a href="#roaming-wifi">海外ローミングの利用条件</a>もご確認ください。国名を選ぶと、現地SIM・eSIMの詳細記事へ移動します。</p>
             <p class="table-scroll-note">※表は横にスクロールできます。国名は左側に固定されます。</p>
-            <div class="comparison-table-wrap" role="region" aria-label="中国・ASEAN諸国の7日間スマホ通信費比較" tabindex="0">
-              <table class="comparison-table">
-                <thead><tr><th scope="col">国</th><th scope="col">①日本で事前準備<br>到着後すぐ使えるeSIM</th><th scope="col">②現地で購入するSIM・eSIM<br>購入・登録・開通</th><th scope="col">ahamo<br>15日まで・最大30GB</th><th scope="col">楽天モバイル<br>7日・5GB利用</th><th scope="col">docomo<br>7日・国内データ容量利用</th><th scope="col">au海外放題<br>7日・定額</th><th scope="col">SoftBank<br>7日・定額</th><th scope="col">WiFiBOX<br>7日・1GB/日</th></tr></thead>
+            <div class="comparison-table-wrap" role="region" aria-label="7日間の事前購入eSIM・現地SIM・海外ローミング料金比較" tabindex="0">
+              <table class="comparison-table sim-main-table">
+                <thead><tr><th scope="col">国</th><th scope="col">①事前購入eSIM<br>日本で準備</th><th scope="col">②現地SIM・eSIM<br>到着後に購入</th><th scope="col">ahamo<br>15日まで・月最大40GB</th><th scope="col">楽天モバイル<br>7日・5GB利用（月10GB枠内）</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">ベトナム</th><td>830円<small class="sim-plan-note">eSIM.co.jp／7日・2GB/日</small></td><td>約240円<small class="sim-plan-note">Vietnamobile／物理SIM・10日・5GB/日</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>4,830円</td></tr>
-                  <tr><th scope="row">タイ</th><td>約1,110円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約1,380円<small class="sim-plan-note">dtac／8日・15GB（到着後登録）</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>4,830円</td></tr>
-                  <tr><th scope="row">インドネシア</th><td>約390円※I<small class="sim-plan-note">Smartfren／30日・5GB</small></td><td>約860円※I<small class="sim-plan-note">Tri／物理SIM・20日・15GB</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
-                  <tr><th scope="row">フィリピン</th><td>2,300円<small class="sim-plan-note">Ubigi／7日・10GB</small></td><td>約500円※P<small class="sim-plan-note">Smart通常eSIM＋7日・10GB（現地登録）</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
-                  <tr><th scope="row">マレーシア</th><td>約570円<small class="sim-plan-note">U Mobile／7日・100GB</small></td><td>約940円<small class="sim-plan-note">CelcomDigi／7日・100GB</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
-                  <tr><th scope="row">カンボジア</th><td>約610円※C<small class="sim-plan-note">Airalo／7日・1GB（容量例外）</small></td><td>約760円<small class="sim-plan-note">Smart Traveller／物理SIM・15日・30GB</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>7,630円</td></tr>
-                  <tr><th scope="row">シンガポール</th><td>約1,450円<small class="sim-plan-note">StarHub／14日・100GB</small></td><td>約1,210円<small class="sim-plan-note">Singtel／物理SIM・7日・500GB</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
-                  <tr><th scope="row">中国</th><td>2,300円<small class="sim-plan-note">Ubigi／7日・10GB</small></td><td>約1,320円～<small class="sim-plan-note">China Unicom／物理SIM・7日・10GB</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>7,000円</td><td>6,860円</td><td>6,230円</td></tr>
-                  <tr><th scope="row">ラオス</th><td>約2,770円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約170円<small class="sim-plan-note">Lao Telecom／物理SIM・7日・7GB</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>8,330円</td></tr>
-                  <tr><th scope="row">ブルネイ</th><td>約3,470円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約1,820円<small class="sim-plan-note">Progresif／7日・4GB（容量例外）</small></td><td class="price-zero">追加0円※</td><td class="not-available">―</td><td>5,280円</td><td class="not-available">―</td><td>6,860円</td><td class="not-available">―</td></tr>
-                  <tr><th scope="row">ミャンマー</th><td>約3,610円※M<small class="sim-plan-note">Orange Travel／7日・5GB</small></td><td>約3,360円※M<small class="sim-plan-note">MPT／物理SIM・30日・7GB（税額試算）</small></td><td class="price-zero">追加0円※</td><td>1,500円</td><td>5,280円</td><td>7,000円</td><td>6,860円</td><td class="not-available">―</td></tr>
-                  <tr><th scope="row">東ティモール</th><td>約2,840円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約950円※T<small class="sim-plan-note">Telemor／物理SIM＋7日無制限（試算）</small></td><td class="not-available">―</td><td class="not-available">―</td><td>6,860円</td><td class="not-available">―</td><td>6,860円</td><td class="not-available">―</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-vietnam.html">ベトナム</a></th><td>470円<small class="sim-plan-note">eSIM.co.jp／7日・5GB</small></td><td>約250円<small class="sim-plan-note">Vietnamobile GO10／物理SIM・10日・5GB/日</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-thailand.html">タイ</a></th><td>約1,139円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約951円※TH<small class="sim-plan-note">True 7-Eleven／物理SIM・30日・30GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-indonesia.html">インドネシア</a></th><td>約440円※I<small class="sim-plan-note">IM3 Tourist Pack／15日・15GB</small></td><td>約870円※I<small class="sim-plan-note">Tri Tourist Pass／物理SIM・20日・15GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-philippines.html">フィリピン</a></th><td>約1,627円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約250円※P<small class="sim-plan-note">DITO通常eSIM／15日・9GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-malaysia.html">マレーシア</a></th><td>1,800円<small class="sim-plan-note">Ubigi／7日・10GB</small></td><td>約586円※MY<small class="sim-plan-note">U Mobile／7日・100GB（基本料金）</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-cambodia.html">カンボジア</a></th><td>約1,960円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約820円<small class="sim-plan-note">Smart Traveller Standard／物理SIM・15日・30GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-singapore.html">シンガポール</a></th><td>約1,460円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約1,250円<small class="sim-plan-note">Singtel／物理SIM・7日・500GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-china.html">中国</a></th><td>2,300円<small class="sim-plan-note">Ubigi／7日・10GB</small></td><td>約1,410～1,950円<small class="sim-plan-note">China Unicom／物理SIM・7日・10GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-laos.html">ラオス</a></th><td>約2,840円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約180円※L<small class="sim-plan-note">Lao Telecom Jaidee Tourist／物理SIM・7日・7GB</small></td><td class="price-zero">追加0円※</td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-brunei.html">ブルネイ</a></th><td>約3,570円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約1,870円※B<small class="sim-plan-note">imagine／SIM・eSIM・30日・40GB</small></td><td class="price-zero">追加0円※</td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-myanmar.html">ミャンマー</a></th><td>約1,940円※M<small class="sim-plan-note">Roamify／7日・5GB</small></td><td>約1,540円※M<small class="sim-plan-note">ATOM／物理SIM・30日・21.6GB（空港購入例）</small></td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-timor-leste.html">東ティモール</a></th><td>約2,920円<small class="sim-plan-note">Airalo／7日・5GB</small></td><td>約650円※T<small class="sim-plan-note">Telemor T3／物理SIM・7日・26GB（初回試算）</small></td><td class="not-available">データ対象外</td><td class="not-available">データ対象外</td></tr>
                 </tbody>
               </table>
             </div>
-            <div class="article-notes"><p><strong>比較表の注記：</strong>①は子ページ第2章の事前準備可能な商品、②は現地購入・登録が必要な別商品の料金例です。商品ごとに容量・有効期間・音声通話の有無・初回購入条件が異なり、最安価格の保証ではありません。</p><p>※I インドネシア：①Smartfren（30日5GB・約390円）は日本で本人確認・有効化可能ですが、有効化した時点から日数が始まります。②Tri Tourist Passは物理SIMの20日15GB・Rp99,000（約860円）。XL Tourist eSIMは日本で購入・QR設定が可能ですが、到着後に開通確認を要する場合があります。</p><p>※C カンボジア：①Airaloは7日1GB（約610円）で5GB基準の例外。cellcardの格安eSIMは渡航前の本人確認・設定完了条件が未確認です。</p><p>※M ミャンマー：②MPT Tourist SIMは商品掲載価格49,999MMKに開通税20,000MMKを別途加算した場合の試算で、掲載価格に税が含まれるかは未確認。Orange Travelの旅行用eSIMも現地の通信遮断を必ず回避できるものではありません。</p><p>※T 東ティモール：②Telemorは7日無制限US$5＋新規物理SIM US$1＝US$6（約950円）の試算。Timor Telecomの7日5GBはプラン単体US$1（約160円）ですが、外国人旅行者の新規eSIM発行条件と物理SIM初回総額が未確認です。</p><p>※P フィリピン：②Smart通常eSIMは本体99ペソと7日Power All 99の合計198ペソ（約500円）で、現地SIM登録が必要です。</p><p>ahamoの追加0円は既存契約者の海外利用分の追加料金です。楽天モバイルの1,500円は海外2GBまでプラン内、追加3GB×500円で合計5GB利用時の追加費用。docomo・au・SoftBank・WiFiBOXは掲載条件での料金例であり、契約ごとの割引や特典は一律には反映していません。料金は2026年9月25日時点の国別記事の掲載例です。</p></div>
+            <details class="article-notes sim-plan-details"><summary>7日間の料金・購入条件の注記（購入前にご確認ください）</summary><p><strong>比較表の注記：</strong>①は国別記事第2章の事前準備可能な商品、②は現地購入・登録が必要な別商品の料金例です。商品ごとに容量・有効期間・音声通話の有無・初回購入条件が異なり、最安価格の保証ではありません。</p><p>※TH タイ：Trueの30GBはセブンイレブンでの日本人旅行者購入例。最大15Mbps、30GB超過後は最大384kbps。店舗在庫や登録条件は要確認です。</p><p>※I インドネシア：IM3はパスポート・IMEI・本人確認用写真等が必要で、対象回線の初回利用から有効期間が始まります。Smartfrenの30日5GB（約400円）は事前有効化時から日数を消費します。Tri Tourist Passは指定販売店で購入します。</p><p>※P フィリピン：DITOは現地でSIM登録が必要です。対応端末・エリアを確認してください。iPhoneは4G利用に限られます。</p><p>※MY マレーシア：U MobileはRM15（約586円）の基本料金で、オンラインの最低チャージRM16（約625円）、発行費・税など初回総額は別途確認が必要です。</p><p>※L ラオス：Lao TelecomのJaidee Touristは公式のSIM込み掲載料金ですが、実際の店頭販売状況は未確認です。オンラインeSIMは日本発行カードでの支払いや到着後の利用開始条件を確認してください。</p><p>※B ブルネイ：imagineは30日以内の滞在者向けの個人用サービス。パスポート・滞在条件の確認が必要で、通話・SMSは受信のみです。</p><p>※M ミャンマー：ATOMは2026年9月20日のヤンゴン空港での新規SIM購入例（開通税等込み）。現在の販売・在庫・価格は保証できません。旅行用eSIMやローミングでも通信遮断・端末登録等の影響を受ける場合があります。</p><p>※T 東ティモール：Telemor T3はUS$3＋公式新規物理SIM代US$1＝US$4（約650円）の試算で、掲載容量にはボーナス条件があります。Timor Telecomの7日5GBはプラン単体US$1（約160円）ですが、外国人の新規契約条件や物理SIM初回総額は未確認です。</p><p>SIM・eSIMの料金は2026年12月28日～2027年1月1日に更新された国別記事の掲載例（過去の現地購入例を含む）です。</p></details>
           </div>
-
           <div class="comparison-block">
-            <h2 class="h3" id="country-sim-wifi">国別の事前購入eSIM・現地SIM/eSIMと店舗・ホテルWi-Fi</h2>
-            <p>何GBのプランを契約すればよいかを考える前に、現地でWi-Fiがどの程度普及しているかも確認しておきたいところです。</p>
-            <p>国別の詳細記事には日本から事前準備できるeSIMの第2章と、現地で購入するSIM・eSIMの比較があります。各国のリンクからご覧ください。</p>
-            <p>ホテルやカフェなどでWi-Fiが使えれば、その分モバイル通信を使わずに済みます。</p>
-            <p>国や都市によって状況は異なりますので、詳しくは実際に渡航する地域のWi-Fi事情もあわせて調べてみてください。</p>
-            <p>30日間の料金比較表は、この国別一覧の下に掲載しています。</p>
+            <h2 class="h3" id="compare-30days">3. 海外SIM・eSIMの30日間料金比較</h2>
+            <p class="comparison-lead">30日間の通信費を、5GB以上かつ30日間をカバーする事前購入eSIMと現地SIM・eSIMで比較します。事前に有効化すると利用日数が減る商品もあります。</p>
+            <p class="comparison-lead">ahamoは海外利用開始後15日を超えると原則最大128kbpsとなるため、30日表から除外しています。通常速度で継続する場合は日数追加オプション（24時間980円）があります。楽天モバイルの追加料金は<a href="#roaming-wifi">対象容量・利用条件</a>をご確認ください。</p>
+            <p class="table-scroll-note">※表は横にスクロールできます。国名は左側に固定されます。</p>
+            <div class="comparison-table-wrap" role="region" aria-label="30日間の事前購入eSIM・現地SIM・海外ローミング料金比較" tabindex="0">
+              <table class="comparison-table sim-main-table">
+                <thead><tr><th scope="col">国</th><th scope="col">①事前購入eSIM<br>日本で準備</th><th scope="col">②現地SIM・eSIM<br>到着後に購入</th><th scope="col">楽天モバイル<br>30日・5GB利用（月10GB枠内）</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-vietnam.html">ベトナム</a></th><td>590円<small class="sim-plan-note">eSIM.co.jp（Wintel）／30日・5GB</small></td><td>約1,250円※V<small class="sim-plan-note">Viettel 5G150T／eSIM・30日・5GB/日（初回試算）</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-thailand.html">タイ</a></th><td>約1,790円<small class="sim-plan-note">Airalo／30日・10GB</small></td><td>約951円※TH<small class="sim-plan-note">True 7-Eleven／物理SIM・30日・30GB</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-philippines.html">フィリピン</a></th><td>1,457円<small class="sim-plan-note">Nomad／30日・5GB</small></td><td>約503円※P<small class="sim-plan-note">DITO Level-Up 199／eSIM・30日・20GB</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-indonesia.html">インドネシア</a></th><td>約660円※I<small class="sim-plan-note">IM3 Tourist Pack／30日・30GB</small></td><td>約880円※I<small class="sim-plan-note">Telkomsel／物理SIM・30日・25GB（受取地域限定）</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-singapore.html">シンガポール</a></th><td>約1,500円※S<small class="sim-plan-note">StarHub Tourist eSIM Lite／30日・300GB</small></td><td>約1,500円※S<small class="sim-plan-note">M1 Tourist／SIM・eSIM・30日・500GB</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-malaysia.html">マレーシア</a></th><td>2,800円<small class="sim-plan-note">Ubigi／30日・10GB</small></td><td>約1,367円※MY<small class="sim-plan-note">Tune Talk Travel FAST／30日・250GB（基本料金）</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-cambodia.html">カンボジア</a></th><td>約2,120円<small class="sim-plan-note">Airalo／30日・5GB</small></td><td>約1,630円<small class="sim-plan-note">Smart Traveller Premium／物理SIM・30日・60GB</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-china.html">中国</a></th><td>2,800円<small class="sim-plan-note">Ubigi／30日・10GB</small></td><td>約3,650～4,870円<small class="sim-plan-note">China Unicom／物理SIM・30日・30GB</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-laos.html">ラオス</a></th><td>約2,920円<small class="sim-plan-note">Saily／30日・5GB</small></td><td>約1,580円※L<small class="sim-plan-note">Lao Telecom／物理SIM・30日・45GB（掲載料金）</small></td><td class="price-zero">追加0円※</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-myanmar.html">ミャンマー</a></th><td>約2,920円※M<small class="sim-plan-note">Roamify／30日・10GB</small></td><td>約1,540円※M<small class="sim-plan-note">ATOM／物理SIM・30日・21.6GB（空港購入例）</small></td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-brunei.html">ブルネイ</a></th><td>約2,920円<small class="sim-plan-note">Nomad／30日・5GB</small></td><td>約1,870円※B<small class="sim-plan-note">imagine／SIM・eSIM・30日・40GB</small></td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-timor-leste.html">東ティモール</a></th><td>1,623円※T<small class="sim-plan-note">Esimky／30日・5GB（回線未公表）</small></td><td>約1,950円※T<small class="sim-plan-note">Telemor T11／物理SIM・30日・105GB（初回試算）</small></td><td class="not-available">データ対象外</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <details class="article-notes sim-plan-details"><summary>30日間の料金・購入条件の注記（購入前にご確認ください）</summary><p><strong>30日比較の注記：</strong>①は国別記事第2章で日本から事前準備できる商品、②は現地登録が必要な別商品例です。出発前に有効化すると有効日数が減る場合があります。商品ごとの初回総額・容量・有効期間・購入条件をご確認ください。</p><p>※V ベトナム：Viettelはプラン150,000VND＋標準eSIM発行料50,000VND＝200,000VND（約1,250円）の試算で、旅行者窓口での確定総額ではありません。</p><p>※TH タイ：Trueは7日表と同じ30日30GBの現地購入例です。最大15Mbps、30GB超過後最大384kbps。</p><p>※I インドネシア：IM3は本人確認・IMEI登録が必要です。Telkomselは事前予約の物理SIMをバリ島・マンダリカの指定受取場所で受け取る場合の料金で、全国共通ではありません。</p><p>※P フィリピン：DITOは現地SIM登録、対応端末・エリアの確認が必要です。iPhoneは4G利用に限られます。</p><p>※MY マレーシア：Tune Talk Travel FASTはRM35（約1,367円）の掲載プラン料金です。SIM発行費・税、実際の初回総額は購入時に確認してください。</p><p>カンボジア：Cellcard eArrival連携の30日90GB（約980円）もありますが、渡航前の本人確認・設定完了条件等が未確認のため①には採用していません。</p><p>※S シンガポール：StarHub Tourist eSIM Liteはデータ専用でオンライン本人確認が必要（購入後18日以内に有効化）。M1は現地電話番号・通話・SMS対応で、店頭・eSIMの購入条件が異なります。</p><p>※L ラオス：Lao Telecomの30日45GBは掲載料金で、旅行者の新規購入総額・店頭販売状況は確認が必要です。</p><p>※B ブルネイ：imagineは7日表と同じ30日40GBの個人用サービスです。通話・SMSは受信のみ。</p><p>※M ミャンマー：ATOMは2026年9月20日のヤンゴン空港購入例（開通税等込み）。現在の販売・価格は保証できず、旅行用eSIMやローミングでも通信遮断等の影響を受ける場合があります。</p><p>※T 東ティモール：Esimkyは接続先回線が未公表です。Telemor T11はUS$11＋新規物理SIM代US$1＝US$12（約1,950円）の試算で、掲載容量にはボーナス条件があります。</p><p>SIM・eSIMの料金は2026年12月28日～2027年1月1日に更新された国別記事の掲載例（過去の現地購入例を含む）です。</p></details>
+          </div>
+          <div class="comparison-block">
+            <h2 class="h3" id="roaming-wifi">4. 海外ローミングとレンタルWi-Fiの料金・利用条件</h2>
+            <h3 class="h5">ahamo・楽天モバイルの海外ローミング</h3>
+            <p>ahamoの追加0円は既存契約者の海外データ通信分です。月最大40GBかつ国内外共通の契約残容量内、海外利用開始から15日経過後は原則最大128kbpsとなります。日数追加オプションは24時間980円です。</p>
+            <p>楽天モバイルの追加0円は既存契約者の月10GBまでの海外高速通信枠内で5GB利用した場合です（2026年12月1日開始の増量キャンペーン・終了日未定）。最初の2GBは国内プランの利用量にも加算され、10GB超過後は最大128kbps、追加高速データは1GB・500円です。月額契約料金・通話料は別途必要です。</p>
+            
+            <h3 class="h5 mt-4">docomo・au・SoftBank・WiFiBOXの参考料金</h3>
+            <div class="article-notes mb-3"><p>※docomo・au・SoftBank・WiFiBOXの「旧参考料金」は2026年9月25日調査時の料金例です。今回、各国の詳細記事で確認できた条件は反映していますが、それ以外の料金・対象エリア・契約別特典は再確認していません。渡航前に最新の公式条件をご確認ください。「要確認」は現行条件の確認が必要な項目、「データ対象外」は国別記事で対象外と確認した項目、「現在利用不可」は現時点で利用不可と案内されている項目です。</p></div>
+            <h4 class="h6 mt-3">7日間の参考料金</h4>
+            <p class="table-scroll-note">※表は横にスクロールできます。国名は左側に固定されます。</p>
+            <div class="comparison-table-wrap" role="region" aria-label="7日間のその他ローミング・レンタルWi-Fi参考料金比較" tabindex="0">
+              <table class="comparison-table sim-reference-table">
+                <thead><tr><th scope="col">国</th><th scope="col">docomo<br>旧参考料金※<br>7日・国内データ容量利用</th><th scope="col">au海外放題<br>旧参考料金※<br>7日・定額</th><th scope="col">SoftBank<br>旧参考料金※<br>7日・定額</th><th scope="col">WiFiBOX<br>旧参考料金※<br>7日・1GB/日</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-vietnam.html">ベトナム</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>4,830円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-thailand.html">タイ</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>4,830円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-indonesia.html">インドネシア</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-philippines.html">フィリピン</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-malaysia.html">マレーシア</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-cambodia.html">カンボジア</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>7,630円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-singapore.html">シンガポール</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>6,230円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-china.html">中国</a></th><td>5,280円</td><td>7,000円</td><td>6,860円</td><td>6,230円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-laos.html">ラオス</a></th><td>5,280円</td><td>5,600円</td><td>6,860円</td><td>8,330円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-brunei.html">ブルネイ</a></th><td>5,280円<small class="sim-plan-note">国別記事の掲載例</small></td><td class="not-available">データ対象外</td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-myanmar.html">ミャンマー</a></th><td>5,280円<small class="sim-plan-note">国別記事の掲載例・通信状況注意</small></td><td class="not-available">現在利用不可</td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-timor-leste.html">東ティモール</a></th><td class="not-available">要確認</td><td class="not-available">データ対象外</td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="h6 mt-4">30日間の参考料金</h4>
+            <p class="table-scroll-note">※表は横にスクロールできます。国名は左側に固定されます。</p>
+            <div class="comparison-table-wrap" role="region" aria-label="30日間のその他ローミング・レンタルWi-Fi参考料金比較" tabindex="0">
+              <table class="comparison-table sim-reference-table">
+                <thead><tr><th scope="col">国</th><th scope="col">docomo<br>旧参考料金※<br>30日・国内データ容量利用</th><th scope="col">au海外放題<br>旧参考料金※<br>30日・定額</th><th scope="col">SoftBank<br>旧参考料金※<br>30日・定額</th><th scope="col">WiFiBOX<br>旧参考料金※<br>30日・1GB/日</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-vietnam.html">ベトナム</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>20,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-thailand.html">タイ</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>20,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-philippines.html">フィリピン</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-indonesia.html">インドネシア</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-singapore.html">シンガポール</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-malaysia.html">マレーシア</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-cambodia.html">カンボジア</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>32,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-china.html">中国</a></th><td>22,480円</td><td>30,000円</td><td>29,400円</td><td>26,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-laos.html">ラオス</a></th><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>35,700円</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-myanmar.html">ミャンマー</a></th><td class="not-available">要確認</td><td class="not-available">現在利用不可</td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-brunei.html">ブルネイ</a></th><td class="not-available">要確認</td><td class="not-available">データ対象外</td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                  <tr><th scope="row"><a href="/contents/overseas-business-trip-sim-esim-timor-leste.html">東ティモール</a></th><td class="not-available">要確認</td><td class="not-available">データ対象外</td><td class="not-available">要確認</td><td class="not-available">要確認</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="comparison-block">
+            <h2 class="h3" id="country-sim-wifi">5. 国別のSIM・eSIM購入方法とWi-Fi事情</h2>
+            <p>ホテルやカフェでWi-Fiが使えれば、モバイル通信の使用量を抑えられます。渡航先の都市や地域によって状況は異なります。</p>
+            <p>国別の詳細記事では、事前購入できるeSIM、現地SIMカードの料金・購入場所・開通手順、海外ローミングの条件などを紹介しています。</p>
             <p class="table-scroll-note">※表は横にスクロールできます。</p>
             <div class="comparison-table-wrap" role="region" aria-label="中国・ASEAN諸国の現地SIM紹介と店舗・ホテルWi-Fi実用度比較" tabindex="0">
               <table class="wifi-table">
@@ -245,33 +356,6 @@
                 </tbody>
               </table>
             </div>
-          </div>
-
-          <div class="comparison-block">
-            <h2 class="h3" id="compare-30days">30日間の通信費｜事前準備できるeSIMと現地SIM・eSIM</h2>
-            <p>ahamoは、15日を超えると通信速度が最大128kbpsに制限されるため、表には掲載していません。</p>
-            <p class="comparison-lead">30日間の5GB以上の商品例を①日本で事前準備できるeSIMと②現地で購入するSIM・eSIMに分けて掲載します。①は子ページの第2章にある商品から採用し、対象の30日商品が未掲載なら旧価格を流用せず「対象商品未確認」としています。②では同じ事前準備商品を重複採用しません。出発前に有効化すると現地での利用日数が短くなる商品もあります。</p>
-            <p class="table-scroll-note">※表は横にスクロールできます。国名は左側に固定されます。</p>
-            <div class="comparison-table-wrap" role="region" aria-label="中国・ASEAN諸国の30日間スマホ通信費比較" tabindex="0">
-              <table class="comparison-table">
-                <thead><tr><th scope="col">国</th><th scope="col">①日本で事前準備<br>到着後すぐ使えるeSIM</th><th scope="col">②現地で購入するSIM・eSIM<br>購入・登録・開通</th><th scope="col">楽天モバイル<br>30日・5GB利用</th><th scope="col">docomo<br>30日・国内データ容量利用</th><th scope="col">au海外放題<br>30日・定額</th><th scope="col">SoftBank<br>30日・定額</th><th scope="col">WiFiBOX<br>30日・1GB/日</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row">ベトナム</th><td><span class="not-available">対象商品未確認</span><small class="sim-plan-note">第2章に30日商品未掲載</small></td><td>約1,180円※V<small class="sim-plan-note">Viettel／30日・5GB/日・eSIM初回費用試算</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>20,700円</td></tr>
-                  <tr><th scope="row">タイ</th><td>1,800円<small class="sim-plan-note">Ubigi／30日・10GB</small></td><td>約5,520円<small class="sim-plan-note">True／30日・無制限（現地登録）</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>20,700円</td></tr>
-                  <tr><th scope="row">フィリピン</th><td>約2,670円<small class="sim-plan-note">Nomad／30日・10GB</small></td><td>約1,010円※P<small class="sim-plan-note">Smart通常eSIM＋30日・24GB（現地登録）</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
-                  <tr><th scope="row">インドネシア</th><td>約390円※I<small class="sim-plan-note">Smartfren／30日・5GB（事前有効化で日数消費）</small></td><td><span class="not-available">対象商品未確認</span><small class="sim-plan-note">事前準備商品以外の30日初回総額未確認※I</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
-                  <tr><th scope="row">シンガポール</th><td>約1,450円<small class="sim-plan-note">StarHubデータ専用／30日・300GB</small></td><td>約1,450円※S<small class="sim-plan-note">M1 Tourist／30日・500GB（店頭条件確認）</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
-                  <tr><th scope="row">マレーシア</th><td><span class="not-available">対象商品未確認</span><small class="sim-plan-note">第2章に30日商品未掲載</small></td><td>約2,260円※MY<small class="sim-plan-note">CelcomDigi／30日・400GB</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>26,700円</td></tr>
-                  <tr><th scope="row">カンボジア</th><td><span class="not-available">対象商品未確認</span><small class="sim-plan-note">cellcardは日本での設定完了条件未確認※C</small></td><td>約3,040円※C<small class="sim-plan-note">Cellcard Traveller／30日・30GB</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>32,700円</td></tr>
-                  <tr><th scope="row">中国</th><td>5,400円<small class="sim-plan-note">Ubigi／30日・25GB</small></td><td>約3,400円～<small class="sim-plan-note">China Unicom／物理SIM・30日・30GB</small></td><td>1,500円</td><td>22,480円</td><td>30,000円</td><td>29,400円</td><td>26,700円</td></tr>
-                  <tr><th scope="row">ラオス</th><td>約2,840円<small class="sim-plan-note">Saily／30日・5GB</small></td><td><span class="not-available">対象商品未確認</span><small class="sim-plan-note">30日追加プランの初回総額・適用条件未確認※L</small></td><td>1,500円</td><td>22,480円</td><td>24,000円</td><td>29,400円</td><td>35,700円</td></tr>
-                  <tr><th scope="row">ミャンマー</th><td>約7,400円※M<small class="sim-plan-note">Orange Travel／30日・20GB</small></td><td>約3,360円※M<small class="sim-plan-note">MPT／物理SIM・30日・7GB（税額試算）</small></td><td>1,500円</td><td>22,480円</td><td>30,000円</td><td>29,400円</td><td class="not-available">―</td></tr>
-                  <tr><th scope="row">ブルネイ</th><td>約2,830円<small class="sim-plan-note">Nomad／30日・5GB</small></td><td><span class="not-available">対象商品未確認</span><small class="sim-plan-note">30日旅行者向け初回総額未確認※B</small></td><td class="not-available">―</td><td>22,480円</td><td class="not-available">―</td><td>29,400円</td><td class="not-available">―</td></tr>
-                  <tr><th scope="row">東ティモール</th><td>約2,370円<small class="sim-plan-note">Nomad／30日・5GB</small></td><td>約4,110円※T<small class="sim-plan-note">Telemor／物理SIM＋30日無制限（試算）</small></td><td class="not-available">―</td><td>29,400円</td><td class="not-available">―</td><td>29,400円</td><td class="not-available">―</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="article-notes"><p><strong>30日比較の注記：</strong>①は子ページ第2章で日本から事前準備できると確認した商品、②は現地登録が必要な別商品例です。「対象商品未確認」は本表の条件を満たす商品を子ページで確認できていない意味で、サービスが存在しないとは限りません。出発前の有効化で有効日数が減る場合があります。</p><p>※I インドネシア：①Smartfrenは日本で有効化すると30日間の期限がその時点から始まります。②の別商品で30日間の初回総額は確認できていません。</p><p>※V ベトナム：②Viettelの約1,180円はプラン150,000VND＋標準eSIM発行料50,000VND＝200,000VNDの試算で、旅行者窓口での確定総額ではありません。①の子ページ第2章に30日商品は未掲載です。</p><p>※P フィリピン：②Smartは通常プリペイドeSIM本体99ペソ＋ALL DATA 299（30日24GB）の初回総額約1,010円で、到着後にSIM登録が必要です。</p><p>※MY マレーシア：②CelcomDigiの旅行者向け30日プランRM60（約2,260円）。U MobileのRM50（約1,890円）はTourist回線取得後の追加プラン料金で新規購入総額ではありません。</p><p>※C カンボジア：②Cellcard Travellerは30日30GB・US$20（約3,040円）。eArrival連携の30日90GB・US$6（約910円）は本人確認・初回総額と渡航前の設定完了条件が未確認です。</p><p>※S シンガポール：②M1 Touristは30日500GB・S$12（約1,450円）。店頭限定商品とeSIMの購入条件は異なります。SIMBAは自動更新・解約時の最終支払額が未確認です。</p><p>※L ラオス：30日データ追加料金はSIM/eSIMの初回発行費・プラン適用条件が未確認です。※B ブルネイ：現地旅行者向けの30日初回総額を確認できていません。</p><p>※M ミャンマー：②MPTの約3,360円は開通税20,000MMKを別途加算した場合の試算で、税の包含関係は未確認です。</p><p>※T 東ティモール：②Telemorは30日無制限US$25＋物理SIM US$1＝US$26（約4,110円）の試算。Timor Telecomの30日20GBはプラン単体US$4（約630円）、標準eSIM発行費US$1を加えると約790円ですが、外国人旅行者の新規eSIM契約条件と物理SIM初回総額が未確認です。</p><p>ahamoは海外利用開始後15日超で最大128kbpsに制限されるため30日表に掲載していません。楽天モバイルの1,500円は海外5GB利用時の追加費用例です。ほかのローミング・WiFiBOX料金は契約ごとの割引や特典を一律には反映していません。料金は2026年9月25日時点の国別記事の掲載例です。</p></div>
           </div>
         </div>
       </section>
