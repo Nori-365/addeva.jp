@@ -120,7 +120,9 @@
     .water-experience{border-left:3px solid #b6cbd0;padding:9px 0 9px 14px;margin:12px 0;}
     .water-experience p{margin-bottom:.45rem;}
     .water-photo{margin:16px 0;}
-    .water-photo-centered{max-width:640px;margin:16px auto;}
+    .water-intro-media{display:grid;gap:16px;align-items:start;margin-top:14px;}
+    .water-intro-media .water-photo,.water-intro-media .article-toc{margin:0;min-width:0;}
+    @media(min-width:992px){.water-intro-media{grid-template-columns:minmax(0,3fr) minmax(0,2fr);}.water-intro-photo{grid-column:2;grid-row:1;}.water-intro-media .article-toc{grid-column:1;grid-row:1;}}
     .water-photo figcaption{font-size:.8rem;color:#68717a;margin-top:4px;}
     .water-sources{font-size:.9rem;padding-left:1.4em;}
     .water-sources li{margin:6px 0;}
@@ -153,22 +155,27 @@
           <h1 class="h2 mb-0">ベトナムの水道水は飲める？ホーチミンの歯磨き・氷・生野菜事情</h1>
           <p class="water-meta">ADDEVAのN ｜ <time datetime="2027-01-01">2027年1月1日</time></p>
           <div class="quick-answer">
-            <p><strong>ベトナムでは、保健当局や水道事業者は、水道水を直接飲むことを推奨していませんが、適切に処理された水道水を沸かして飲むことは推奨しています。</strong></p>
-            <p>その理由の一つは、浄水場で処理された水が家庭に届くまでに、古い水道管や貯水槽などで再汚染される可能性があるためです。<a href="https://www.hcdc.vn/huong-dan-xu-ly-nuoc-ho-gia-dinh-bang-cac-bien-phap-don-gian-XyASfq.html">ホーチミン市疾病管理センター（HCDC）</a>も、家庭向けの水処理ガイドで、処理済みの水を飲む前に煮沸するよう案内しています。</p>
-            <p>こんにちは。ADDEVAのNです。私自身もベトナムで生活する中で、飲み水、歯磨き、野菜の洗浄など、用途に応じて水を使い分けています。短期の旅行や出張と、長期滞在では何に気をつければよいのか、現地の水質検査の結果と私自身の経験を交えながら紹介します。</p>
+            <p><strong>ベトナムの保健当局や水道事業者は、水道水の直接飲用を推奨せず、適切に処理された水は沸かして飲むよう案内しています。</strong></p>
+            <p>浄水場で処理した水も、古い水道管や貯水槽で再汚染される可能性があります。<a href="https://www.hcdc.vn/huong-dan-xu-ly-nuoc-ho-gia-dinh-bang-cac-bien-phap-don-gian-XyASfq.html">ホーチミン市疾病管理センター（HCDC）</a>も、家庭で処理した水は飲む前に煮沸するよう案内しています。</p>
+            <p>こんにちは。ADDEVAのNです。ベトナムでの生活経験と現地の水質検査結果をもとに、旅行・出張や長期滞在での水の使い分けを紹介します。</p>
           </div>
-          <nav class="article-toc" aria-label="この記事の目次">
-            <strong>目次</strong>
-            <ol>
-              <li><a href="#water-hardness">ベトナムの水道水は軟水？都市別の硬度比較</a></li>
-              <li><a href="#ho-chi-minh">ホーチミンの水道水と2026年の水質検査結果</a></li>
-              <li><a href="#boiled-water">水道水は沸かせば飲める？</a></li>
-              <li><a href="#toothbrushing">歯磨きに水道水を使ってもいい？</a></li>
-              <li><a href="#ice">飲食店の氷は大丈夫？</a></li>
-              <li><a href="#raw-vegetables">生野菜・サラダと洗い水</a></li>
-              <li><a href="#hotel">ホテルや長期滞在での水の使い分け</a></li>
-            </ol>
-          </nav>
+          <div class="water-intro-media">
+            <figure class="water-photo water-intro-photo">
+              <img src="/assets/img/contents/overseas-business-trip-water/4.webp" alt="水質検査室で水の検体を分析する様子（イメージ）" width="1536" height="1024" class="img-fluid w-100 rounded-3 border" decoding="async">
+            </figure>
+            <nav class="article-toc" aria-label="この記事の目次">
+              <strong>目次</strong>
+              <ol>
+                <li><a href="#water-hardness">ベトナムの水道水は軟水？都市別の硬度比較</a></li>
+                <li><a href="#ho-chi-minh">ホーチミンの水道水と2026年の水質検査結果</a></li>
+                <li><a href="#boiled-water">水道水は沸かせば飲める？</a></li>
+                <li><a href="#toothbrushing">歯磨きに水道水を使ってもいい？</a></li>
+                <li><a href="#ice">飲食店の氷は大丈夫？</a></li>
+                <li><a href="#raw-vegetables">生野菜・サラダと洗い水</a></li>
+                <li><a href="#hotel">ホテルや長期滞在での水の使い分け</a></li>
+              </ol>
+            </nav>
+          </div>
         </div>
       </section>
       <section class="section article-content-section" aria-labelledby="water-hardness">
@@ -201,9 +208,6 @@
       <section class="section article-content-section" aria-labelledby="ho-chi-minh">
         <div class="container container-narrow article-body">
           <h2 class="h3" id="ho-chi-minh">ホーチミンの水道水はどれくらい安全？</h2>
-          <figure class="water-photo water-photo-centered">
-            <img src="/assets/img/contents/overseas-business-trip-water/4.webp" alt="水質検査室で水の検体を分析する様子（イメージ）" width="1536" height="1024" class="img-fluid w-100 rounded-3 border" loading="lazy">
-          </figure>
           <h3 class="h4">2026年10月の水質検査結果</h3>
           <p>ホーチミン市疾病管理センター（HCDC）が4つの浄水場・配水網で実施した99項目の化学・微生物などの検査では、<strong>115検体のうち113検体（98.3%）が生活用水の基準に適合</strong>していました。</p>
           <div class="water-table-wrap">
