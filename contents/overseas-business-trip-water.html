@@ -65,7 +65,11 @@
       .vegetable-washing-table th,.vegetable-washing-table td{padding:10px 3px;}
     }
     @media(max-width:767.98px){.ice-percentage{display:block;}}
-    #article-top,.article-content-section h2[id]{scroll-margin-top:calc(var(--addeva-header-height, 64px) + env(safe-area-inset-top, 0px) + 16px);}
+    html{scroll-behavior:smooth;}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+    .country-pages-jump{margin:.65rem 0 0;font-size:.95rem;}
+    .country-pages-jump a{display:inline-block;padding:4px 0;text-underline-offset:3px;}
+    #article-top,#country-pages,.article-content-section h2[id]{scroll-margin-top:calc(var(--addeva-header-height, 64px) + env(safe-area-inset-top, 0px) + 16px);}
     .water-hero-summary{margin:.65rem 0 0;font-size:.98rem;line-height:1.65;}
     .article-jump-nav{margin-top:18px;padding:0 2px;font-size:.92rem;}
     .article-jump-nav strong{display:block;margin-bottom:6px;font-size:.95rem;}
@@ -105,23 +109,7 @@
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・水事情編 ―</div>
           <h1 class="h2 mb-0">海外出張・海外旅行の水道水事情｜中国・東南アジア12か国を比較</h1>
           <p class="water-hero-summary">現地の公的な案内と日本人の生活体験をもとに、飲み水・歯磨き・氷・生野菜事情を比較しました。</p>
-          <nav class="water-country-nav" id="country-pages" aria-label="国別の水道水事情（上部・詳細ページへのリンク）">
-            <strong>国別の水道水事情｜各国の詳細ページへ</strong>
-            <ul class="water-country-grid">
-              <li><a href="/contents/overseas-business-trip-water-vietnam.html" aria-label="ベトナムの水道水事情"><span>ベトナム</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-thailand.html" aria-label="タイの水道水事情"><span>タイ</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-malaysia.html" aria-label="マレーシアの水道水事情"><span>マレーシア</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-singapore.html" aria-label="シンガポールの水道水事情"><span>シンガポール</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-indonesia.html" aria-label="インドネシアの水道水事情"><span>インドネシア</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-philippines.html" aria-label="フィリピンの水道水事情"><span>フィリピン</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-cambodia.html" aria-label="カンボジアの水道水事情"><span>カンボジア</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-laos.html" aria-label="ラオスの水道水事情"><span>ラオス</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-myanmar.html" aria-label="ミャンマーの水道水事情"><span>ミャンマー</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-brunei.html" aria-label="ブルネイの水道水事情"><span>ブルネイ</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-timor-leste.html" aria-label="東ティモールの水道水事情"><span>東ティモール</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-              <li><a href="/contents/overseas-business-trip-water-china.html" aria-label="中国の水道水事情"><span>中国</span><span class="country-direction" aria-hidden="true">›</span></a></li>
-            </ul>
-          </nav>
+          <p class="country-pages-jump"><a href="#country-pages">各国別のページはこちら</a></p>
           <nav class="article-jump-nav" aria-label="目次（このページ内の各項目へ）">
             <strong>目次｜このページ内の各項目へ</strong>
             <ol>
@@ -356,7 +344,7 @@
           <p>最後に参考資料として、国別記事で調査した現地の保健当局や水道事業者の案内と、日本の外務省・在外公館の案内を一覧にしました。</p>
           <p>実は今回、最初に調べたのは、各国の公的情報をもとにした水道水の安全性でした。しかし、その結果が私自身の体験とは少し違っていたため、現地での実際の水の使い方も調べることにしました。</p>
           <p>これは私の勝手な想像ですが、浄水された水が家庭の蛇口に届くまでの配水管や、建物内の貯水槽・配管などの条件が、国や地域によってかなり違うことも関係しているのではないかと考えています。</p>
-          <nav class="water-country-nav" aria-label="国別の水道水事情（下部・詳細ページへのリンク）">
+          <nav class="water-country-nav" id="country-pages" aria-label="国別の水道水事情（下部・詳細ページへのリンク）">
             <strong>国別の水道水事情｜各国の詳細ページへ</strong>
             <ul class="water-country-grid">
               <li><a href="/contents/overseas-business-trip-water-vietnam.html" aria-label="ベトナムの水道水事情"><span>ベトナム</span><span class="country-direction" aria-hidden="true">›</span></a></li>
