@@ -37,6 +37,19 @@
     .article-data-table .table-detail{display:block;font-size:.78rem;color:var(--bs-secondary-color);font-weight:400;}
     .article-data-note{font-size:.875rem;line-height:1.6;color:var(--bs-secondary-color);}
     .article-data-table .overall-row>*{font-weight:700;background:#f8f9fa;}
+    .transport-chart{margin:1.1rem 0 1.2rem;padding:clamp(1rem,3vw,1.5rem);border:1px solid var(--line,#dee2e6);border-radius:12px;background:#f8fafc;color:#1f2937;}
+    .transport-chart-title{font-weight:700;font-size:1rem;margin-bottom:1rem;}
+    .transport-chart-row+.transport-chart-row{margin-top:.9rem;}
+    .transport-chart-label{display:flex;gap:.75rem;align-items:baseline;justify-content:space-between;line-height:1.45;font-weight:600;font-size:.95rem;margin-bottom:.3rem;}
+    .transport-chart-value{flex-shrink:0;font-size:1.18rem;font-weight:700;font-variant-numeric:tabular-nums;}
+    .transport-chart-track{width:100%;height:clamp(22px,4vw,28px);background:#e5e7eb;border-radius:5px;overflow:hidden;}
+    .transport-chart-bar{display:block;height:100%;width:var(--bar-width);border-radius:5px;}
+    .transport-chart-rail .transport-chart-bar{background:#64748b;}
+    .transport-chart-car .transport-chart-bar{background:#94a3b8;}
+    .transport-chart-bus .transport-chart-bar{background:#15803d;}
+    .transport-chart-bus .transport-chart-label{color:#166534;}
+    .transport-chart-axis{display:flex;justify-content:space-between;margin-top:.35rem;font-size:.75rem;color:#64748b;font-variant-numeric:tabular-nums;}
+    .transport-chart-source{margin-top:.7rem;font-size:.8rem;line-height:1.5;color:#475569;}
     @media (min-width:992px){
       .article-float-figure{width:42%;}
       .article-float-figure.float-right{float:right;margin:0 0 1rem 1.5rem;}
@@ -101,7 +114,26 @@
         <div class="container container-narrow article-body">
           <h2 class="h3">空港までの交通手段の利用率 ― 電車・車・バスを比較</h2>
           <p>海外出張や海外旅行で空港へ行くとき、電車・マイカー（自家用車）・空港バスのうち、どの交通手段が便利でしょうか。料金や所要時間だけでなく、旅行期間中の駐車料金や大きな荷物を持って移動する負担も考えてみましょう。</p>
-          <p>国土交通省の2025年度国際航空旅客動態調査によると、日本人の国際線出発旅客が空港に着く直前に利用した交通手段は、全国で<strong>電車・鉄道54.4％、バス18.6％、乗用車17.9％</strong>。バスは既に一定の割合で利用されていますが、空港によっても大きな違いがあります。</p>
+          <p>国土交通省の2025年度国際航空旅客動態調査から、日本人の国際線出発旅客が空港に着く直前に利用した主な交通手段を比較してみました。</p>
+          <figure class="transport-chart" aria-labelledby="transport-chart-title">
+            <figcaption class="transport-chart-title" id="transport-chart-title">空港までの主な交通手段の利用率（全国）</figcaption>
+            <div class="transport-chart-row transport-chart-rail">
+              <div class="transport-chart-label"><span>電車・鉄道</span><span class="transport-chart-value">54.4%</span></div>
+              <div class="transport-chart-track" aria-hidden="true"><span class="transport-chart-bar" style="--bar-width:90.6667%"></span></div>
+            </div>
+            <div class="transport-chart-row transport-chart-car">
+              <div class="transport-chart-label"><span>乗用車（自家用車・送迎など）</span><span class="transport-chart-value">17.9%</span></div>
+              <div class="transport-chart-track" aria-hidden="true"><span class="transport-chart-bar" style="--bar-width:29.8333%"></span></div>
+            </div>
+            <div class="transport-chart-row transport-chart-bus">
+              <div class="transport-chart-label"><span>空港直行バス（リムジンバスなど）</span><span class="transport-chart-value">17.5%</span></div>
+              <div class="transport-chart-track" aria-hidden="true"><span class="transport-chart-bar" style="--bar-width:29.1667%"></span></div>
+            </div>
+            <div class="transport-chart-axis" aria-hidden="true"><span>0%</span><span>20%</span><span>40%</span><span>60%</span></div>
+            <div class="transport-chart-source">国土交通省「令和7年度国際航空旅客動態調査」日本人国際線出発旅客の最終アクセス交通手段より主要3手段を抜粋。鉄道にはモノレール、乗用車には駐車場利用と送迎等を含みます。</div>
+          </figure>
+          <p>電車・鉄道が54.4％と圧倒的に多い一方で、<strong>空港直行バス（リムジンバスなど）の利用率は17.5％で、乗用車の17.9％とほぼ同じ</strong>です。既に多くの人が利用している交通手段ですが、普段から電車やマイカーを利用している方にとっては、意外な穴場の交通手段かもしれません。</p>
+          <p>主要5空港別に見ると、交通手段の利用率にも大きな違いがあります。下の表では、空港直行バスに路線バス・貸切バスなども加えた利用率（全国18.6％）を掲載しています。</p>
           <div class="table-responsive mb-2" role="region" aria-label="主要空港別の最終アクセス交通手段の利用率" tabindex="0">
             <table class="table table-bordered article-data-table mb-0">
               <thead><tr><th scope="col">空港</th><th scope="col" class="text-end">電車・鉄道</th><th scope="col" class="text-end">バス</th><th scope="col" class="text-end">乗用車</th><th scope="col" class="text-end">タクシー</th><th scope="col" class="text-end">その他</th></tr></thead>
