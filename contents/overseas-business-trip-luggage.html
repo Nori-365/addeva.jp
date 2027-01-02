@@ -43,6 +43,13 @@
       .article-body{font-size:1rem;line-height:1.75;}
       .article-body h3:not(:first-child){margin-top:1.25rem;}
     }
+    .article-breadcrumb{font-size:.83rem;line-height:1.55;margin:0 0 12px;color:#59616b;}
+    .article-breadcrumb ol{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 7px;list-style:none;margin:0;padding:0;}
+    .article-breadcrumb li{display:inline-flex;align-items:baseline;min-width:0;max-width:100%;overflow-wrap:anywhere;}
+    .article-breadcrumb li+li::before{content:"›";margin-right:7px;color:#747d86;flex:none;}
+    .article-breadcrumb a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .article-breadcrumb [aria-current="page"]{min-width:0;overflow-wrap:anywhere;}
+    @media(max-width:767.98px){.article-breadcrumb{font-size:.78rem;}}
   </style>
 
   <meta property="og:site_name" content="ADDEVA">
@@ -76,6 +83,33 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://addeva.jp/contents/overseas-business-trip-luggage.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://addeva.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "読み物",
+          "item": "https://addeva.jp/contents/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "海外出張のバッグ選び",
+          "item": "https://addeva.jp/contents/overseas-business-trip-luggage.html"
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <div data-include="/includes/header.html" aria-busy="true"></div>
@@ -84,6 +118,13 @@
     <article>
       <section class="section article-hero">
         <div class="container container-narrow">
+          <nav class="article-breadcrumb" aria-label="パンくずリスト">
+            <ol>
+              <li><a href="/">ホーム</a></li>
+              <li><a href="/contents/">読み物</a></li>
+              <li><span aria-current="page">海外出張のバッグ選び</span></li>
+            </ol>
+          </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・バッグ編 ―</div>
           <h1 class="h2 mb-3">海外出張のバッグ・ビジネスリュック・スーツケース。<br class="d-sm-none">荷物の組み合わせと選び方</h1>
           <p class="text-secondary mb-0">海外出張のバッグ選び。荷物の組み合わせと使い分けを紹介。</p>
