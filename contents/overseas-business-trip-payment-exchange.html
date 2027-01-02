@@ -330,7 +330,7 @@
         "@id": "https://addeva.jp/contents/overseas-business-trip-payment-exchange.html"
       },
       "datePublished": "2026-09-09",
-      "dateModified": "2026-09-10",
+      "dateModified": "2027-01-02",
       "author": {
         "@type": "Person",
         "name": "ADDEVAのN"
@@ -392,8 +392,8 @@
           </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・決済と両替編 ―</div>
           <h1 class="h2 mb-0">海外出張の両替・支払い方法｜現金・Wise・QR決済を中国・ASEAN各国で比較</h1>
-          <p class="article-author-meta small text-secondary mt-2 mb-2">ADDEVAのN ｜ 本文更新：<time datetime="2026-09-10">2026年9月10日</time></p>
-          <p class="text-secondary mb-0">海外出張の決済・両替は、現地で使える現金・カード・QR決済、両替やATM利用の費用、帰国時に余った外貨を戻す費用を合わせて比較します。国別の比較値は2026年9月10日時点の調査・参考推計です。最新の申告条件・手数料は渡航先の税関や各サービスで確認してください。</p>
+          <p class="article-author-meta small text-secondary mt-2 mb-2">ADDEVAのN ｜ 本文更新：<time datetime="2027-01-02">2027年1月2日</time></p>
+          <p class="text-secondary mb-0">海外出張の決済・両替は、現地で使える現金・カード・QR決済、両替やATM利用の費用、帰国時に余った外貨を戻す費用を合わせて比較します。2027年1月2日に現金申告規定・Wiseの手数料・QR決済の対応条件を見直しました。現地の両替コストは2026年9月10日時点の調査・参考推計を保持し、成田空港GPAの最新公表レートも別表に掲載しています。</p>
         </div>
       </section>
 
@@ -442,6 +442,10 @@
               </div>
             </div>
 
+            <div class="mb-3">
+              <label for="wiseConversionRate" class="form-label fw-semibold">Wiseの両替手数料率（％）</label>
+              <div class="d-flex align-items-center gap-2 flex-wrap"><input id="wiseConversionRate" class="form-control" style="max-width:130px" type="number" min="0" max="100" step="0.01" value="0.73" inputmode="decimal"><span class="small text-secondary">初期値は前回調査の比較用仮定。利用時の手数料率に変更してください。</span></div>
+            </div>
             <div class="comparison-result" aria-live="polite">
               <div class="comparison-result-header">
                 <h3 id="countryTitle" class="comparison-country">ベトナム</h3>
@@ -450,7 +454,7 @@
 
               <div class="comparison-card">
                 <h4 class="comparison-table-title">1．現金の持ち込み・持ち出し｜申告が必要になる金額</h4>
-                <p class="cash-limit-lead">重要：申告基準を超える現金等は必ず申告してください。<strong>無申告は没収・罰則等の対象となる場合があります。</strong>なお、日本でも、現金等の合計が<strong>100万円相当を超える場合</strong>は、出国時・帰国時ともに税関への申告が必要です。<br>※日本円相当額は2026年9月10日時点の為替レートによる概算です。</p>
+                <p class="cash-limit-lead">重要：申告基準を超える現金等は必ず申告してください。<strong>無申告は没収・罰則等の対象となる場合があります。</strong>なお、日本でも、現金等の合計が<strong>100万円相当を超える場合</strong>は、出国時・帰国時ともに税関への申告が必要です。<br>※日本円相当額は2026年9月10日の参考換算値です。現行の申告要件は現地通貨・指定外貨の金額を基準に判断してください。</p>
                 <div class="cash-limit-table">
                   <div class="cash-limit-grid-head" aria-hidden="true">
                     <div>現地通貨</div>
@@ -499,11 +503,11 @@
 
               <div class="comparison-note">
                 <h4>比較表について</h4>
-                <p>※表示する為替コストは、調査時点の市場レートと各銀行・両替所などのレートを比較した目安です。為替レートや手数料は変動します。</p>
+                <p>※各銀行・現地両替所・空港の片道為替コストは2026年9月10日を中心とする過去の調査値・推計です。2027年1月2日時点の実売レートではありません。最新店頭レートは利用時にご確認ください。</p>
                 <p>※「推計」「参考推計」「実測参考」などの表示は、公開されているレートや利用例などから算出した参考値で、固定料金ではありません。</p>
                 <p>※公開実売レートが取得できない項目は、直近の実測値、当日公表レート、同種窓口の料金水準などから参考レンジを推計しています。正確な店頭レートは利用時に確認してください。</p>
-                <p>※Wiseの実際の両替手数料は通貨・利用額・利用時点によって異なります。表では比較のため、約0.73％〜を目安として使用しています。</p>
-                <p>※日本居住者のWise ATM出金は、月25,000円相当まではWise側の出金手数料が無料で、それを超える部分には100円＋1.75％が加わります。これとは別に現地ATM運営会社から手数料を請求される場合があります。</p>
+                <p>※Wiseの公式料金は両替手数料0.27％〜（通貨・金額等によって変動）。保有している通貨でのカード決済は無料です。比較表では前回の試算値0.73％を初期値とし、実際に表示された手数料率に変更できます。<a href="https://wise.com/jp/pricing/" target="_blank" rel="noopener noreferrer">Wise公式料金</a>。</p>
+                <p>※日本登録のWiseは月25,000円相当までWise側の出金手数料無料。超過分は100円＋1.75％。試算は当月の無料枠が未使用で1回の出金を想定します。現地ATMの料金は別途必要です。</p>
               </div>
             </div>
           </div>
@@ -512,6 +516,15 @@
 
       <section class="section article-content-section">
         <div class="container container-narrow article-body">
+          <div class="article-float-group mt-4">
+            <h3 class="h5">日本の空港で外貨に替え、余った現金を円に戻すと？</h3>
+            <figure class="article-float-figure float-right">
+              <div class="table-responsive"><table class="table table-sm table-bordered align-middle mb-1"><caption class="caption-top fw-semibold">成田空港GPAの両替レート比較（2026年12月30日 10:59）</caption><thead class="table-light"><tr><th scope="col">通貨</th><th scope="col">円→外貨</th><th scope="col">外貨→円</th><th scope="col">往復損失率</th></tr></thead><tbody><tr><th scope="row">インドネシア（IDR）</th><td class="text-end">0.0113</td><td class="text-end">0.0063</td><td class="text-end fw-bold">44.2%</td></tr><tr><th scope="row">フィリピン（PHP）</th><td class="text-end">3.03</td><td class="text-end">2.03</td><td class="text-end fw-bold">33.0%</td></tr><tr><th scope="row">ベトナム（VND）</th><td class="text-end">0.0075</td><td class="text-end">0.0051</td><td class="text-end fw-bold">32.0%</td></tr><tr><th scope="row">マレーシア（MYR）</th><td class="text-end">43.77</td><td class="text-end">34.27</td><td class="text-end fw-bold">21.7%</td></tr><tr><th scope="row">タイ（THB）</th><td class="text-end">5.3</td><td class="text-end">4.3</td><td class="text-end fw-bold">18.9%</td></tr><tr><th scope="row">中国（CNY）</th><td class="text-end">26.41</td><td class="text-end">22.11</td><td class="text-end fw-bold">16.3%</td></tr><tr><th scope="row">シンガポール（SGD）</th><td class="text-end">133.17</td><td class="text-end">117.17</td><td class="text-end fw-bold">12.0%</td></tr><tr><th scope="row">米ドル（USD）</th><td class="text-end">166.35</td><td class="text-end">158.35</td><td class="text-end fw-bold">4.8%</td></tr></tbody></table></div>
+              <figcaption class="small text-secondary">1外貨単位あたりの円価格。往復損失率＝1−買取レート÷販売レート。為替相場が変わらず、費用を別途加えない場合の試算。出典：<a href="https://www.gpa-net.co.jp/ja/passenger-service/rate/" target="_blank" rel="noopener noreferrer">GPA公表レート</a>。</figcaption>
+            </figure>
+            <p>現金を多めに両替すると、使い切れなかった外貨を日本円へ戻す際にもコストがかかります。例えばインドネシアルピアを成田空港で1万円分購入し、そのまま同じレートで売却すると、約4,425円の差が生じます。</p>
+            <p>外貨によって売買レートの差は大きく異なります。この比較は往復の損失であり、上のシミュレーターに掲載した片道コスト（2026年9月の参考値）とは別の指標です。現金は必要額を見積もり、利用できる支払い方法と組み合わせましょう。</p>
+          </div>
           <h2 class="article-major-title">4．その人に合った決済方法と両替方法</h2>
 
           <p>本題に入る前に、現地での決済や、ATMからの現金引き出し時に、注意しなければいけないことがあります。</p>
@@ -596,6 +609,7 @@
       <section class="section article-content-section" id="country-guides">
         <div class="container container-narrow article-body">
           <h2 class="article-major-title">国別の両替・支払い方法</h2>
+          <p class="small text-secondary">2027年1月2日確認資料：<a href="https://online.customs.gov.cn/static/pages/guides/000629014002/000629014002.html" target="_blank" rel="noopener noreferrer">中国税関</a> ／ <a href="https://www.customs.gov.my/images/05-individu/pelancong/English-Pamplet-Cash-Declarations-new-17-Jan-25.pdf" target="_blank" rel="noopener noreferrer">マレーシア税関</a> ／ <a href="https://legal.org.la/law/gz-agr-4d384395" target="_blank" rel="noopener noreferrer">ラオス中央銀行規定140号（原文）</a> ／ <a href="https://www.bancocentral.tl/media/laws/71/71.pdf" target="_blank" rel="noopener noreferrer">東ティモール中央銀行</a> ／ <a href="https://wise.com/help/articles/7cYlC8lKqbgjNNmlXyYtFL/how-can-i-pay-with-a-qr-code" target="_blank" rel="noopener noreferrer">Wise QR対応条件</a> ／ <a href="https://loca.la/locapay/" target="_blank" rel="noopener noreferrer">LOCA PAY公式</a> ／ <a href="https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx" target="_blank" rel="noopener noreferrer">インドネシア中央銀行（QRIS）</a>。</p>
           <p class="small text-secondary">最新の条件を確認する際は、日本の現金の持出し・持込みについては<a href="https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX7305.pdf" target="_blank" rel="noopener noreferrer">税関の公式案内</a>、Wiseの料金については<a href="https://wise.com/jp/pricing/" target="_blank" rel="noopener noreferrer">Wiseの公式料金案内</a>を参照してください。これらは現在の条件を確認するためのリンクであり、表の各国別調査値を再調査したものではありません。</p>
           <p>上の比較表とは見せ方を変えて、渡航先の情報を国ごとに確認できます。国名をタップすると、現金の申告基準、支払い方法、日本円からの両替、余った現地通貨を日本円へ戻す方法の概要が開きます。</p>
 
@@ -604,7 +618,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideVietnam" aria-expanded="false" aria-controls="guideVietnam">ベトナムの両替・支払い方法</button></h3>
               <div id="guideVietnam" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>現地通貨は15,000,000 VND超、外国通貨はUSD5,000相当超で申告が必要です。VNDと外国通貨は別々に判定します。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビットカード：約0.73％〜。Wise QRは利用不可。</li><li>日本円からVNDへ直接両替可能。</li><li>Agribank：約2.5％、Giang Son / Quang Huy：約0.9％、ノイバイ空港：約0.6〜5％の調査例。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビットカード：両替手数料は通貨・金額で変動（公式0.27％〜）。Wise QRは利用不可。</li><li>日本円からVNDへ直接両替可能。</li><li>Agribank：約2.5％、Giang Son / Quang Huy：約0.9％、ノイバイ空港：約0.6〜5％の調査例。</li></ul>
                 <h4>余ったVNDを日本円へ戻す</h4><p>BAOVIET Bankの公表値では約0.31％の例。市内優良両替店は約0.3〜1.5％、ノイバイ空港は約1〜5％の参考推計。日本の空港は約20.6％の調査例で、まとまったVNDはベトナム国内でJPYへ戻す方が有利です。</p>
               </div></div>
             </div>
@@ -612,8 +626,8 @@
             <div class="accordion-item country-guide-item" data-country-guide="china">
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideChina" aria-expanded="false" aria-controls="guideChina">中国の両替・支払い方法</button></h3>
               <div id="guideChina" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
-                <h4>現金の持ち込み・持ち出し</h4><p>人民元は20,000 CNY以上、外国通貨はUSD5,000相当以上で税関申告が必要です。外国通貨を基準以上持ち込み、出国時に再び持ち出す予定の場合は、入国時の税関申告書類を保管してください。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>現在は外国人旅行者も、海外発行のVisa、Mastercard、JCB等をWeChat PayやAlipayに登録して、中国国内の加盟店QRで支払えます。</li><li>国際カードを紐付けたQR決済は1回200 CNY以下なら追加サービス料なし、200 CNY超は原則3％。海外事務手数料3.63％の日本発行カードを例にすると、目安は約3.63％／約6.63％です。</li><li>日本登録WiseはWiseアプリから中国のAlipay QRを直接スキャンする機能の対象外ですが、WiseデビットカードをWeChat Pay / Alipayへ登録できます。記事のWise基準なら約0.73％／約3.73％が目安です。</li><li>日本円からCNYへ直接両替可能。Bank of Chinaは約0.56％の2026年9月10日公表値。市内認可両替所は約1〜3％の参考推計です。</li><li>浦東空港では銀行・自動両替機も利用できます。一般両替カウンターは過去実測で市場レートより約6〜13％不利な例があり、2026年にも38〜40 CNY／回の固定手数料が確認されています。</li></ul>
+                <h4>現金の持ち込み・持ち出し</h4><p>人民元は20,000 CNY超、外国通貨はUSD5,000相当超で税関申告が必要です。外国通貨を基準超で持ち込み、出国時に再び持ち出す予定の場合は、入国時の税関申告書類を保管してください。</p>
+                <h4>支払い・日本円からの両替</h4><ul><li>現在は外国人旅行者も、海外発行のVisa、Mastercard、JCB等をWeChat PayやAlipayに登録して、中国国内の加盟店QRで支払えます。</li><li>国際カードを紐付けたQR決済は1回200 CNY以下なら追加サービス料なし、200 CNY超は原則3％。海外事務手数料3.63％の日本発行カードを例にすると、目安は約3.63％／約6.63％です。</li><li>日本登録WiseはWiseアプリから中国のAlipay QRを直接スキャンする機能の対象外ですが、WiseデビットカードをWeChat Pay / Alipayへ登録できます。Wiseの両替手数料は通貨・金額によって異なり、200 CNY超の取引では原則3％の追加サービス料がかかります。</li><li>日本円からCNYへ直接両替可能。Bank of Chinaは約0.56％の2026年9月10日公表値。市内認可両替所は約1〜3％の参考推計です。</li><li>浦東一般両替カウンターは過去実測で市場レートより約6〜13％不利な例があり、2026年にも38〜40 CNY／回の固定手数料が確認されています。</li></ul>
                 <h4>余ったCNYを日本円へ戻す</h4><p>Bank of Chinaの2026年9月10日公表値では約0.21％。市内認可両替所は約0.2〜3％、空港の銀行・自動両替機は約0.2〜2％、一般両替カウンターは約3〜8％を参考レンジとします。日本の空港はセントレアで約7.9％の調査例です。両替時のExchange Memo（両替証明書）は保管しておくことをおすすめします。</p>
               </div></div>
             </div>
@@ -622,7 +636,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideThailand" aria-expanded="false" aria-controls="guideThailand">タイの両替・支払い方法</button></h3>
               <div id="guideThailand" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>外国通貨はUSD15,000相当超、複数通貨の合計が450,000 THB相当超でも申告対象です。日本への50,000 THB超の持ち出しはBOT許可に注意してください。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビットカード：約0.73％〜。Wise QRは利用不可。</li><li>TAGTHAi Easy Pay / PromptPayは利用可能。調査日のKBank FX差は約2.38％。</li><li>Krungsri：約1.92％、SuperRich：約0.63％、空港：約3％の調査例。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビットカード：両替手数料は通貨・金額で変動（公式0.27％〜）。Wise QRは利用不可。</li><li>TAGTHAi Easy Pay / PromptPayは利用可能。調査日のKBank FX差は約2.38％。</li><li>Krungsri：約1.92％、SuperRich：約0.63％、空港：約3％の調査例。</li></ul>
                 <h4>余ったTHBを日本円へ戻す</h4><p>SuperRichは市内・スワンナプーム空港B1とも約0.27％前後の調査例。日本の空港は約11％で、帰国直前にタイ国内で戻す方法が有力です。</p>
               </div></div>
             </div>
@@ -630,8 +644,8 @@
             <div class="accordion-item country-guide-item" data-country-guide="malaysia">
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideMalaysia" aria-expanded="false" aria-controls="guideMalaysia">マレーシアの両替・支払い方法</button></h3>
               <div id="guideMalaysia" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
-                <h4>現金の持ち込み・持ち出し</h4><p>外国通貨はUSD10,000相当以上で申告。USD10,000相当超のMYRはBNM事前許可が関係します。複数通貨は合算して判定します。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット、WiseのDuitNow QRとも約0.73％〜。</li><li>Touch 'n Go eWalletは海外発行カードからのチャージが最大2.6％に加え、カード会社側費用が発生する場合があります。</li><li>Maybank：約7.13％、市内My Money Master / Max Money：約0.2〜0.7％、空港：約1.7〜4.2％の調査例。</li></ul>
+                <h4>現金の持ち込み・持ち出し</h4><p>外国通貨はUSD10,000相当超で申告。USD10,000相当超のMYRはBNM事前許可が関係します。複数通貨は合算して判定します。</p>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット、WiseのDuitNow QRとも両替手数料は通貨・金額で変動（公式0.27％〜）。</li><li>Touch 'n Go eWalletは海外発行カードからのチャージが最大2.6％に加え、カード会社側費用が発生する場合があります。</li><li>Maybank：約7.13％、市内My Money Master / Max Money：約0.2〜0.7％、空港：約1.7〜4.2％の調査例。</li></ul>
                 <h4>余ったMYRを日本円へ戻す</h4><p>Max Money等の市内両替所は約0.1〜0.3％の調査例。KLIAの空港両替は約3〜4％を参考目安、日本の空港は約13.4％で、まとまったMYRはクアラルンプール市内で戻す方が有利です。</p>
               </div></div>
             </div>
@@ -640,7 +654,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideSingapore" aria-expanded="false" aria-controls="guideSingapore">シンガポールの両替・支払い方法</button></h3>
               <div id="guideSingapore" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>金額自体の上限ではなく、全通貨等を合算してS$20,000超で申告が必要です。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット、事業者向けPayNow QRとも約0.73％〜。</li><li>日本円からSGDへ直接両替可能。</li><li>UOB：約2.43％、The Arcade内Money Changer：約0.20％、空港：約3.2〜4.2％の調査例。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット、事業者向けPayNow QRとも両替手数料は通貨・金額で変動（公式0.27％〜）。</li><li>日本円からSGDへ直接両替可能。</li><li>UOB：約2.43％、The Arcade内Money Changer：約0.20％、空港：約3.2〜4.2％の調査例。</li></ul>
                 <h4>余ったSGDを日本円へ戻す</h4><p>市内優良Money Changerは約0.2〜0.5％、チャンギ空港は約3.3％前後、日本の空港は約6.5％の調査例です。</p>
               </div></div>
             </div>
@@ -649,7 +663,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guidePhilippines" aria-expanded="false" aria-controls="guidePhilippines">フィリピンの両替・支払い方法</button></h3>
               <div id="guidePhilippines" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>50,000 PHP超はBSP事前許可、外国通貨はUSD10,000相当超で申告が必要です。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット、Wise QR Phとも約0.73％〜。</li><li>GCash GTouristは日本人旅行者も利用可能。Visa / Mastercardを紐付ける方式で、海外事務手数料3.63％の日本発行カードなら約3.63％〜を一つの目安とします。</li><li>BPI：約2.24％、Sanry's / Czarina：約0.45％、空港：約3.2％の調査例。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット、Wise QR Phとも両替手数料は通貨・金額で変動（公式0.27％〜）。</li><li>GCash GTouristは日本人旅行者も利用可能。Visa / Mastercardを紐付ける方式で、海外事務手数料3.63％の日本発行カードなら約3.63％〜を一つの目安とします。</li><li>BPI：約2.24％、Sanry's / Czarina：約0.45％、空港：約3.2％の調査例。</li></ul>
                 <h4>余ったPHPを日本円へ戻す</h4><p>Sanry's：約1.16％、NAIA Terminal 3：約6.6％、日本の空港：約20.5％の調査例。空港まで持ち越さず市内で戻す価値が大きい国です。</p>
               </div></div>
             </div>
@@ -658,7 +672,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideIndonesia" aria-expanded="false" aria-controls="guideIndonesia">インドネシアの両替・支払い方法</button></h3>
               <div id="guideIndonesia" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>複数通貨の総額がRp100,000,000相当以上で申告。IDRはBank Indonesiaの許可にも注意が必要です。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：約0.73％〜。Wise QRは利用不可。</li><li>日本円からIDRへ直接両替可能。</li><li>BCA：約1.09％。バリのPT Dirgahayu Valuta Prima（Subita）は2026年9月10日の実売値で約3.1％、空港は約5.3〜10.3％の参考レンジ。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：両替手数料は通貨・金額で変動（公式0.27％〜）。Wise QRは利用不可。</li><li>日本円からIDRへ直接両替可能。</li><li>BCA：約1.09％。バリのPT Dirgahayu Valuta Prima（Subita）は2026年9月10日の実売値で約3.1％、空港は約5.3〜10.3％の参考レンジ。</li></ul>
                 <h4>余ったIDRを日本円へ戻す</h4><p>同じSubitaの2026年9月10日の実売値では約0.8％。空港は約5〜10％を参考推計、日本の空港は約29.3％の調査例。IDRはインドネシア国内で処理するのが基本です。</p>
               </div></div>
             </div>
@@ -666,17 +680,17 @@
             <div class="accordion-item country-guide-item" data-country-guide="laos">
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideLaos" aria-expanded="false" aria-controls="guideLaos">ラオスの両替・支払い方法</button></h3>
               <div id="guideLaos" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
-                <h4>現金の持ち込み・持ち出し</h4><p>100,000,000 LAK相当超が基準で、全通貨を合算して判定します。高額現金ではBank of Lao PDRの許可が関係するため事前確認が必要です。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：約0.73％〜。Wise QRは利用不可。</li><li>LOCA PAY / LaoQRは3％＋5,000 LAK／回。</li><li>BCELの2026年9月10日公表JPY買値と市場レートの比較では約1.7％。市内BCEL両替窓口、ワットタイ空港の銀行系窓口も同程度を参考目安とします。</li></ul>
-                <h4>余ったLAKを日本円へ戻す</h4><p>BCELの2026年9月10日公表JPY売値では約0.3％。ワットタイ空港の銀行系窓口も約0.3〜1％を参考目安。日本の主要空港ではLAKを扱わないため、ラオス出国前にJPY、USDまたはTHBへ戻す必要があります。</p>
+                <h4>現金の持ち込み・持ち出し</h4><p>2026年2月18日付のラオス中央銀行規定140号では、外貨現金が1万USD相当を超える場合、入国時の税関申告が必要です。出国時は原則として中央銀行の事前許可が必要ですが、入国時の申告書の範囲内で持ち出せる例外があります。LAK現金の持込み・持出しは別途、当局に確認してください。<a href="https://legal.org.la/law/gz-agr-4d384395" target="_blank" rel="noopener noreferrer">規定原文（ラオス語）</a> ／ <a href="https://vdb-loi.com/laos_publication/the-bol-updates-its-regulations-on-carrying-cash-into-and-out-of-the-lao-pdr/" target="_blank" rel="noopener noreferrer">規定の解説</a>。</p>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：両替手数料は通貨・金額で変動（公式0.27％〜）。Wise QRは利用不可。</li><li>LOCA PAY / LaoQRは3％＋5,000 LAK／回。</li><li>BCELの2026年9月10日公表JPY買値と市場レートの比較では約1.7％。市内BCEL両替窓口、ワットタイ空港の銀行系窓口も同程度を参考目安とします。</li></ul>
+                <h4>余ったLAKを日本円へ戻す</h4><p>BCELの2026年9月10日公表JPY売値では約0.3％。ワットタイ空港の銀行系窓口も約0.3〜1％を参考目安。日本の主要</p>
               </div></div>
             </div>
 
             <div class="accordion-item country-guide-item" data-country-guide="cambodia">
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideCambodia" aria-expanded="false" aria-controls="guideCambodia">カンボジアの両替・支払い方法</button></h3>
               <div id="guideCambodia" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
-                <h4>現金の持ち込み・持ち出し</h4><p>USD10,000相当以上が申告基準です。複数通貨の合計が基準に近い場合も申告を検討してください。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：約0.73％〜。日本登録WiseからKHQRを直接利用することはできません。</li><li>Bakong Tourists / KHQRは外国人旅行者も利用でき、利用者実測では約3.5〜3.75％の参考例。</li><li>ABA Bankの2026年9月10日公表JPY現金レートでは約0.7％。市内優良両替所は約0.5〜1.5％の参考推計、Techo国際空港のCanadia Bank現金レートをクロス計算すると約4.0％です。</li></ul>
+                <h4>現金の持ち込み・持ち出し</h4><p>USD10,000相当以上が申告基準です。複数通貨を合算し、1万USD相当以上の場合は申告が必要です。</p>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：両替手数料は通貨・金額で変動（公式0.27％〜）。日本登録WiseからKHQRを直接利用することはできません。</li><li>Bakong Tourists / KHQRは外国人旅行者も利用でき、利用者実測では約3.5〜3.75％の参考例。</li><li>ABA Bankの2026年9月10日公表JPY現金レートでは約0.7％。市内優良両替所は約0.5〜1.5％の参考推計、Techo国際空港のCanadia Bank現金レートをクロス計算すると約4.0％です。</li></ul>
                 <h4>余ったKHRを日本円へ戻す</h4><p>ABA Bankの同日公表値では約0.7％。市内優良両替所は約0.5〜1.5％の参考推計、Techo国際空港のCanadia Bank現金レートでは約1.7％。日本の主要空港はKHRを扱わないため、KHRはカンボジア国内で処理するのが基本です。</p>
               </div></div>
             </div>
@@ -685,7 +699,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideBrunei" aria-expanded="false" aria-controls="guideBrunei">ブルネイの両替・支払い方法</button></h3>
               <div id="guideBrunei" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>BND、日本円など全通貨等の合計がBND15,000以上で申告が必要です。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：約0.73％〜。Wise QRは利用不可。</li><li>日本円からBNDへ直接両替可能。</li><li>BIBDの2026年9月10日現金レートでは約6.6％。市内認可両替所は約1〜4％、ブルネイ国際空港の認可両替所は約3〜8％を参考レンジとします。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>Wiseデビット：両替手数料は通貨・金額で変動（公式0.27％〜）。Wise QRは利用不可。</li><li>日本円からBNDへ直接両替可能。</li><li>BIBDの2026年9月10日現金レートでは約6.6％。市内認可両替所は約1〜4％、ブルネイ国際空港の認可両替所は約3〜8％を参考レンジとします。</li></ul>
                 <h4>余ったBNDを日本円へ戻す</h4><p>BIBDの同日現金レートではBND→JPYは約5.3％。一方、ブルネイとシンガポールの認可銀行ではBNDとSGDを1：1・手数料なしで交換できるため、BNDのまま日本へ持ち帰らず、まずSGDへ替える方法が有力です。</p>
               </div></div>
             </div>
@@ -703,7 +717,7 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideTimorLeste" aria-expanded="false" aria-controls="guideTimorLeste">東ティモールの両替・支払い方法</button></h3>
               <div id="guideTimorLeste" class="accordion-collapse collapse" data-bs-parent="#countryGuideAccordion"><div class="accordion-body">
                 <h4>現金の持ち込み・持ち出し</h4><p>全通貨をUSD換算で合算し、USD20,000以上ではCentral Bankの事前許可と申告が必要です。</p>
-                <h4>支払い・日本円からの両替</h4><ul><li>使用通貨はUSD。Wiseデビットは記事の比較基準で約0.73％〜、Wise QRは利用不可。</li><li>ATMはWise側の費用に加え、BNCTLの国際ATM取引ではUSD5／回の料金例があります。</li><li>日本円現金の安定した取扱いを確認できないため、日本でUSD現金を用意するのが現実的です。日本側の現金両替は約2〜4％程度を参考レンジとします。</li></ul>
+                <h4>支払い・日本円からの両替</h4><ul><li>使用通貨はUSD。Wiseデビットの両替手数料は通貨・金額で変動（公式0.27％〜）、Wise QRは利用不可。</li><li>ATMはWise側の費用に加え、BNCTLの国際ATM取引ではUSD5／回の料金例があります。</li><li>日本円現金の安定した取扱いを確認できないため、日本でUSD現金を用意するのが現実的です。日本側の現金両替は約2〜4％程度を参考レンジとします。</li></ul>
                 <h4>余ったUSDを日本円へ戻す</h4><p>USDのまま日本へ持ち帰れます。必要なら日本で円へ戻し、成田GPAでは約2.9％の調査例です。</p>
               </div></div>
             </div>
@@ -774,10 +788,10 @@
             local: '15,000,000 VND超で申告（日本円で約8.9万円）',
             foreign: 'USD5,000相当超で申告（日本円で約76.8万円）',
             combined: 'VNDと外国通貨は別々に判定',
-            note: '到着時申告。難易度は低〜中。空港では15〜30分程度を目安に余裕を見込む。申告書は出国まで保管。'
+            note: '到着時申告。申告書は出国まで保管。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★★☆・10軒中6〜7軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★★☆・10軒中6〜7軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'利用不可', result:'―'},
             {method:'旅行者向け現地QR決済', condition:'日本人短期出張者向けの簡単な仕組みは現時点では限定的', result:'―'},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
@@ -804,16 +818,16 @@
         china: {
           name: '中国',
           cashRules: {
-            local: '20,000 CNY以上で申告（日本円で約45.7万円）',
-            foreign: 'USD5,000相当以上で申告（日本円で約76.8万円）',
+            local: '20,000 CNY超で申告（日本円で約45.7万円）',
+            foreign: 'USD5,000相当超で申告（日本円で約76.8万円）',
             combined: 'CNYと外国通貨は別枠で判定',
-            note: '外国通貨をUSD5,000相当以上持ち込み、出国時に再び持ち出す予定の場合は、入国時の税関申告書類を出国時まで保管。'
+            note: '外国通貨をUSD5,000相当超持ち込み、出国時に再び持ち出す予定の場合は、入国時の税関申告書類を出国時まで保管。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 国際カード対応店で利用可能', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 国際カード対応店で利用可能', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'日本登録WiseアプリからのAlipay QR直接スキャンは利用不可', result:'―'},
             {method:'WeChat Pay / Alipay（日本発行カード例）', condition:'外国人旅行者も利用可。海外事務手数料3.63%のカードを例示', subnote:'1回200 CNY以下：約3.63% ／ 200 CNY超：約6.63%。3%は1回ごとに判定されます。', calc:{type:'dualRate', low:3.63, high:6.63}},
-            {method:'Wiseカード → WeChat Pay / Alipay', condition:'利用可。Wiseデビットカードを各アプリに登録', subnote:'記事基準では1回200 CNY以下：約0.73%〜 ／ 200 CNY超：約3.73%〜。', calc:{type:'dualRate', low:0.73, high:3.73, min:true}},
+            {method:'Wiseカード → WeChat Pay / Alipay', condition:'利用可。Wiseデビットカードを各アプリに登録', subnote:'1回200 CNY以下：入力した両替手数料率 ／ 200 CNY超：入力した率＋原則3%。', calc:{type:'wiseDualRate'}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
             {method:'日本円現金 → CNY（直接両替）', condition:'○ 直接両替可能。銀行・認可両替所・空港等で取扱い', result:'下記の両替先ごとに比較', status:'ok'},
             {method:'銀行両替（Bank of China）', condition:'約0.56% ※2026/9/10公表値', calc:{type:'rate', value:0.56}},
@@ -845,10 +859,10 @@
             local: '日本へ50,000 THB超の持出しはBOT許可（日本円で約23.3万円）',
             foreign: 'USD15,000相当超で申告（日本円で約230.4万円）',
             combined: '合計450,000 THB相当超でも申告（日本円で約209.9万円）',
-            note: 'オンライン申告可。難易度は低め。空港では5〜15分程度を目安に余裕を見込む。'
+            note: 'オンライン申告可。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★☆☆・10軒中5〜7軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★☆☆・10軒中5〜7軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'利用不可', result:'―'},
             {method:'旅行者向け現地QR決済（TAGTHAi Easy Pay / PromptPay）', condition:'サービス手数料0%／KBank FX差 約2.38% ※調査日例', calc:{type:'rate', value:2.38}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
@@ -869,20 +883,20 @@
             'Wise QRは利用できませんが、外国人旅行者向けのTAGTHAi Easy PayでPromptPayを利用できます。',
             'TAGTHAi Easy Pay自体の決済手数料ではなく、KBank FXカウンターで日本円をTHBへ交換した際の市場レートとの差をコストとして計算しています。',
             'カード対応店でも、最低利用額やカード利用時の上乗せ料金が設定されている場合があります。',
-            'スワンナプーム空港では、場所によって両替レートが大きく異なります。'
+            'スワンナプーム'
           ]
         },
         malaysia: {
           name: 'マレーシア',
           cashRules: {
             local: 'USD10,000相当超のMYRはBNM事前許可（日本円で約153.6万円）',
-            foreign: 'USD10,000相当以上で申告（日本円で約153.6万円）',
+            foreign: 'USD10,000相当超で申告（日本円で約153.6万円）',
             combined: '複数通貨を合算して判定',
-            note: 'Customs Form No.7を税関へ提出。難易度は中程度。空港では10〜20分程度を目安に余裕を見込む。'
+            note: 'Customs Form No.7を税関へ提出。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★★★・10軒中8〜9軒程度', calc:{type:'minRate', value:0.73}},
-            {method:'Wise QR決済（DuitNow QR）', condition:'約0.73%〜 ※Wise側の両替コスト目安', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★★★・10軒中8〜9軒程度', calc:{type:'wiseRate'}},
+            {method:'Wise QR決済（DuitNow QR）', condition:'入力した両替手数料率 ※Wise側の両替コスト目安', calc:{type:'wiseRate'}},
             {method:"旅行者向け現地QR決済（Touch 'n Go eWallet）", condition:'海外発行カードからのチャージ 最大2.6% ※1', calc:{type:'maxRatePlus', value:2.6, suffix:'＋カード会社側費用'}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
             {method:'日本円現金 → MYR（直接両替）', condition:'○ 直接両替可能。銀行・認可Money Changer・空港で取扱い', result:'下記の両替先ごとに比較', status:'ok'},
@@ -912,11 +926,11 @@
             local: '金額自体の上限なし',
             foreign: '金額自体の上限なし',
             combined: '全通貨等を合算してS$20,000超で申告（日本円で約242.9万円）',
-            note: 'e-727で72時間前からオンライン申告可。難易度は非常に低め。空港では0〜10分程度が目安。'
+            note: 'e-727で72時間前からオンライン申告可。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★★★・10軒中9軒前後', calc:{type:'minRate', value:0.73}},
-            {method:'Wise QR決済（PayNow・事業者QR）', condition:'約0.73%〜 ※Wise両替手数料の比較用目安', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★★★・10軒中9軒前後', calc:{type:'wiseRate'}},
+            {method:'Wise QR決済（PayNow・事業者QR）', condition:'入力した両替手数料率 ※Wise両替手数料の比較用目安', calc:{type:'wiseRate'}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
             {method:'日本円現金 → SGD（直接両替）', condition:'○ 直接両替可能。銀行・Money Changer等で取扱い', result:'下記の両替先ごとに比較', status:'ok'},
             {method:'銀行両替（UOB）', condition:'約2.43%', calc:{type:'rate', value:2.43}},
@@ -942,11 +956,11 @@
             local: '50,000 PHP超はBSP事前許可（日本円で約12.3万円）',
             foreign: 'USD10,000相当超で申告（日本円で約153.6万円）',
             combined: 'PHPは別枠。外国通貨同士は合算',
-            note: 'eTravel / e-CDFで72時間前から電子申告可。難易度は低め。空港では5〜15分程度を目安に余裕を見込む。'
+            note: 'eTravel / e-CDFで72時間前から電子申告可。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★☆☆・10軒中5〜6軒程度', calc:{type:'minRate', value:0.73}},
-            {method:'Wise QR決済（QR Ph）', condition:'約0.73%〜', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★☆☆・10軒中5〜6軒程度', calc:{type:'wiseRate'}},
+            {method:'Wise QR決済（QR Ph）', condition:'入力した両替手数料率', calc:{type:'wiseRate'}},
             {method:'旅行者向け現地QR決済（GCash GTourist）', condition:'約3.63%〜 ※海外事務手数料3.63%の日本発行カードを紐付けた参考例', subnote:'実際はカード会社・国際ブランドの換算条件等で変動します。', calc:{type:'minRate', value:3.63}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
             {method:'日本円現金 → PHP（直接両替）', condition:'○ 直接両替可能。銀行・専門両替所等で取扱い', result:'下記の両替先ごとに比較', status:'ok'},
@@ -959,7 +973,7 @@
             {method:'NAIA Terminal 3空港両替', condition:'約6.6%', calc:{type:'rate', value:6.6}},
             {method:'日本の空港両替（成田GPA）', condition:'約20.5%', calc:{type:'rate', value:20.5}}
           ],
-          returnDetail: "同じ旅行者による2026年7月の実測では、PHP→JPYはSanry'sで約1.16％、NAIA Terminal 3で約6.6％でした。日本の空港ではさらに大きな差になります。",
+          returnDetail: "同じ旅行者による2026年7月の実測では、PHP→JPYはSanry'sで約1.16％、NAIA Terminal 3で約6.6％でした。日本の",
           returnConclusion: "フィリピンは空港まで持ち越さず、Sanry's等で円へ戻す価値が大きい。",
           notes: [
             'WiseからQR Phを利用できます。',
@@ -975,10 +989,10 @@
             local: 'Rp100,000,000相当以上は申告（日本円で約87.5万円）。IDRはBI許可にも注意',
             foreign: 'Rp100,000,000相当以上で申告（日本円で約87.5万円）',
             combined: '複数通貨の総額で判定',
-            note: 'All Indonesiaで到着3日前から申告可。難易度は低め。空港では5〜15分程度を目安に余裕を見込む。'
+            note: 'All Indonesiaで到着3日前から申告可。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★★☆・10軒中6〜7軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★★☆・10軒中6〜7軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'利用不可', result:'―'},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
             {method:'日本円現金 → IDR（直接両替）', condition:'○ 直接両替可能。銀行・認可Money Changer等で取扱い', result:'下記の両替先ごとに比較', status:'ok'},
@@ -1003,13 +1017,13 @@
         laos: {
           name: 'ラオス',
           cashRules: {
-            local: '100,000,000 LAK相当超が基準（日本円で約68.6万円）',
-            foreign: '100,000,000 LAK相当超が基準（日本円で約68.6万円）',
-            combined: '全通貨を合算して100,000,000 LAK相当超で判定（日本円で約68.6万円）',
-            note: '高額現金ではBank of Lao PDRの許可が関係するため事前確認推奨。難易度は高め。空港では30分以上を目安に余裕を見込む。'
+            local: 'LAK現金の越境条件は別途当局確認',
+            foreign: 'USD10,000相当超で入国時申告・出国時は原則事前許可',
+            combined: '外貨現金をUSD相当に換算して判定',
+            note: '2026年2月18日付中央銀行規定140号。入国時の申告証明を保管。証明金額の範囲内での持出しは事前許可不要となる場合がある。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★☆☆☆・10軒中2〜3軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★☆☆☆・10軒中2〜3軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'利用不可', result:'―'},
             {method:'旅行者向け現地QR決済（LOCA PAY / LaoQR）', condition:'3%＋5,000 LAK／回', calc:{type:'laoQr'}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
@@ -1037,11 +1051,11 @@
           cashRules: {
             local: 'USD10,000相当以上が申告基準（日本円で約153.6万円）',
             foreign: 'USD10,000相当以上で申告（日本円で約153.6万円）',
-            combined: '合計がUSD10,000相当に近い場合は申告推奨（日本円で約153.6万円）',
-            note: '到着時に税関申告。難易度は中程度。空港では10〜20分程度を目安に余裕を見込む。申告書は出国まで保管。'
+            combined: '合計がUSD10,000相当以上で申告（日本円で約153.6万円）',
+            note: '到着時に税関申告。申告書は出国まで保管。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★☆☆☆・10軒中3〜4軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★☆☆☆・10軒中3〜4軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'日本登録ユーザー利用不可', result:'―'},
             {method:'旅行者向け現地QR決済（Bakong Tourists / KHQR）', condition:'約3.5〜3.75% ※利用者実測参考', calc:{type:'rangeRateReference', min:3.5, max:3.75}},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
@@ -1072,10 +1086,10 @@
             local: 'BNDも合算対象',
             foreign: '日本円なども合算対象',
             combined: '全通貨等の合計BND15,000以上で申告（日本円で約182.2万円）',
-            note: 'S37 CBNI Formを提出。事前に用紙準備可。難易度は低〜中。空港では10〜20分程度を目安に余裕を見込む。'
+            note: 'S37 CBNI Formを提出。事前に用紙準備可。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★★★★☆・10軒中7〜8軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★★★★☆・10軒中7〜8軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'利用不可', result:'―'},
             {method:'Wise ATM出金（現地通貨）', condition:'両替＋ATM式', calc:{type:'wiseAtm'}},
             {method:'日本円現金 → BND（直接両替）', condition:'○ 直接両替可能。銀行・認可Money Changer・空港等で取扱い', result:'下記の両替先ごとに比較', status:'ok'},
@@ -1104,7 +1118,7 @@
             local: 'MMKの国外持出し不可',
             foreign: 'USD10,000相当超で申告（日本円で約153.6万円）',
             combined: '外国通貨をUSD相当に換算して判定',
-            note: '外国為替管理が特殊。難易度は高め。空港では30分以上を目安に余裕を見込む。入国時の外国為替申告書類は出国まで保管。'
+            note: '外国為替管理が特殊。入国時の外国為替申告書類は出国まで保管。'
           },
           rows: [
             {method:'Wiseデビットカード決済', condition:'利用不可 ／ 使いやすさ目安 ―', result:'―'},
@@ -1125,7 +1139,7 @@
           returnConclusion: 'MMKは出国前にUSD・SGD・THB等へ戻す。JPYへの直接交換は前提にしない。',
           notes: [
             'ミャンマーではWiseデビットカードだけでなく、Wiseサービス自体の利用に制限があります。',
-            '空港では銀行系両替カウンターを利用できます。',
+            '',
             '複数の為替レートが存在するため、他国と同じ％比較は行いません。',
             '日本円現金からMMKへの直接両替はできないため、日本出発前にUSDなど現地で両替可能な外貨を準備してください。',
             'USD等を持参する場合、紙幣の状態を厳しく確認されることがあります。',
@@ -1138,10 +1152,10 @@
             local: 'USD20,000以上は事前許可＋申告（日本円で約307.2万円）',
             foreign: 'USD20,000相当以上で判定（日本円で約307.2万円）',
             combined: '全通貨を合算してUSD20,000以上で判定（日本円で約307.2万円）',
-            note: 'Central Bankの事前許可が必要。難易度は非常に高い。許可済みでも空港では15〜30分程度を目安に余裕を見込む。事前許可には申請時期により手数料が発生。'
+            note: 'Central Bankの事前許可が必要。事前許可には申請時期により手数料が発生。'
           },
           rows: [
-            {method:'Wiseデビットカード決済', condition:'約0.73%〜 ／ 使いやすさ目安（体感） ★☆☆☆☆・10軒中1軒程度', calc:{type:'minRate', value:0.73}},
+            {method:'Wiseデビットカード決済', condition:'入力した両替手数料率 ／ 使いやすさ目安（体感） ★☆☆☆☆・10軒中1軒程度', calc:{type:'wiseRate'}},
             {method:'Wise QR決済', condition:'利用不可', result:'―'},
             {method:'Wise ATM出金（USD）', condition:'Wise側手数料＋現地ATM料金', subnote:'BNCTLでは国際ATM取引USD5／回の料金例があります。', calc:{type:'wiseAtmFixed', fixed:770}},
             {method:'日本でJPY現金 → USDを準備', condition:'約2〜4% ※日本側の現金両替参考レンジ', calc:{type:'rangeRateReference', min:2, max:4}},
@@ -1165,6 +1179,8 @@
 
       const countrySelect = document.getElementById('countrySelect');
       const amountInput = document.getElementById('amountInput');
+      const wiseConversionRate = document.getElementById('wiseConversionRate');
+      const wiseRate = () => { const v = Number(wiseConversionRate.value); return wiseConversionRate.value.trim() && Number.isFinite(v) && v >= 0 && v <= 100 ? v : 0.73; };
       const countryTitle = document.getElementById('countryTitle');
       const amountLabel = document.getElementById('amountLabel');
       const outboundAmountHeader = document.getElementById('outboundAmountHeader');
@@ -1189,6 +1205,8 @@
       const calcResult = (row, amount) => {
         if (!row.calc) return row.result || '―';
         const c = row.calc;
+        if (c.type === 'wiseRate') return `約${yenFormatter.format(amount * wiseRate() / 100)}円`;
+        if (c.type === 'wiseDualRate') return `約${yenFormatter.format(amount * wiseRate() / 100)}円 / 約${yenFormatter.format(amount * (wiseRate() + 3) / 100)}円`;
         if (c.type === 'rate') {
           return `約${yenFormatter.format(amount * c.value / 100)}円`;
         }
@@ -1221,14 +1239,14 @@
           return `約${yenFormatter.format(amount * 0.03 + 34)}円 ※1回決済の場合`;
         }
         if (c.type === 'wiseAtm') {
-          const conversion = amount * 0.0073;
+          const conversion = amount * wiseRate() / 100;
           const withdrawalFee = amount > 25000 ? 100 + (amount - 25000) * 0.0175 : 0;
-          return `約${yenFormatter.format(conversion + withdrawalFee)}円〜＋現地ATM手数料`;
+          return `約${yenFormatter.format(conversion + withdrawalFee)}円＋現地ATM手数料`;
         }
         if (c.type === 'wiseAtmFixed') {
-          const conversion = amount * 0.0073;
+          const conversion = amount * wiseRate() / 100;
           const withdrawalFee = amount > 25000 ? 100 + (amount - 25000) * 0.0175 : 0;
-          return `約${yenFormatter.format(conversion + withdrawalFee + c.fixed)}円〜 ※現地料金例込み`;
+          return `約${yenFormatter.format(conversion + withdrawalFee + c.fixed)}円 ※現地料金例込み`;
         }
         return row.result || '―';
       };
@@ -1291,6 +1309,7 @@
       };
 
       countrySelect.addEventListener('change', render);
+      wiseConversionRate.addEventListener('input', render);
       amountInput.addEventListener('focus', () => {
         amountInput.value = String(parseAmount(amountInput.value));
         amountInput.select();
