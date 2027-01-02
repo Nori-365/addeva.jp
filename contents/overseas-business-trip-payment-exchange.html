@@ -297,6 +297,13 @@
       .comparison-note,
       .country-notes{margin-top:14px;padding:12px 13px;font-size:.84rem;}
     }
+    .article-breadcrumb{font-size:.83rem;line-height:1.55;margin:0 0 12px;color:#59616b;}
+    .article-breadcrumb ol{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 7px;list-style:none;margin:0;padding:0;}
+    .article-breadcrumb li{display:inline-flex;align-items:baseline;min-width:0;max-width:100%;overflow-wrap:anywhere;}
+    .article-breadcrumb li+li::before{content:"›";margin-right:7px;color:#747d86;flex:none;}
+    .article-breadcrumb a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .article-breadcrumb [aria-current="page"]{min-width:0;overflow-wrap:anywhere;}
+    @media(max-width:767.98px){.article-breadcrumb{font-size:.78rem;}}
   </style>
 
   <meta property="og:site_name" content="ADDEVA">
@@ -330,6 +337,33 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://addeva.jp/contents/overseas-business-trip-payment-exchange.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://addeva.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "読み物",
+          "item": "https://addeva.jp/contents/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "海外出張の両替・支払い方法",
+          "item": "https://addeva.jp/contents/overseas-business-trip-payment-exchange.html"
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <div data-include="/includes/header.html" aria-busy="true"></div>
@@ -338,6 +372,13 @@
     <article>
       <section class="section article-hero">
         <div class="container container-narrow">
+          <nav class="article-breadcrumb" aria-label="パンくずリスト">
+            <ol>
+              <li><a href="/">ホーム</a></li>
+              <li><a href="/contents/">読み物</a></li>
+              <li><span aria-current="page">海外出張の両替・支払い方法</span></li>
+            </ol>
+          </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・決済と両替編 ―</div>
           <h1 class="h2 mb-0">海外出張の両替・支払い方法｜現金・Wise・QR決済を中国・ASEAN各国で比較</h1>
         </div>

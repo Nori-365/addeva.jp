@@ -134,6 +134,13 @@
       .country-table-nav a{padding:4px 0;}
       .battery-table tbody:last-child .battery-airline-row:last-child{border-bottom:0;}
     }
+    .article-breadcrumb{font-size:.83rem;line-height:1.55;margin:0 0 12px;color:#59616b;}
+    .article-breadcrumb ol{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 7px;list-style:none;margin:0;padding:0;}
+    .article-breadcrumb li{display:inline-flex;align-items:baseline;min-width:0;max-width:100%;overflow-wrap:anywhere;}
+    .article-breadcrumb li+li::before{content:"›";margin-right:7px;color:#747d86;flex:none;}
+    .article-breadcrumb a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+    .article-breadcrumb [aria-current="page"]{min-width:0;overflow-wrap:anywhere;}
+    @media(max-width:767.98px){.article-breadcrumb{font-size:.78rem;}}
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
@@ -177,7 +184,7 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "TOP",
+              "name": "ホーム",
               "item": "https://addeva.jp/"
             },
             {
@@ -189,7 +196,7 @@
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "モバイルバッテリーの飛行機持ち込みルールが2027年1月1日から変更！航空会社別の最新規定",
+              "name": "モバイルバッテリーの機内持ち込み",
               "item": "https://addeva.jp/contents/overseas-business-trip-mobile-battery.html"
             }
           ]
@@ -204,6 +211,13 @@
     <article>
       <section class="section article-hero" id="article-top">
         <div class="container container-narrow">
+          <nav class="article-breadcrumb" aria-label="パンくずリスト">
+            <ol>
+              <li><a href="/">ホーム</a></li>
+              <li><a href="/contents/">読み物</a></li>
+              <li><span aria-current="page">モバイルバッテリーの機内持ち込み</span></li>
+            </ol>
+          </nav>
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・機内持ち込み編 ―</div>
           <h1 class="h2 mb-0">モバイルバッテリーの飛行機持ち込みルールが2027年1月1日から変更！航空会社別の最新規定</h1>
         </div>
