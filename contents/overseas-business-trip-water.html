@@ -4,8 +4,8 @@
   <script>(async(d,u)=>{try{const r=await fetch(u,{cache:'no-cache'}),h=await r.text(),tpl=d.createElement('template');tpl.innerHTML=h;[...tpl.content.childNodes].forEach(n=>{if(n.tagName==='SCRIPT'){const s=d.createElement('script');[...n.attributes].forEach(a=>s.setAttribute(a.name,a.value));s.textContent=n.textContent;d.head.appendChild(s);}else{d.head.appendChild(n);}});}catch(e){console.error('head include failed:',u,e);}})(document,'/includes/head-common.html');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>海外出張の水道水はどこまで気にする？歯磨き・生野菜・氷を中国・ASEAN諸国で調査｜ADDEVA ベトナム駐在生活</title>
-  <meta name="description" content="中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の水事情を調査。現地で生活する日本人が、水道水を飲み水・歯磨き・生野菜の洗浄にどう使っているか、レストランの氷も含めて実体験を国別に比較しました。">
+  <title>海外の水道水事情を国別比較｜中国・東南アジア12か国｜ADDEVA</title>
+  <meta name="description" content="海外出張・海外旅行に役立つ中国・東南アジア12か国の水道水事情を国別比較。現地の保健当局や水道事業者の案内と日本人の体験談をもとに、飲み水・歯磨き・生野菜の洗浄・レストランの氷などを用途別に紹介します。">
   <link rel="canonical" href="https://addeva.jp/contents/overseas-business-trip-water.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -56,28 +56,77 @@
       .article-notes{padding:12px 13px;font-size:.84rem;}
     }
     .vegetable-washing-table th:first-child{width:26%;}
+    .water-guidance-table th:first-child{width:22%;}
+    .water-guidance-table td{text-align:left;white-space:normal;overflow-wrap:anywhere;vertical-align:top;}
+    .water-guidance-table tbody th{vertical-align:top;}
+    @media(max-width:767.98px){.water-guidance-table th:first-child{width:21%;}.water-guidance-table th,.water-guidance-table td{padding:9px 6px;}}
     @media(max-width:767.98px){
       .vegetable-washing-table{font-size:.75rem;}
       .vegetable-washing-table th,.vegetable-washing-table td{padding:10px 3px;}
     }
     @media(max-width:767.98px){.ice-percentage{display:block;}}
-    #article-top,.article-content-section h2[id]{scroll-margin-top:calc(var(--addeva-header-height, 64px) + env(safe-area-inset-top, 0px) + 16px);}
-    .article-jump-nav{margin-top:12px;padding:8px 14px;background:#f7f8fa;border:1px solid var(--line,#d9dee3);border-radius:8px;font-size:.9rem;}
+    html{scroll-behavior:smooth;}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+    .country-pages-jump{margin:.65rem 0 0;font-size:.95rem;}
+    .country-pages-jump a{display:inline-block;padding:4px 0;text-underline-offset:3px;}
+    #article-top,#country-pages,.article-content-section h2[id]{scroll-margin-top:calc(var(--addeva-header-height, 64px) + env(safe-area-inset-top, 0px) + 16px);}
+    .water-article-meta{margin:.4rem 0 0;color:#68747f;font-size:.85rem;line-height:1.5;}
+    .water-hero-summary{margin:.65rem 0 0;font-size:.98rem;line-height:1.65;}
+    .article-jump-nav{margin-top:18px;padding:0 2px;font-size:.92rem;}
+    .article-jump-nav strong{display:block;margin-bottom:6px;font-size:.95rem;}
+    .article-jump-nav .jump-direction{display:inline-block;margin-left:.4em;color:#68747f;text-decoration:none;}
     .article-jump-nav ol{margin:0;padding-left:1.5rem;}
     .article-jump-nav li{margin:0;padding-left:.15rem;}
-    .article-jump-nav a{display:block;padding:3px 0;line-height:1.45;text-underline-offset:3px;}
+    .article-jump-nav a{display:inline-block;padding:4px 0;line-height:1.45;text-underline-offset:3px;}
     .article-body .article-back-top{margin-top:20px;text-align:right;font-size:.9rem;}
     .article-back-top a{display:inline-block;padding:10px 0;text-underline-offset:3px;}
+    .water-country-nav{margin:16px 0;padding:12px 14px;background:#f2f7fb;border:1px solid #d6e2ed;border-radius:10px;}
+    .water-country-nav strong{display:block;margin-bottom:8px;font-size:.95rem;}
+    .water-country-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;list-style:none;margin:0;padding:0;}
+    .water-country-grid li{min-width:0;}
+    .water-country-grid a{display:flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:5px 3px;border:1px solid #d6e2ed;border-radius:6px;background:#fff;font-size:.9rem;font-weight:600;line-height:1.35;text-align:center;text-decoration:none;}
+    .water-country-grid .country-direction{flex:none;font-size:.8em;line-height:1;}
+    .water-country-grid a:hover,.water-country-grid a:focus-visible{background:#eef5fc;border-color:currentColor;text-decoration:underline;}
+    @media(max-width:991.98px){.water-country-grid{grid-template-columns:repeat(4,minmax(0,1fr));}}
+    @media(max-width:575.98px){.water-country-nav{padding:10px;}.water-country-grid{grid-template-columns:repeat(3,minmax(0,1fr));}.water-country-grid a{font-size:.83rem;gap:3px;}}
+    @media(max-width:360px){.water-country-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
   </style>
   <meta property="og:site_name" content="ADDEVA">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://addeva.jp/contents/overseas-business-trip-water.html">
-  <meta property="og:title" content="海外出張の水道水はどこまで気にする？歯磨き・生野菜・氷を中国・ASEANで調査">
-  <meta property="og:description" content="中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の水事情を調査。現地で生活する日本人が、水道水を飲み水・歯磨き・生野菜の洗浄にどう使っているか、レストランの氷も含めて実体験を国別に比較しました。">
+  <meta property="og:title" content="海外の水道水事情を国別比較｜中国・東南アジア12か国">
+  <meta property="og:description" content="海外出張・海外旅行に役立つ中国・東南アジア12か国の水道水事情を国別比較。現地の保健当局や水道事業者の案内と日本人の体験談をもとに、飲み水・歯磨き・生野菜の洗浄・レストランの氷などを用途別に紹介します。">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="海外出張の水道水はどこまで気にする？歯磨き・生野菜・氷を中国・ASEANで調査">
-  <meta name="twitter:description" content="中国・ASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の水事情を調査。現地で生活する日本人が、水道水を飲み水・歯磨き・生野菜の洗浄にどう使っているか、レストランの氷も含めて実体験を国別に比較しました。">
+  <meta name="twitter:title" content="海外の水道水事情を国別比較｜中国・東南アジア12か国">
+  <meta name="twitter:description" content="海外出張・海外旅行に役立つ中国・東南アジア12か国の水道水事情を国別比較。現地の保健当局や水道事業者の案内と日本人の体験談をもとに、飲み水・歯磨き・生野菜の洗浄・レストランの氷などを用途別に紹介します。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://addeva.jp/contents/overseas-business-trip-water.html#article",
+  "headline": "海外出張・海外旅行の水道水事情｜中国・東南アジア12か国を比較",
+  "description": "海外出張・海外旅行に役立つ中国・東南アジア12か国の水道水事情を国別比較。現地の保健当局や水道事業者の案内と日本人の体験談をもとに、飲み水・歯磨き・生野菜の洗浄・レストランの氷などを用途別に紹介します。",
+  "image": [
+    "https://addeva.jp/assets/img/contents/overseas-business-trip-water/2.jpg"
+  ],
+  "dateModified": "2027-01-02",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Person",
+    "name": "ADDEVAのN"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ADDEVA",
+    "url": "https://addeva.jp/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://addeva.jp/contents/overseas-business-trip-water.html"
+  }
+}
+  </script>
 </head>
 <body>
   <div data-include="/includes/header.html" aria-busy="true"></div>
@@ -86,15 +135,19 @@
       <section class="section article-hero" id="article-top">
         <div class="container container-narrow">
           <div class="kicker">BUSINESS TRIP COLUMN ― 海外出張を快適にする・水事情編 ―</div>
-          <h1 class="h2 mb-0">海外出張の水道水、長期滞在者はどこまで気にする？｜中国・ASEAN各国の日本人実体験を調査</h1>
-          <nav class="article-jump-nav" aria-label="この記事の目次">
+          <h1 class="h2 mb-0">海外出張・海外旅行の水道水事情｜中国・東南アジア12か国を比較</h1>
+          <p class="water-article-meta">ADDEVAのN ｜ 最終更新：<time datetime="2027-01-02">2027年1月2日</time></p>
+          <p class="water-hero-summary">現地の公的な案内と日本人の生活体験をもとに、飲み水・歯磨き・氷・生野菜事情を比較しました。</p>
+          <p class="country-pages-jump"><a href="#country-pages">各国別のページはこちら</a></p>
+          <nav class="article-jump-nav" aria-label="目次（このページ内の各項目へ）">
+            <strong>目次｜このページ内の各項目へ</strong>
             <ol>
-              <li><a href="#boiled-tap-water">水道水を沸かして飲む？</a></li>
-              <li><a href="#toothbrushing-water">歯磨きに水道水を使う？</a></li>
-              <li><a href="#restaurant-salad">レストランで生野菜・サラダを食べる？</a></li>
-              <li><a href="#washing-raw-vegetables">自宅で生野菜・サラダを洗う水</a></li>
-              <li><a href="#restaurant-ice">レストランで氷入り飲料を飲む？</a></li>
-              <li><a href="#water-safety-reference">参考資料｜中国・ASEAN各国の水道水安全性</a></li>
+              <li><a href="#boiled-tap-water">水道水を沸かして飲む？ 国別比較<span class="jump-direction" aria-hidden="true">↓</span></a></li>
+              <li><a href="#toothbrushing-water">歯磨きに使う水道水の国別比較<span class="jump-direction" aria-hidden="true">↓</span></a></li>
+              <li><a href="#restaurant-salad">レストランの生野菜・サラダ事情<span class="jump-direction" aria-hidden="true">↓</span></a></li>
+              <li><a href="#washing-raw-vegetables">生野菜・サラダを洗う水の国別比較<span class="jump-direction" aria-hidden="true">↓</span></a></li>
+              <li><a href="#restaurant-ice">レストランの氷事情<span class="jump-direction" aria-hidden="true">↓</span></a></li>
+              <li><a href="#water-safety-reference">中国・東南アジアの水道水の飲用基準と公的案内<span class="jump-direction" aria-hidden="true">↓</span></a></li>
             </ol>
           </nav>
         </div>
@@ -117,18 +170,19 @@
           <p>歯を磨くときには、水道水を使っています。</p>
           <p>レストランでは生野菜やサラダも食べます。</p>
           <p>そんなふうに、「水道水は危ないから全部避ける」という生活ではなく、用途によって自分なりの基準を作るようになりました。</p>
-          <p>そこで今回は、中国とASEAN諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の水道水や水事情について、実際に現地で生活している日本人がどのように水を使っているのかを調べながら、用途によってどう使い分けるのが現実的なのかを考えてみました。</p>
+          <p>そこで今回は、中国と東南アジア諸国（ベトナム、タイ、マレーシア、インドネシア、フィリピン、カンボジア、シンガポール、ラオス、ミャンマー、ブルネイ、東ティモール）の水道水や水事情について、実際に現地で生活している日本人がどのように水を使っているのかを調べながら、用途によってどう使い分けるのが現実的なのかを考えてみました。</p>
           <p>各国に住んでいる日本人の長期滞在者は、実際にはどうしているのでしょうか。</p>
-          <p>ChatGPTにお願いして、実際にその国へ行った日本人本人がSNSやブログなどで発信している体験を集め、同じ基準で国別に集計しました。</p>
+          <p>ChatGPTにお願いして、日本人の現地生活者や旅行者がSNSやブログなどで公開した体験談を集め、用途別に同じ基準で集計しました。氷の項目には旅行者の体験も含めています。</p>
+          <p>用途によって調査人数や対象者は異なり、各国の日本人全体を代表する調査ではありません。体験談と水の安全性は区別し、各国の公的情報と併せてご判断ください。</p>
         </div>
       </section>
       <section class="section article-content-section" aria-labelledby="boiled-tap-water">
         <div class="container container-narrow article-body">
-          <h2 class="h3" id="boiled-tap-water">1．海外の長期滞在者は、水道水を沸かして飲んでいる？</h2>
+          <h2 class="h3" id="boiled-tap-water">1．各国の長期滞在者は水道水を沸かして飲んでいる？</h2>
           <p>ここでいう「飲んでいる」は、水道水をそのまま飲むことではありません。</p>
-          <p>水道水を沸かして、お茶、コーヒー、白湯などとして飲んでいるかを調べました。（多くの方が、浄水器を使用していました）</p>
-          <p>飲用できることが確認できていない地域では、水道水をそのまま飲むのは絶対にやめてください。</p>
-          <p>水道水を飲用に使う場合は、浄水器を通したあと、沸騰するまで加熱します。電子レンジを使う場合は、温度ムラがあるため、沸騰が確認できるまで少し長めに加熱します。</p>
+          <p>水道水を沸かして、お茶、コーヒー、白湯などとして飲んでいるかを調べました。浄水器でろ過した水道水を沸かして飲む場合も含めています。</p>
+          <p>シンガポールのように水道水をそのまま飲める国もあります。一方、飲用基準に適合していても、配水管や建物内の貯水槽の状態によっては煮沸を勧めている地域もあります。</p>
+          <p>煮沸は細菌やウイルスなどの対策になりますが、ヒ素や鉛などの化学物質は除去できません。水源や水質が分からない場合は、煮沸や一般的な浄水器だけで飲めると判断せず、安全性が確認された飲料水を使用してください。詳しくは各国の記事や<a href="https://www.cdc.gov/water-emergency/about/index.html">米国CDCの水処理に関する案内</a>を参考にしてください。</p>
           <div class="water-table-wrap">
             <table class="water-table" aria-label="国別・長期滞在者の水道水の煮沸飲用状況">
               <thead><tr><th scope="col">国</th><th scope="col">現在<br>飲んでいる</th><th scope="col">一度飲んだが<br>中止</th><th scope="col">飲まない</th></tr></thead>
@@ -148,6 +202,7 @@
               </tbody>
             </table>
           </div>
+          <p class="article-notes">※「飲まない」は水道水を沸かして飲まないという意味であり、直接飲んでいるか、購入した水を飲んでいるかまでは区別していません。</p>
           <div class="water-comment-layout">
             <figure class="water-comment-image">
               <img src="/assets/img/contents/overseas-business-trip-water/2.jpg" alt="水道の蛇口からコップに水を注ぐイメージ" width="1536" height="1024" class="img-fluid w-100 rounded-3 border" loading="lazy">
@@ -162,10 +217,8 @@
             <div class="water-comment-after-mobile-image">
               <p>さて、表の話に戻ります。</p>
               <p>こうした経験をしている私から見ると、今回のベトナムの調査結果は、水道水を沸かして飲んでいる人が、私が想像していたよりも少ない結果でした。</p>
-              <p>「水道水は使わないようにしている」と書く人のほうが、実際にお腹を壊したなどの経験があり、情報発信する動機が生まれやすいのかな、と考えました。</p>
-              <p>そのため、今回の調査結果も、「飲まない」という回答側に少し偏っている可能性があると思っています。</p>
-              <p>私自身は、この表を見るとき、「ほとんどの人が飲まない国なら、私も飲まない」という見方をします。</p>
-              <p>また、水道水を飲用に使う場合でも、そのままではなく、浄水器を通したあと、沸騰するまで加熱することを一つの基準にしています。</p>
+              <p>ただし、飲み水の選び方は水質だけでなく、味の好みや生活習慣、経済状況にも影響されます。例えばシンガポールでは、現地の水道庁が水道水を直接飲めると案内していますので、表の「飲まない」をそのまま飲用に不適という意味に解釈することはできません。</p>
+              <p>私自身は、飲み水だけでなく、料理や歯磨き、サラダを洗う水として現地でどのように水道水が使われているのかにも注目しています。国別の記事では、現地の保健当局や水道事業者の案内と併せて紹介しています。</p>
             </div>
           </div>
           <p class="article-back-top"><a href="#article-top">↑ 先頭に戻る</a></p>
@@ -173,7 +226,7 @@
       </section>
       <section class="section article-content-section" aria-labelledby="toothbrushing-water">
         <div class="container container-narrow article-body">
-          <h2 class="h3" id="toothbrushing-water">2．海外での歯磨きに、水道水を使っている？</h2>
+          <h2 class="h3" id="toothbrushing-water">2．歯磨きに使う水道水を国別比較</h2>
           <p>次に調べたのは、歯磨きに使う水です。<br>
           私の予想どおり、歯磨きに関しては、多くの長期滞在者が水道水を使っていました。</p>
           <div class="water-table-wrap">
@@ -198,13 +251,14 @@
           <p>飲み水と比べると、歯磨きでは水道水を使っている人が多いという結果でした。</p>
           <h3 class="h4">ベトナムでは、水道水で歯磨きをしている人が多い？</h3>
           <p>今回の調査では、ベトナムの長期滞在者5人のうち、3人が歯磨きに水道水を使用し、1人が浄水器を通した水、1人が購入した水を使用していました。</p>
-          <p>私自身も、ベトナムでの生活では歯磨きに水道水を使っています。水道水ですすいだあと、最後に一口だけミネラルウォーターですすぐようにしています。</p>
+          <p>私自身も、ベトナムでの生活では歯磨きに水道水を使っています。水源が分からない場合や、口をゆすいだときに変な味がしたときには、最後にミネラルウォーターで一口だけゆすぐようにしています。</p>
+          <p>これは私自身の使い方であり、水の安全性を保証するものではありません。水質に不安がある場合は、初めから飲料水を使う方が安全です。</p>
           <p class="article-back-top"><a href="#article-top">↑ 先頭に戻る</a></p>
         </div>
       </section>
       <section class="section article-content-section" aria-labelledby="restaurant-salad">
         <div class="container container-narrow article-body">
-          <h2 class="h3" id="restaurant-salad">3．海外のレストランで生野菜・サラダを食べる？</h2>
+          <h2 class="h3" id="restaurant-salad">3．各国のレストランで生野菜・サラダを食べる？</h2>
           <p>次に調べたのは、レストランで生野菜やサラダを食べるかどうかです。</p>
           <p>長く滞在していれば、生野菜も摂りたいところです。</p>
           <div class="water-table-wrap">
@@ -232,7 +286,7 @@
       </section>
       <section class="section article-content-section" aria-labelledby="washing-raw-vegetables">
         <div class="container container-narrow article-body">
-          <h2 class="h3" id="washing-raw-vegetables">4．海外で生野菜・サラダを作るとき、水道水で洗う？</h2>
+          <h2 class="h3" id="washing-raw-vegetables">4．生野菜・サラダを洗う水の国別比較</h2>
           <div class="water-table-wrap">
             <table class="water-table vegetable-washing-table" aria-label="国別・自宅で生野菜を洗う水">
               <thead><tr><th scope="col">国</th><th scope="col">水道水</th><th scope="col">水道水→<br>最後だけ<br>別の水</th><th scope="col">浄水器</th><th scope="col">購入水</th></tr></thead>
@@ -259,15 +313,15 @@
           <p>私自身、サラダを食べる習慣があるので、以前「どうすれば安全にサラダを食べられるのか」を現地の方にヒアリングしたことがあります。</p>
           <p>中国では、水道水よりも農薬を気にする方が多く、野菜用洗剤で洗うと聞いて、びっくりした記憶があります。また、ベトナムでは、生野菜を水道水でよく洗ったあと、塩水に少しつける方法を教えていただきました。</p>
           <p>ただし、水道水に塩を入れたからといって、安全な水になるわけではありません。</p>
-          <p>安全性を優先するのであれば、生野菜は、ミネラルウォーターで洗うのが理想です。</p>
+          <p>生で食べる野菜は、飲用に適した水で十分に洗うことが基本です。シンガポールなど、水道水が飲用に適した地域では、そのまま洗浄に使うことができます。</p>
           <p>ただ、長期生活で野菜を洗うたびに大量のミネラルウォーターを使うのは大変です。重たい水を頻繁に買いに行かなければなりません。</p>
-          <p>私は、水道水で十分に洗ったあと、最後にミネラルウォーターでもう一度仕上げ洗いをする方法を取っています。水道水だけで洗うより、リスクを下げることができます。</p>
+          <p>私自身は、長期生活で大量の水を購入する負担もあり、自宅では、水道水で十分に洗ったあと、そのまま食べています。これはベトナムでの私自身の実体験であり、安全を保証するものではありません。水質に不安がある場合は、飲用に適した水で洗うか、加熱して食べる方法もあります。</p>
           <p class="article-back-top"><a href="#article-top">↑ 先頭に戻る</a></p>
         </div>
       </section>
       <section class="section article-content-section" aria-labelledby="restaurant-ice">
         <div class="container container-narrow article-body article-float-group">
-          <h2 class="h3" id="restaurant-ice">5．海外のレストランで氷入りの飲み物を飲む？</h2>
+          <h2 class="h3" id="restaurant-ice">5．各国のレストランで氷入りの飲み物を飲む？</h2>
           <p>次に調べたのは、海外のレストランで氷入りの飲み物を飲むかどうかです。</p>
           <p>こちらも、氷入りの飲み物を飲んだ人が多数でした。</p>
           <div class="water-table-wrap">
@@ -294,9 +348,9 @@
             <p>※9人以下の国は母数が少ないため、割合は表示していません。</p>
           </div>
           <p>思ったより、多くの人がレストランでは氷を入れてもらっていますね。</p>
-          <p>しかし、私自身、中国とカンボジアでは何度かお腹を壊した経験があり、それ以来、その2か国では、できるだけ氷を入れないようにしています。</p>
-          <p>原因は氷だったのではないかと考えていますが、実際のところは今でも分かりません。</p>
-          <p>絶対に勘違いしてほしくないのですが、ベトナムを含む多くの国で、安全基準を満たしていない氷が実際に確認されています。</p>
+          <p>しかし、私自身、過去にカンボジアのシェムリアップでお腹を壊した経験があります。</p>
+          <p>飲み物や氷が原因だったのではないかと考えていますが、実際のところは今でも分かりません。</p>
+          <p>各国には食用氷の衛生基準がありますが、氷の安全性は原料の水と製氷・運搬・保管の衛生管理にも左右されます。基準があることと、すべての飲食店の氷が安全であることは別です。</p>
           <p>冷蔵庫で十分に冷えた飲み物であれば、わざわざ氷を入れない方が安全です。</p>
           <p>また、氷がすべて溶けてから長時間置かれたような飲み物は、衛生面を考えると、無理に飲まずに廃棄した方がよいでしょう。</p>
           <br><br>
@@ -306,19 +360,36 @@
           <p>以上で、今回の調査結果は終了です。</p>
           <p>ここで、いくつか補足します。</p>
           <p>水質は、建物内の水道管の老朽化などによっても変わります。</p>
-          <p>歯磨きには水道水を使っていますが、水道水ですすいだあと、最後に一口だけミネラルウォーターですすぐようにしています。</p>
+          <p>歯磨きには、先ほど紹介したように水道水を使っています。</p>
           <p>自宅では、用途によって水を使い分けています。お茶やコーヒーには浄水器を通した水道水を沸かして使っています。</p>
-          <p>ただし、断水があったあとは、蛇口から茶色い水が出ることがあります。そのような場合は、給水元に近い蛇口を開け、きれいな水が出るまでしばらく流すようにしています。</p>
+          <p>ただし、断水があったあとは、蛇口から茶色い水が出ることがあります。そのような場合は、給水元に近い蛇口を開け、きれいな水が出るまでしばらく流すようにしています。ただし、透明になっただけでは飲用できるとは限らないため、水質異常時には水道事業者の案内を確認してください。</p>
           <p>断水によって水道管内の水圧が低下すると、配管内に汚れや微生物などが入り込む可能性もあるためです。</p>
           <p>海外で生活を始めると、料理や野菜洗いなど、意外と多くの水を使うことに気づきます。</p>
           <p>私自身は、沸騰させる料理には、ろ過した水道水を使用しています。</p>
-          <p>日本そばは、水道水で洗ったあと、最後にミネラルウォーターでもう一度すすいでいます。サラダも、水道水で十分に洗ったあと、最後にミネラルウォーターで仕上げ洗いをしています。</p>
+          <p>日本そばは、水道水で洗ったあと、最後にミネラルウォーターでもう一度すすいでいます。サラダは、先ほど紹介したように、水道水で十分に洗ってそのまま食べています。</p>
           <p>全ての料理で、最初から最後までミネラルウォーターを使用すると、使用量は増え、コスト以上に、重たいミネラルウォーターを頻繁に買いに行く労力が大きくなります。</p>
           <p>だからこそ、「何でも水道水」でも「何でもミネラルウォーター」でもなく、用途によって使い分けるのが、長期生活では現実的だと思います。</p>
           <p>最後までお読みいただき、ありがとうございました。皆さまの海外ライフの参考になれば幸いです。</p>
-          <p>最後に参考資料として、各国の公的情報や水道インフラ、飲用可否などをもとに整理した水道水の安全性評価を掲載します。</p>
-          <p>実は今回、最初に調べたのは、各国の公的情報をもとにした水道水の安全性でした。しかし、その結果が私自身の体験とは少し違っていたため、途中で調査方針を変更しました。</p>
+          <p>最後に参考資料として、国別記事で調査した現地の保健当局や水道事業者の案内と、日本の外務省・在外公館の案内を一覧にしました。</p>
+          <p>実は今回、最初に調べたのは、各国の公的情報をもとにした水道水の安全性でした。しかし、その結果が私自身の体験とは少し違っていたため、現地での実際の水の使い方も調べることにしました。</p>
           <p>これは私の勝手な想像ですが、浄水された水が家庭の蛇口に届くまでの配水管や、建物内の貯水槽・配管などの条件が、国や地域によってかなり違うことも関係しているのではないかと考えています。</p>
+          <nav class="water-country-nav" id="country-pages" aria-label="国別の水道水事情（下部・詳細ページへのリンク）">
+            <strong>国別の水道水事情｜各国の詳細ページへ</strong>
+            <ul class="water-country-grid">
+              <li><a href="/contents/overseas-business-trip-water-vietnam.html" aria-label="ベトナムの水道水事情"><span>ベトナム</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-thailand.html" aria-label="タイの水道水事情"><span>タイ</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-malaysia.html" aria-label="マレーシアの水道水事情"><span>マレーシア</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-singapore.html" aria-label="シンガポールの水道水事情"><span>シンガポール</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-indonesia.html" aria-label="インドネシアの水道水事情"><span>インドネシア</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-philippines.html" aria-label="フィリピンの水道水事情"><span>フィリピン</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-cambodia.html" aria-label="カンボジアの水道水事情"><span>カンボジア</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-laos.html" aria-label="ラオスの水道水事情"><span>ラオス</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-myanmar.html" aria-label="ミャンマーの水道水事情"><span>ミャンマー</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-brunei.html" aria-label="ブルネイの水道水事情"><span>ブルネイ</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-timor-leste.html" aria-label="東ティモールの水道水事情"><span>東ティモール</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+              <li><a href="/contents/overseas-business-trip-water-china.html" aria-label="中国の水道水事情"><span>中国</span><span class="country-direction" aria-hidden="true">›</span></a></li>
+            </ul>
+          </nav>
           <p class="article-back-top"><a href="#article-top">↑ 先頭に戻る</a></p>
         </div>
       </section>
@@ -344,30 +415,32 @@
 
       <section class="section article-content-section" aria-labelledby="water-safety-reference">
         <div class="container container-narrow article-body">
-          <h2 class="h3" id="water-safety-reference">参考資料｜中国・ASEAN各国の水道水安全性の比較</h2>
+          <h2 class="h3" id="water-safety-reference">参考資料｜中国・東南アジアの水道水の飲用基準と公的案内を比較</h2>
+          <p>現地の保健当局や水道事業者が住民に向けて案内している内容と、日本の外務省や在外公館が日本人向けに案内している内容を比較しました。</p>
           <div class="water-table-wrap">
-            <table class="water-table" aria-label="日本・中国・ASEAN各国の水道水安全性の独自評価" aria-describedby="water-safety-rating-notes">
-              <thead><tr><th scope="col">国</th><th scope="col">水道水の安全性評価</th></tr></thead>
+            <table class="water-table water-guidance-table" aria-label="日本・中国・ASEAN各国の水道水の公的案内" aria-describedby="water-safety-rating-notes">
+              <thead><tr><th scope="col">国</th><th scope="col">現地当局・水道事業者</th><th scope="col">日本の外務省・在外公館</th></tr></thead>
               <tbody>
-                <tr><th scope="row">日本</th><td>10.0</td></tr>
-                <tr><th scope="row">シンガポール</th><td>10.0</td></tr>
-                <tr><th scope="row">ブルネイ</th><td>8.5</td></tr>
-                <tr><th scope="row">タイ</th><td>7.5</td></tr>
-                <tr><th scope="row">マレーシア</th><td>7.0</td></tr>
-                <tr><th scope="row">中国</th><td>5.5</td></tr>
-                <tr><th scope="row">フィリピン</th><td>5.5</td></tr>
-                <tr><th scope="row">カンボジア</th><td>5.0</td></tr>
-                <tr><th scope="row">ベトナム</th><td>4.5</td></tr>
-                <tr><th scope="row">ラオス</th><td>3.0</td></tr>
-                <tr><th scope="row">インドネシア</th><td>3.0</td></tr>
-                <tr><th scope="row">東ティモール</th><td>2.0</td></tr>
-                <tr><th scope="row">ミャンマー</th><td>1.5</td></tr>
+                <tr><th scope="row">日本</th><td><a href="https://www.mhlw.go.jp/web/t_doc?dataId=79044000&amp;dataType=0&amp;pageNo=1">水道法</a>に基づく飲用水の水質基準</td><td>—</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-vietnam.html">ベトナム</a></th><td>適切に処理された水道水は煮沸して飲用</td><td>市販の飲料水・浄水器の使用を推奨（ホーチミン総領事館）</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-thailand.html">タイ</a></th><td>バンコク首都圏の基準適合水は飲用可</td><td>市販の飲料水を推奨。水道水を飲む場合は浄水・煮沸</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-malaysia.html">マレーシア</a></th><td>クアラルンプール・ペナンの供給水は飲料水基準に適合。ペナンでは煮沸を追加の安全対策と説明</td><td>飲用は浄水器や市販の飲料水を推奨</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-indonesia.html">インドネシア</a></th><td>ジャカルタなどで基準適合水を供給。保健省は家庭での煮沸処理も案内</td><td>水道水は一般に飲用に適さず、市販の飲料水を推奨</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-philippines.html">フィリピン</a></th><td>マニラ首都圏の主要水道会社の2026年6月検査は飲料水基準に適合</td><td>水道水は飲用に適さないと案内。セブでは市販の飲料水を推奨</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-cambodia.html">カンボジア</a></th><td>プノンペン水道公社は配水網から直接飲用可能と説明</td><td>市販の飲料水を推奨（プノンペン）</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-singapore.html">シンガポール</a></th><td>水道庁は直接飲用可、追加の浄水器・煮沸は不要と案内</td><td>直接飲用も可能だが、一度沸かすことを推奨</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-laos.html">ラオス</a></th><td>ビエンチャンでは適切に処理した市営水道水は飲用可と説明</td><td>ボトル入り飲料水を推奨</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-myanmar.html">ミャンマー</a></th><td>保健省は安全な飲料水、適切に処理した水や煮沸水の利用を推奨</td><td>金属・大腸菌群などの基準超過例があり、水質は良好でないと注意喚起</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-brunei.html">ブルネイ</a></th><td>公共事業局は飲用可能な水道水を供給と説明。着色時などは個別に煮沸を案内</td><td>配管などを考慮し、市販の飲料水を推奨</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-timor-leste.html">東ティモール</a></th><td>保健当局は微生物汚染が確認された地域で煮沸を案内</td><td>市販の飲料水を推奨。井戸水等の生水は煮沸</td></tr>
+                <tr><th scope="row"><a href="/contents/overseas-business-trip-water-china.html">中国</a></th><td>主要都市で飲用基準に適合する水を供給し、煮沸を推奨。深圳では通常の給水時に直接飲用可</td><td>北京は市販水または煮沸、上海は市販の飲料水を推奨</td></tr>
               </tbody>
             </table>
           </div>
           <div class="article-notes" id="water-safety-rating-notes">
-            <p>※この点数は、WHOなどが公表している公式ランキングではありません。各国の公的情報、水道インフラ、飲用可否などを比較しやすいように整理した独自評価です。</p>
-            <p>※実際の水質は、地域、建物、配水管、貯水槽などによって異なる場合があります。</p>
+            <p>※公的情報の確認日は2027年1月2日です。各国の詳しい根拠資料、水質検査、硬度、歯磨き、製氷、野菜洗浄に関する情報は国名のリンク先をご覧ください。</p>
+            <p>※都市ごとの検査値や全国の給水環境は同じ条件で比較できません。飲む水の選択も安全性そのものを示すわけではないため、順位や点数による評価は行っていません。</p>
+            <p>※同じ国・都市でも、水源、配水管、建物内の貯水槽などによって蛇口の水質は異なります。</p>
           </div>
           <p class="article-back-top"><a href="#article-top">↑ 先頭に戻る</a></p>
         </div>
