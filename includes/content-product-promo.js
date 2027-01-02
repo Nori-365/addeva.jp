@@ -1,9 +1,66 @@
-/* ADDEVA | Fixed product banner for all /contents/ pages.
+/* ADDEVA | Fixed product banner and inline article product card for /contents/ pages.
  * Single source: image paths, text, destination URLs, CSS, timing and swipe interaction.
  */
 (() => {
   if (!location.pathname.startsWith('/contents/')) return;
+
+  // Inline UrbanFlex product card at the end of reading articles.
+  // Enrich existing cards in place, and add a card where one is absent.
+  // The contents index already has its own illustrated product-video section.
+  function mountArticlePromo(){
+    if(location.pathname==='/contents/'||location.pathname==='/contents/index.html')return;
+    const main=document.querySelector('main');
+    if(!main||!main.querySelector('article')||main.querySelector('[data-urbanflex-article-promo]'))return;
+    const cardCandidates=[...main.querySelectorAll('a[href="/product/urbanflex/"]')];
+    let card=cardCandidates.map(link=>link.parentElement).find(el=>
+      el?.querySelector('.small.text-secondary')?.textContent.trim().toLowerCase()==='addeva urbanflex'
+      &&el.querySelector('p'));
+    if(card?.querySelector('img'))return;
+    if(!card){
+      const section=document.createElement('aside');
+      section.className='section article-footer-section urbanflex-article-promo-section';
+      section.setAttribute('aria-label','ADDEVA UrbanFlexの商品紹介');
+      section.innerHTML='<div class="container container-narrow"><div class="border rounded-3 p-4"><div class="small text-secondary mb-2">ADDEVA UrbanFlex</div><p>UrbanFlexは、ADDEVAが海外出張のために最適化した3WAYビジネスリュックです。よろしければ、チェックしてください。</p><a class="btn btn-dark px-4" href="/product/urbanflex/">3WAYビジネスリュック UrbanFlexを見る</a></div></div>';
+      main.appendChild(section);
+      card=section.querySelector('.border.rounded-3');
+    }
+    card.setAttribute('data-urbanflex-article-promo','');
+    card.classList.add('urbanflex-article-promo');
+    const copy=document.createElement('div');
+    copy.className='urbanflex-article-promo-copy';
+    while(card.firstChild)copy.appendChild(card.firstChild);
+    const photo=document.createElement('a');
+    photo.className='urbanflex-article-promo-photo';
+    photo.href='/product/urbanflex/';
+    photo.setAttribute('aria-label','ADDEVA UrbanFlexの製品詳細を見る');
+    const img=document.createElement('img');
+    img.src='/assets/img/items/urbanflex/3REX-40_top_2.jpg';
+    img.alt='ADDEVA UrbanFlex 3REX-40 3WAYビジネスリュック';
+    img.width=2000;img.height=2667;img.loading='lazy';img.decoding='async';
+    photo.appendChild(img);
+    card.append(photo,copy);
+    if(!document.getElementById('urbanflex-article-promo-style')){
+      const style=document.createElement('style');
+      style.id='urbanflex-article-promo-style';
+      style.textContent=`
+        .urbanflex-article-promo-section{padding:24px 0 32px;}
+        .urbanflex-article-promo{display:grid;grid-template-columns:minmax(100px,180px) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:center;}
+        .urbanflex-article-promo-photo{display:block;width:100%;max-width:180px;justify-self:center;}
+        .urbanflex-article-promo-photo img{display:block;width:100%;height:auto;max-height:220px;object-fit:contain;}
+        .urbanflex-article-promo-copy{min-width:0;}
+        .urbanflex-article-promo-copy p{margin-bottom:.75rem!important;}
+        .urbanflex-article-promo-copy .btn{max-width:100%;white-space:normal;}
+        @media(max-width:575.98px){
+          .urbanflex-article-promo{grid-template-columns:minmax(0,1fr);gap:1rem;}
+          .urbanflex-article-promo-photo{max-width:140px;}
+          .urbanflex-article-promo-photo img{max-height:185px;}
+        }
+      `;
+      document.head.appendChild(style);
+    }
+  }
   function mount(){
+    try{mountArticlePromo();}catch(error){console.error('Article UrbanFlex card failed:',error);}
     if(document.getElementById('sim-product-promo'))return;
     const style=document.createElement('style');
     style.id='content-product-promo-style';
